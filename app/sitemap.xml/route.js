@@ -1,13 +1,13 @@
-import { allCities, allHotels } from "contentlayer/generated";
+import { allCities, getHotelsForCity } from "src/lib/directory";
 import { NextResponse } from "next/server";
-import { wisp } from "src/lib/wisp";
+import { getWispPosts } from "src/lib/wisp";
 
 const BASE_URL = "https://evstayfinder.vercel.app";
 
 const THEMED_PREFIXES = [
-  "tesla-charger-hotels-in",
-  "hotels-with-ev-charging-in",
-  "pet-friendly-ev-hotels-in",
+  { slugPrefix: "tesla-charger-hotels-in", label: "tesla charger hotels" },
+  { slugPrefix: "hotels-with-ev-charging-in", label: "hotels with ev charging" },
+  { slugPrefix: "pet-friendly-ev-hotels-in", label: "pet friendly ev hotels" },
 ];
 
 function urlEntry(loc, changefreq, priority) {
@@ -30,32 +30,22 @@ export async function GET() {
     urlEntry(path ? `${BASE_URL}/${path}` : BASE_URL, changefreq, priority)
   );
 
-  // Only index city and themed landing pages that have >= 1 hotel record
-  // to avoid wasting crawl budget on empty thin permutations.
-  const populatedCitySlugs = new Set(allHotels.map((h) => h.citySlug));
-  const populatedCities = allCities.filter((city) =>
-    populatedCitySlugs.has(city.slug)
-  );
+  const cityPages = allCities
+    .filter((city) => getHotelsForCity(city.slug).length > 0)
+    .map((city) => urlEntry(`${BASE_URL}/${city.slug}`, "weekly", "0.8"));
 
-  const cityPages = populatedCities.map((city) =>
-    urlEntry(`${BASE_URL}/${city.slug}`, "weekly", "0.8")
-  );
-
-  const themedPages = populatedCities.flatMap((city) =>
-    THEMED_PREFIXES.map((prefix) =>
-      urlEntry(`${BASE_URL}/${prefix}-${city.slug}`, "weekly", "0.75")
+  const themedPages = allCities.flatMap((city) =>
+    THEMED_PREFIXES.filter(
+      ({ label }) => getHotelsForCity(city.slug, label).length > 0
+    ).map(({ slugPrefix }) =>
+      urlEntry(`${BASE_URL}/${slugPrefix}-${city.slug}`, "weekly", "0.75")
     )
   );
 
-  let blogPages = [];
-  try {
-    const result = await wisp.getPosts({ limit: 1000 });
-    blogPages = (result?.posts || []).map((post) =>
-      urlEntry(`${BASE_URL}/blog/${post.slug}`, "monthly", "0.7")
-    );
-  } catch {
-    blogPages = [];
-  }
+  const posts = await getWispPosts(1000);
+  const blogPages = posts.map((post) =>
+    urlEntry(`${BASE_URL}/blog/${post.slug}`, "monthly", "0.7")
+  );
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

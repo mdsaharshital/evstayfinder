@@ -1,7 +1,7 @@
-import { allCities } from "contentlayer/generated";
+import { allCities, allHotels } from "src/lib/directory";
 import Link from "next/link";
 
-const URL = "https://evstayfinder.vercel.app/all-cities"; // define at top-level so both can use
+const URL = "https://evstayfinder.vercel.app/all-cities";
 
 export function generateMetadata() {
   const title = "All EV-Friendly Cities in the US | EVStayFinder";
@@ -32,9 +32,14 @@ export function generateMetadata() {
 }
 
 export default function AllCitiesPage() {
-  const sortedCities = allCities.sort((a, b) => a.title.localeCompare(b.title));
+  const sortedCities = [...allCities].sort((a, b) =>
+    a.title.localeCompare(b.title)
+  );
+  const hotelCountByCity = new Map();
+  for (const h of allHotels) {
+    hotelCountByCity.set(h.citySlug, (hotelCountByCity.get(h.citySlug) || 0) + 1);
+  }
 
-  // Use the same URL constant here
   const schemaCities = sortedCities.map((city) => ({
     "@type": "Place",
     name: city.title,
@@ -70,22 +75,30 @@ export default function AllCitiesPage() {
 
         <p className="mb-8 text-center text-gray-700 max-w-2xl mx-auto">
           Explore every city in the United States where you can find hotels with
-          electric vehicle (EV) charging stations. Whether you’re planning a
-          road trip or just want to stay in an EV-friendly hotel, this
-          comprehensive list has you covered.
+          electric vehicle (EV) charging stations.
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-          {sortedCities.map((city) => (
-            <Link
-              key={city.slug}
-              href={`/${city.slug}`}
-              className="text-[#ff8b94] text-center hover:underline"
-              aria-label={`View EV-friendly hotels in ${city.title}`}
-            >
-              {city.title}
-            </Link>
-          ))}
+          {sortedCities.map((city) => {
+            const count = hotelCountByCity.get(city.slug) || 0;
+            return (
+              <Link
+                key={city.slug}
+                href={`/${city.slug}`}
+                className="rounded-xl border border-gray-200 p-3 text-center hover:border-[#ff8b94] transition"
+                aria-label={`View EV-friendly hotels in ${city.title}`}
+              >
+                <span className="block font-medium text-[#ff8b94]">
+                  {city.title}
+                </span>
+                {count > 0 && (
+                  <span className="mt-1 block text-xs text-gray-500">
+                    {count} {count === 1 ? "hotel" : "hotels"}
+                  </span>
+                )}
+              </Link>
+            );
+          })}
         </div>
       </main>
     </>

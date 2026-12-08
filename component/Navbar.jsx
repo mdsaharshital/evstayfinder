@@ -2,7 +2,7 @@
 import { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { allCities } from "contentlayer/generated";
+import { allCities } from "src/lib/directory";
 
 export default function Navbar() {
   const [hoveredMenu, setHoveredMenu] = useState(null);

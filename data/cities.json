@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Atlanta",
+    "slug": "atlanta",
+    "state": "GA",
+    "aliases": ["Atlanta"],
+    "bodyText": "ATL hotels with EV and Tesla charging support.",
+    "tags": ["atlanta", "georgia", "city center hotels", "ev support"],
+    "image": { "src": "/images/city/atlanta.jpg", "width": 612, "height": 408 }
+  },
+  {
+    "title": "Austin",
+    "slug": "austin",
+    "state": "TX",
+    "aliases": ["Austin"],
+    "bodyText": "EV-ready hotels in Austin across Downtown, Domain, and South Congress.",
+    "tags": ["austin", "texas", "tech hotels", "ev spots", "tesla hub"],
+    "image": { "src": "/images/city/austin.jpg", "width": 1020, "height": 498 }
+  },
+  {
+    "title": "Boston",
+    "slug": "boston",
+    "state": "MA",
+    "aliases": ["Boston", "Cambridge"],
+    "bodyText": "New England charm with convenient hotel EV charging access.",
+    "tags": ["boston", "harbor hotels", "charging", "tesla", "new england"],
+    "image": { "src": "/images/city/boston.jpg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "Chicago",
+    "slug": "chicago",
+    "state": "IL",
+    "aliases": ["Chicago"],
+    "bodyText": "Central Chicago hotels equipped with EV charging stations.",
+    "tags": ["chicago", "illinois", "city hotels", "parking", "ev chargers"],
+    "image": { "src": "/images/city/chicago.jpg", "width": 1400, "height": 600 }
+  },
+  {
+    "title": "Dallas",
+    "slug": "dallas",
+    "state": "TX",
+    "aliases": ["Dallas", "Irving"],
+    "bodyText": "Dallas hotels with overnight EV and Tesla destination charging.",
+    "tags": ["dallas", "texas", "city hotels", "ev access"],
+    "image": { "src": "/images/city/dalas.jpeg", "width": 286, "height": 176 }
+  },
+  {
+    "title": "Denver",
+    "slug": "denver",
+    "state": "CO",
+    "aliases": ["Denver"],
+    "bodyText": "Mile-high Denver hotels with EV charging options.",
+    "tags": ["denver", "colorado", "rocky mountain", "eco hotel"],
+    "image": { "src": "/images/city/denver.jpeg", "width": 338, "height": 149 }
+  },
+  {
+    "title": "Honolulu",
+    "slug": "honolulu",
+    "state": "HI",
+    "aliases": ["Honolulu", "Waikiki"],
+    "bodyText": "Honolulu and Oahu hotels offering EV charging stations.",
+    "tags": ["honolulu", "hawaii", "beachfront", "eco stay", "green hotel"],
+    "image": { "src": "/images/city/honolulu.jpg", "width": 1500, "height": 1000 }
+  },
+  {
+    "title": "Las Vegas",
+    "slug": "las-vegas",
+    "state": "NV",
+    "aliases": ["Las Vegas", "Henderson"],
+    "bodyText": "EV-charging hotels on and off the Las Vegas Strip.",
+    "tags": ["vegas", "casino hotels", "strip", "nevada", "tesla charger"],
+    "image": { "src": "/images/city/las-vegas.jpg", "width": 900, "height": 500 }
+  },
+  {
+    "title": "Los Angeles",
+    "slug": "los-angeles",
+    "state": "CA",
+    "aliases": ["Los Angeles", "Santa Monica", "Beverly Hills", "West Hollywood"],
+    "bodyText": "Los Angeles hotels with EV and Tesla charging access.",
+    "tags": ["la", "los angeles", "beach hotels", "tesla", "california hotels"],
+    "image": { "src": "/images/city/lA.jpg", "width": 1280, "height": 700 }
+  },
+  {
+    "title": "Miami",
+    "slug": "miami",
+    "state": "FL",
+    "aliases": ["Miami", "Miami Beach", "Coral Gables"],
+    "bodyText": "Miami and Miami Beach hotels with EV charging stations.",
+    "tags": ["miami", "florida", "beachfront hotels", "tesla supercharger"],
+    "image": { "src": "/images/city/miami.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "Nashville",
+    "slug": "nashville",
+    "state": "TN",
+    "aliases": ["Nashville"],
+    "bodyText": "Music City hotels equipped with EV chargers.",
+    "tags": ["nashville", "tennessee", "hotels with charger", "live music stays"],
+    "image": { "src": "/images/city/nashville.jpg", "width": 1920, "height": 1079 }
+  },
+  {
+    "title": "New Orleans",
+    "slug": "new-orleans",
+    "state": "LA",
+    "aliases": ["New Orleans"],
+    "bodyText": "New Orleans hotels with on-site EV charging spots.",
+    "tags": ["new orleans", "bourbon st", "eco hotel", "charging station"],
+    "image": { "src": "/images/city/new-orleans.jpg", "width": 539, "height": 360 }
+  },
+  {
+    "title": "New York City",
+    "slug": "new-york-city",
+    "state": "NY",
+    "aliases": ["New York", "New York City", "Manhattan", "Brooklyn"],
+    "bodyText": "EV-friendly hotels across New York City.",
+    "tags": ["new york", "manhattan", "nyc", "hotels", "ev charging"],
+    "image": { "src": "/images/city/nyc.jpeg", "width": 275, "height": 183 }
+  },
+  {
+    "title": "Orlando",
+    "slug": "orlando",
+    "state": "FL",
+    "aliases": ["Orlando", "Lake Buena Vista", "Kissimmee"],
+    "bodyText": "Orlando and theme-park corridor hotels with EV charging.",
+    "tags": ["disney world", "orlando", "theme park hotels", "ev friendly"],
+    "image": { "src": "/images/city/orlando.jpg", "width": 1800, "height": 1200 }
+  },
+  {
+    "title": "Phoenix",
+    "slug": "phoenix",
+    "state": "AZ",
+    "aliases": ["Phoenix", "Scottsdale"],
+    "bodyText": "Phoenix and Scottsdale desert hotels with EV chargers.",
+    "tags": ["phoenix", "arizona", "desert hotels", "ev charging"],
+    "image": { "src": "/images/city/phoenix.jpg", "width": 1280, "height": 700 }
+  },
+  {
+    "title": "Portland",
+    "slug": "portland",
+    "state": "OR",
+    "aliases": ["Portland"],
+    "bodyText": "Eco-focused Pacific Northwest hotels in Portland with EV charging.",
+    "tags": ["portland", "oregon", "green stay", "eco hotels", "ev option"],
+    "image": { "src": "/images/city/images (2).jpeg", "width": 275, "height": 183 }
+  },
+  {
+    "title": "Salt Lake City",
+    "slug": "salt-lake-city",
+    "state": "UT",
+    "aliases": ["Salt Lake City"],
+    "bodyText": "Salt Lake City hotels with convenient EV charging stations.",
+    "tags": ["salt lake", "utah", "mountain hotels", "ev station nearby"],
+    "image": { "src": "/images/city/salt-lake-city.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "San Diego",
+    "slug": "san-diego",
+    "state": "CA",
+    "aliases": ["San Diego", "La Jolla", "Coronado"],
+    "bodyText": "San Diego coastal and downtown hotels with EV charging.",
+    "tags": ["san diego", "beach hotels", "charger ready", "california"],
+    "image": { "src": "/images/city/sd.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "San Francisco",
+    "slug": "san-francisco",
+    "state": "CA",
+    "aliases": ["San Francisco"],
+    "bodyText": "San Francisco hotels offering EV and Tesla charging.",
+    "tags": ["san francisco", "sf", "california", "ev charging", "eco hotels"],
+    "image": { "src": "/images/city/san-francisco.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "Seattle",
+    "slug": "seattle",
+    "state": "WA",
+    "aliases": ["Seattle", "Bellevue"],
+    "bodyText": "Seattle hotels equipped with EV charging stations.",
+    "tags": ["seattle", "washington", "state hotels", "eco friendly", "charging"],
+    "image": { "src": "/images/city/seattle.jpg", "width": 2120, "height": 894 }
+  }
+]

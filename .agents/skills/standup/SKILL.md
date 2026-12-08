@@ -37,7 +37,7 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
    - Implement only the approved tasks inside Open Growth Surfaces, obeying `.agents/rules/COPY_AND_DATA_STANDARDS.md` and `.agents/rules/ANALYTICS_FUNNEL_EVENTS.md`.
 2. **Run Static & Build Verification:**
    - Run `npm run lint` (and `npm run type-check` / `npm test` if configured in `package.json`).
-   - Run `npm run content && npx next build` (or `npm run build` only if Notion sync is explicitly desired).
+   - Run `npm run build` (`next build`).
 3. **Run Temporary Port `3100` SSR Smoke QA (Never launch Chrome/browser DevTools):**
    - Start `npx next start -p 3100` in the background, wait until `http://localhost:3100` responds, run `node scripts/qa-smoke.ts --strict` (or `npm run qa:smoke`), and **kill/stop the port `3100` server immediately afterward**.
 4. **Gatekeeper Sign-off & Memory Update:**

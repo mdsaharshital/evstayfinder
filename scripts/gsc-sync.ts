@@ -239,30 +239,38 @@ function runLocalAudit(): {
     });
   }
 
-  // 3. Content inventory & copy/image compliance
-  const cityFiles = listMarkdownFiles(path.join(ROOT, "src", "content", "city"));
-  const blogFiles = listMarkdownFiles(path.join(ROOT, "src", "content", "blog"));
-  const hotelFiles = listMarkdownFiles(
-    path.join(ROOT, "src", "content", "hotel")
-  );
+  // 3. Content inventory & copy/image compliance (data/cities.json + data/hotels.json)
+  const citiesJsonPath = path.join(ROOT, "data", "cities.json");
+  const hotelsJsonPath = path.join(ROOT, "data", "hotels.json");
+
+  const citiesList = fs.existsSync(citiesJsonPath)
+    ? (JSON.parse(fs.readFileSync(citiesJsonPath, "utf8")) as Array<{
+        slug?: string;
+        image?: { src?: string };
+      }>)
+    : [];
+  const hotelsList = fs.existsSync(hotelsJsonPath)
+    ? (JSON.parse(fs.readFileSync(hotelsJsonPath, "utf8")) as Array<{
+        slug?: string;
+        citySlug?: string;
+        title?: string;
+        affiliateLink?: string;
+      }>)
+    : [];
 
   const citySlugs = new Set<string>();
   const hotelCountByCity = new Map<string, number>();
 
-  for (const file of cityFiles) {
-    const raw = fs.readFileSync(file, "utf8");
-    const slug = parseFrontmatterField(raw, "slug");
-    const imgSrc = parseFrontmatterField(raw, "src");
-    if (slug) citySlugs.add(slug);
+  for (const city of citiesList) {
+    if (city.slug) citySlugs.add(city.slug);
+    const imgSrc = city.image?.src;
     if (imgSrc && imgSrc.startsWith("/")) {
       const diskPath = path.join(ROOT, "public", imgSrc.replace(/^\//, ""));
       if (!fs.existsSync(diskPath)) {
         findings.push({
           severity: "MEDIUM",
           area: "Images / City",
-          detail: `Missing public asset referenced by ${path.basename(
-            file
-          )}: ${imgSrc}`,
+          detail: `Missing public asset referenced by city ${city.slug}: ${imgSrc}`,
         });
       }
     }
@@ -270,18 +278,20 @@ function runLocalAudit(): {
 
   let offNicheHotels = 0;
   let dummyAffiliateHotels = 0;
-  for (const file of hotelFiles) {
-    const raw = fs.readFileSync(file, "utf8");
-    const citySlug = parseFrontmatterField(raw, "citySlug");
-    const title = parseFrontmatterField(raw, "title") || path.basename(file);
-    const affiliateLink = parseFrontmatterField(raw, "affiliateLink");
-    if (citySlug) {
-      hotelCountByCity.set(citySlug, (hotelCountByCity.get(citySlug) || 0) + 1);
+  for (const hotel of hotelsList) {
+    if (hotel.citySlug) {
+      hotelCountByCity.set(
+        hotel.citySlug,
+        (hotelCountByCity.get(hotel.citySlug) || 0) + 1
+      );
     }
-    if (/coffee|festival|digital marketing/i.test(title)) {
+    if (/coffee|festival|digital marketing/i.test(hotel.title || "")) {
       offNicheHotels++;
     }
-    if (affiliateLink && /payglance310\.vercel\.app/i.test(affiliateLink)) {
+    if (
+      hotel.affiliateLink &&
+      /payglance310\.vercel\.app/i.test(hotel.affiliateLink)
+    ) {
       dummyAffiliateHotels++;
     }
   }
@@ -290,7 +300,7 @@ function runLocalAudit(): {
     findings.push({
       severity: "HIGH",
       area: "Content Integrity / Hotels",
-      detail: `${offNicheHotels} hotel record(s) in src/content/hotel/ are off-niche sample posts (coffee shops, festival, digital marketing).`,
+      detail: `${offNicheHotels} hotel record(s) in data/hotels.json are off-niche sample posts.`,
     });
   }
   if (dummyAffiliateHotels > 0) {
@@ -313,16 +323,13 @@ function runLocalAudit(): {
       ? fs.readFileSync(sitemapPath, "utf8")
       : "";
     const filtersEmptyCities =
-      sitemapCode.includes("allHotels") &&
-      (sitemapCode.includes("populatedCitySlugs") ||
-        sitemapCode.includes("hotels.length"));
+      sitemapCode.includes("getHotelsForCity") ||
+      sitemapCode.includes("allHotels");
     if (!filtersEmptyCities) {
       findings.push({
         severity: "HIGH",
         area: "Thin Pages / Programmatic SEO",
-        detail: `${citiesWithZeroHotels}/${citySlugs.size} cities have 0 hotel listings, yet app/sitemap.xml emits 4 routes per city (${
-          citySlugs.size * 4
-        } city/prefix URLs) without filtering empty cities.`,
+        detail: `${citiesWithZeroHotels}/${citySlugs.size} cities have 0 hotel listings without sitemap filtering.`,
       });
     }
   }
@@ -461,11 +468,11 @@ function runLocalAudit(): {
   return {
     findings,
     inventory: {
-      cities: cityFiles.length,
-      blogs: blogFiles.length,
-      hotels: hotelFiles.length,
+      cities: citySlugs.size,
+      blogs: 0,
+      hotels: hotelsList.length,
       citiesWithZeroHotels,
-      potentialUrlsInSitemap: 4 + cityFiles.length * 4,
+      potentialUrlsInSitemap: 8 + (citySlugs.size - citiesWithZeroHotels) * 3,
     },
   };
 }
@@ -745,8 +752,8 @@ ${missingItems.map((m) => `  - ${m}`).join("\n")}
 ${liveSection}
 ## Local Inventory & Route / Sitemap / Robots / Copy Compliance Audit
 
-- **Content Inventory:** ${inventory.cities} cities | ${inventory.blogs} local blog markdown files (+ Wisp CMS posts) | ${inventory.hotels} hotel markdown files (${inventory.citiesWithZeroHotels} cities with 0 hotel records)
-- **Estimated Sitemap URLs (static + city/prefix):** ${inventory.potentialUrlsInSitemap} (+ Wisp CMS blog posts)
+- **Content Inventory:** ${inventory.cities} cities | Wisp CMS blogs | ${inventory.hotels} hotel records (${inventory.citiesWithZeroHotels} cities with 0 hotel records)
+- **Estimated Sitemap URLs (static + populated city/prefix):** ${inventory.potentialUrlsInSitemap} (+ Wisp CMS blog posts)
 - **Open Compliance Findings (${findings.length}):**
 
 | Severity | Area | Finding |
@@ -768,7 +775,7 @@ ${
     console.log(`[gsc:sync] Missing/Fallback: ${missingItems.join("; ")}`);
   }
   console.log(
-    `[gsc:sync] Inventory: ${inventory.cities} cities, ${inventory.blogs} local blogs, ${inventory.hotels} hotels (${inventory.citiesWithZeroHotels} cities with 0 hotels)`
+    `[gsc:sync] Inventory: ${inventory.cities} cities, ${inventory.hotels} hotels (${inventory.citiesWithZeroHotels} cities with 0 hotels)`
   );
   console.log(
     `[gsc:sync] Local compliance findings: ${findings.length} -> wrote office/metrics.md`

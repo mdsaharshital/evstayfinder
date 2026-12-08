@@ -1,4 +1,7 @@
-import { allCities, allBlogs } from "contentlayer/generated";
+export const revalidate = 3600;
+
+import { allCities } from "src/lib/directory";
+import { getWispPosts } from "src/lib/wisp";
 import Link from "next/link";
 
 const CANONICAL_URL = "https://evstayfinder.vercel.app/tags";
@@ -16,16 +19,18 @@ export const metadata = {
   },
 };
 
-export default function TagsPage() {
+export default async function TagsPage() {
+  const posts = await getWispPosts(50);
   const tagSet = new Set();
+
   for (const city of allCities) {
     for (const tag of city.tags || []) {
       if (tag?.trim()) tagSet.add(tag.trim());
     }
   }
-  for (const blog of allBlogs) {
-    for (const tag of blog.tags || []) {
-      if (tag?.trim()) tagSet.add(tag.trim());
+  for (const post of posts) {
+    for (const tag of post.tags || []) {
+      if (tag?.name?.trim()) tagSet.add(tag.name.trim());
     }
   }
 

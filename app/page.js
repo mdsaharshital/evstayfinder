@@ -1,5 +1,7 @@
-// app/page.jsx
-import { allCities, allBlogs } from "contentlayer/generated";
+export const revalidate = 3600;
+
+import { allCities } from "src/lib/directory";
+import { getWispPosts } from "src/lib/wisp";
 import HomeFAQSection from "component/HomeFAQSection";
 import CityCardGridSection from "component/CityCardGridSection";
 import ViewAllCitiesLink from "component/ViewAllCitiesLink";
@@ -41,12 +43,11 @@ export const metadata = {
   },
 };
 
-export default function HomePage() {
-  const shuffledCities = shuffleArray([...allCities]);
-  const bestEvCities = shuffledCities.slice(0, 15);
-  const teslaCities = shuffledCities.slice(5, 20);
-  const petCities = shuffledCities.slice(10, 25);
-  const latestBlogs = allBlogs.slice(0, 4);
+export default async function HomePage() {
+  const bestEvCities = allCities.slice(0, 15);
+  const teslaCities = allCities.slice(5, 20);
+  const petCities = allCities.slice(0, 15);
+  const latestBlogs = await getWispPosts(3);
 
   const schemaOrgMarkup = {
     "@context": "https://schema.org",
@@ -78,12 +79,14 @@ export default function HomePage() {
         role="main"
         aria-label="Homepage featuring EV friendly hotels in US cities"
       >
-        {/* Hero Section */}
         <section
           className="text-center space-y-4"
           aria-labelledby="homepage-hero-title"
         >
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+          <h1
+            id="homepage-hero-title"
+            className="text-4xl font-bold tracking-tight sm:text-5xl"
+          >
             EV-Friendly Hotels with Charging Stations Across the USA
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -92,7 +95,6 @@ export default function HomePage() {
           </p>
         </section>
 
-        {/* Quick Links */}
         <div className="text-center mt-6">
           <p>
             Popular:{" "}
@@ -108,11 +110,17 @@ export default function HomePage() {
               className="underline text-blue-600"
             >
               EV Hotels in Miami
+            </Link>{" "}
+            |{" "}
+            <Link
+              href="/austin"
+              className="underline text-blue-600"
+            >
+              EV Hotels in Austin
             </Link>
           </p>
         </div>
 
-        {/* Themed City Sections */}
         <CityCardGridSection
           title="🔥 Tesla Charger Hotels"
           slugPrefix="tesla-charger-hotels-in"
@@ -129,7 +137,6 @@ export default function HomePage() {
           cities={petCities}
         />
 
-        {/* View All Cities Link */}
         <section
           aria-label="View all cities with EV friendly hotels"
           className="text-center "
@@ -137,16 +144,9 @@ export default function HomePage() {
           <ViewAllCitiesLink />
         </section>
 
-        {/* Blog Section */}
         <HomeLatestBlogs latestBlogs={latestBlogs} />
-        {/* FAQ Section */}
         <HomeFAQSection />
       </main>
     </>
   );
-}
-
-// Shuffle Helper
-function shuffleArray(array) {
-  return array.sort(() => Math.random() - 0.5);
 }

@@ -1,0 +1,2 @@
+title,citySlug,streetAddress,state,zip,connectors,level2Ports,dcfcPorts,evNetwork,petFriendly,chargingFee,affiliateLink,imageUrl
+"Example EV Hotel Austin",austin,"100 Congress Ave",TX,78701,"TESLA,J1772",4,0,"Tesla Destination",,,

@@ -245,9 +245,12 @@ async function main() {
   await checkHtmlRoute("/");
   await checkHtmlRoute("/all-cities");
   await checkHtmlRoute("/austin");
+  await checkHtmlRoute("/atlanta");
   await checkHtmlRoute("/tesla-charger-hotels-in-austin");
   await checkHtmlRoute("/hotels-with-ev-charging-in-austin");
-  await checkHtmlRoute("/pet-friendly-ev-hotels-in-austin");
+  await checkHtmlRoute("/pet-friendly-ev-hotels-in-austin", {
+    expectNoIndex: true,
+  });
   await checkHtmlRoute("/disclaimer");
   await checkHtmlRoute("/privacy");
   await checkHtmlRoute("/terms");
@@ -261,7 +264,6 @@ async function main() {
     allowSoftWarnings: true,
   });
   await checkHtmlRoute("/tags", { expectNoIndex: true });
-  await checkHtmlRoute("/atlanta", { expectNoIndex: true });
 
   // Crawl endpoints
   await checkCrawlEndpoints();

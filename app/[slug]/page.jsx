@@ -1,8 +1,9 @@
-import { allCities, allHotels, allBlogs } from "contentlayer/generated";
+import { getCityBySlug, getHotelsForCity } from "src/lib/directory";
+import { getWispPosts } from "src/lib/wisp";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { FiChevronRight, FiZap, FiBattery } from "react-icons/fi";
+import { FiChevronRight, FiZap, FiBattery, FiMapPin } from "react-icons/fi";
 import { FaDog } from "react-icons/fa6";
 
 const BASE_URL = "https://evstayfinder.vercel.app";
@@ -34,11 +35,11 @@ function formatPrefixTitle(prefix) {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const citySlug = extractCitySlug(slug);
-  const city = allCities.find((c) => c.slug === citySlug);
+  const city = getCityBySlug(citySlug);
   if (!city) return {};
 
-  const hotels = allHotels.filter((h) => h.citySlug === city.slug);
   const prefixTitle = extractSlugPrefix(slug);
+  const hotels = getHotelsForCity(city.slug, prefixTitle);
   const capitalizedPrefix = formatPrefixTitle(prefixTitle);
 
   const fullTitle = prefixTitle
@@ -100,19 +101,24 @@ export async function generateMetadata({ params }) {
 export default async function CityPage({ params }) {
   const { slug } = await params;
   const citySlug = extractCitySlug(slug);
-  const city = allCities.find((c) => c.slug === citySlug);
+  const city = getCityBySlug(citySlug);
   if (!city) return notFound();
 
-  const hotels = allHotels.filter((h) => h.citySlug === city.slug);
-
-  const relatedBlogs = allBlogs.filter(
-    (b) =>
-      b.body.raw.toLowerCase().includes(city.title.toLowerCase()) ||
-      b.tags?.includes(city.slug)
-  );
-
   const prefix = extractSlugPrefix(slug);
+  const hotels = getHotelsForCity(city.slug, prefix);
   const capitalizedPrefix = formatPrefixTitle(prefix);
+
+  const allPosts = await getWispPosts(20);
+  const relatedBlogs = allPosts.filter((b) => {
+    const titleMatch = b.title?.toLowerCase().includes(city.title.toLowerCase());
+    const descMatch = b.description
+      ?.toLowerCase()
+      .includes(city.title.toLowerCase());
+    const tagMatch = (b.tags || []).some((t) =>
+      t.name?.toLowerCase().includes(city.slug)
+    );
+    return titleMatch || descMatch || tagMatch;
+  });
 
   let prefixIcon = null;
   if (/tesla/i.test(capitalizedPrefix)) {
@@ -144,11 +150,18 @@ export default async function CityPage({ params }) {
             "@type": "Hotel",
             "@id": hotel.affiliateLink,
             name: hotel.title,
-            image: toAbsoluteUrl(hotel.image?.src),
+            ...(hotel.image?.src
+              ? { image: toAbsoluteUrl(hotel.image.src) }
+              : {}),
             url: hotel.affiliateLink,
             address: {
               "@type": "PostalAddress",
-              addressLocality: city.title,
+              ...(hotel.streetAddress
+                ? { streetAddress: hotel.streetAddress }
+                : {}),
+              addressLocality: hotel.city || city.title,
+              ...(hotel.state ? { addressRegion: hotel.state } : {}),
+              ...(hotel.zip ? { postalCode: hotel.zip } : {}),
               addressCountry: "US",
             },
           })),
@@ -222,18 +235,28 @@ export default async function CityPage({ params }) {
 
         <section aria-labelledby="top-hotels-heading" className="mt-10">
           <h2 id="top-hotels-heading" className="text-2xl font-semibold mb-6">
-            Listed Hotels in {city.title}
+            {hotels.length > 0
+              ? `EV Charging Hotels in ${city.title} (${hotels.length})`
+              : `Listed Hotels in ${city.title}`}
           </h2>
 
           {hotels.length === 0 ? (
             <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 space-y-4">
               <p className="text-gray-700">
-                We do not have verified hotel listings published for{" "}
-                {city.title} yet. In the meantime, browse our other covered U.S.
-                cities or read our practical guides on verifying working hotel EV
-                chargers before you book.
+                We do not have verified matching hotel listings published for{" "}
+                {capitalizedPrefix.toLowerCase()} in {city.title} yet. Browse
+                all {city.title} EV hotels or explore our other covered U.S.
+                cities and EV travel guides below.
               </p>
               <div className="flex flex-wrap gap-4 text-sm font-medium">
+                {prefix && (
+                  <Link
+                    href={`/${city.slug}`}
+                    className="text-[#ff8b94] underline"
+                  >
+                    View All EV Hotels in {city.title}
+                  </Link>
+                )}
                 <Link href="/all-cities" className="text-[#ff8b94] underline">
                   Browse All EV-Friendly Cities
                 </Link>
@@ -243,33 +266,65 @@ export default async function CityPage({ params }) {
               </div>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {hotels.map((hotel) => (
                 <div
                   key={hotel.slug}
-                  className="flex flex-col rounded-2xl bg-white bg-opacity-70 backdrop-blur-sm border border-white/30 shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden"
+                  className="flex flex-col rounded-2xl bg-white border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-200 overflow-hidden"
                 >
-                  <div className="relative h-48 w-full overflow-hidden rounded-t-2xl shadow-inner">
-                    <Image
-                      src={hotel.image.src}
-                      alt={hotel.title}
-                      fill
-                      className="object-cover"
-                      loading="lazy"
-                    />
-                  </div>
+                  {hotel.image?.src ? (
+                    <div className="relative h-44 w-full overflow-hidden bg-gray-100">
+                      <Image
+                        src={hotel.image.src}
+                        alt={hotel.title}
+                        fill
+                        className="object-cover"
+                        loading="lazy"
+                      />
+                    </div>
+                  ) : (
+                    <div className="bg-gradient-to-r from-gray-900 to-gray-800 px-5 py-4 text-white flex items-center justify-between">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-[#ff8b94]">
+                        <FiZap /> {hotel.evNetwork || "EV Charging"}
+                      </span>
+                      {(hotel.level2Ports || hotel.dcfcPorts) && (
+                        <span className="text-xs text-gray-200">
+                          {[
+                            hotel.level2Ports
+                              ? `${hotel.level2Ports} L2`
+                              : null,
+                            hotel.dcfcPorts
+                              ? `${hotel.dcfcPorts} DCFC`
+                              : null,
+                          ]
+                            .filter(Boolean)
+                            .join(" • ")}
+                        </span>
+                      )}
+                    </div>
+                  )}
 
-                  <div className="flex flex-col p-6 flex-grow text-gray-900">
-                    <h3 className="text-xl font-semibold mb-3 drop-shadow-sm">
+                  <div className="flex flex-col p-5 flex-grow text-gray-900">
+                    <h3 className="text-lg font-semibold mb-2">
                       {hotel.title}
                     </h3>
 
+                    {hotel.streetAddress && (
+                      <p className="text-xs text-gray-600 flex items-start gap-1.5 mb-3">
+                        <FiMapPin className="mt-0.5 shrink-0 text-gray-400" />
+                        <span>
+                          {hotel.streetAddress}, {hotel.city}, {hotel.state}
+                          {hotel.zip ? ` ${hotel.zip}` : ""}
+                        </span>
+                      </p>
+                    )}
+
                     {Array.isArray(hotel.tags) && hotel.tags.length > 0 && (
-                      <div className="flex flex-wrap gap-2 mb-4">
-                        {hotel.tags.slice(0, 3).map((tag) => (
+                      <div className="flex flex-wrap gap-1.5 mb-4">
+                        {hotel.tags.slice(0, 4).map((tag) => (
                           <span
                             key={tag}
-                            className="rounded-lg bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-700"
+                            className="rounded-md bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-700"
                           >
                             {tag}
                           </span>
@@ -277,19 +332,19 @@ export default async function CityPage({ params }) {
                       </div>
                     )}
 
-                    <p className="text-xs text-gray-500 mb-5">
-                      Confirm connector type and charger availability with the
-                      hotel before arrival.
+                    <p className="text-xs text-gray-500 mb-4">
+                      Confirm live port availability and parking fees directly
+                      with the hotel before arrival.
                     </p>
 
                     <Link
                       href={hotel.affiliateLink}
                       target="_blank"
                       rel="nofollow sponsored noopener noreferrer"
-                      className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#ff8b94] bg-opacity-30 backdrop-blur-sm px-4 py-1.5 font-semibold text-black shadow-md hover:bg-opacity-40"
-                      aria-label={`View details for ${hotel.title}`}
+                      className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#ff8b94] px-4 py-2 text-sm font-semibold text-black shadow-sm hover:opacity-90 transition"
+                      aria-label={`Check rates and availability for ${hotel.title}`}
                     >
-                      View Hotel <FiChevronRight />
+                      Check Rates <FiChevronRight />
                     </Link>
                   </div>
                 </div>
@@ -301,7 +356,7 @@ export default async function CityPage({ params }) {
         {relatedBlogs.length > 0 && (
           <section aria-labelledby="related-blogs-heading" className="mt-16">
             <h2 id="related-blogs-heading" className="text-xl font-bold mb-4">
-              Related Blog Posts
+              Related EV Travel Guides
             </h2>
             <ul className="space-y-2 list-disc list-inside">
               {relatedBlogs.map((blog) => (
