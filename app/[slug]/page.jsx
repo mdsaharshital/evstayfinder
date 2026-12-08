@@ -2,72 +2,14 @@ import { allCities, allHotels, allBlogs } from "contentlayer/generated";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  FiChevronRight,
-  FiZap,
-  FiBattery,
-  FiWifi,
-  FiHeart,
-  FiDollarSign,
-} from "react-icons/fi"; // icons from react-icons
+import { FiChevronRight, FiZap, FiBattery } from "react-icons/fi";
 import { FaDog } from "react-icons/fa6";
 
-export async function generateMetadata({ params }) {
-  const citySlug = extractCitySlug(params.slug);
-  const city = allCities.find((c) => c.slug === citySlug);
-  if (!city) return {};
+const BASE_URL = "https://evstayfinder.vercel.app";
 
-  const prefixTitle = extractSlugPrefix(params.slug);
-  const capitalizedPrefix = prefixTitle
-    ? prefixTitle
-        .split(" ")
-        .map((w) => w[0].toUpperCase() + w.slice(1))
-        .join(" ")
-    : "EV-Friendly Hotels";
-
-  const fullTitle = prefixTitle
-    ? `${capitalizedPrefix} in ${city.title}`
-    : `${city.title} EV-Friendly Hotels`;
-
-  return {
-    title: `${fullTitle} | EVStayFinder`,
-    description: prefixTitle
-      ? `Explore ${capitalizedPrefix} in ${city.title}. All hotels include EV charging options, perfect for Tesla and other electric vehicles.`
-      : `Explore EV-friendly hotels in ${city.title}. All hotels include EV charging options, perfect for Tesla and other electric vehicles.`,
-    keywords: [
-      `${city.title} EV hotels`,
-      `hotels with EV chargers in ${city.title}`,
-      `${city.title} Tesla-friendly hotels`,
-      `EV-friendly lodging ${city.title}`,
-      `${city.title} hotel EV charging`,
-    ],
-    alternates: {
-      canonical: `https://evstayfinder.vercel.app/${params.slug}`,
-    },
-    openGraph: {
-      title: fullTitle,
-      description: prefixTitle
-        ? `Top ${prefixTitle} in ${city.title}.`
-        : `Top EV-friendly hotels in ${city.title}.`,
-      url: `https://evstayfinder.vercel.app/${params.slug}`,
-      images: [
-        {
-          url: city.image?.src || "/images/evstayfinder.png",
-          width: 1200,
-          height: 630,
-          alt: `${city.title} EV hotels`,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: fullTitle,
-      description: prefixTitle
-        ? `Explore ${prefixTitle} in ${city.title}.`
-        : `Explore EV-friendly hotels in ${city.title}.`,
-      images: [city.image?.src || "/images/evstayfinder.png"],
-    },
-  };
+function toAbsoluteUrl(src) {
+  if (!src) return `${BASE_URL}/images/evstayfinder.png`;
+  return src.startsWith("http") ? src : `${BASE_URL}${src}`;
 }
 
 function extractCitySlug(fullSlug) {
@@ -80,8 +22,84 @@ function extractSlugPrefix(fullSlug) {
   return match ? match[1].replace(/-/g, " ") : "";
 }
 
-export default function CityPage({ params }) {
-  const citySlug = extractCitySlug(params.slug);
+function formatPrefixTitle(prefix) {
+  return prefix
+    ? prefix
+        .split(" ")
+        .map((w) => w[0].toUpperCase() + w.slice(1))
+        .join(" ")
+    : "EV-Friendly Hotels";
+}
+
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const citySlug = extractCitySlug(slug);
+  const city = allCities.find((c) => c.slug === citySlug);
+  if (!city) return {};
+
+  const hotels = allHotels.filter((h) => h.citySlug === city.slug);
+  const prefixTitle = extractSlugPrefix(slug);
+  const capitalizedPrefix = formatPrefixTitle(prefixTitle);
+
+  const fullTitle = prefixTitle
+    ? `${capitalizedPrefix} in ${city.title}`
+    : `${city.title} EV-Friendly Hotels`;
+
+  const description = prefixTitle
+    ? `Explore ${capitalizedPrefix} in ${city.title}. Compare hotel stays and verify EV charging options before booking.`
+    : `Explore EV-friendly hotels in ${city.title}. Compare hotel stays and verify EV charging options before booking.`;
+
+  const imageUrl = toAbsoluteUrl(city.image?.src);
+  const canonicalUrl = `${BASE_URL}/${slug}`;
+
+  return {
+    title: `${fullTitle} | EVStayFinder`,
+    description,
+    keywords: [
+      `${city.title} EV hotels`,
+      `hotels with EV chargers in ${city.title}`,
+      `${city.title} Tesla-friendly hotels`,
+      `EV-friendly lodging ${city.title}`,
+      `${city.title} hotel EV charging`,
+    ],
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    ...(hotels.length === 0
+      ? {
+          robots: {
+            index: false,
+            follow: true,
+          },
+        }
+      : {}),
+    openGraph: {
+      title: fullTitle,
+      description: prefixTitle
+        ? `Top ${prefixTitle} in ${city.title}.`
+        : `Top EV-friendly hotels in ${city.title}.`,
+      url: canonicalUrl,
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: `${city.title} EV hotels`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+      images: [imageUrl],
+    },
+  };
+}
+
+export default async function CityPage({ params }) {
+  const { slug } = await params;
+  const citySlug = extractCitySlug(slug);
   const city = allCities.find((c) => c.slug === citySlug);
   if (!city) return notFound();
 
@@ -93,15 +111,9 @@ export default function CityPage({ params }) {
       b.tags?.includes(city.slug)
   );
 
-  const prefix = extractSlugPrefix(params.slug);
-  const capitalizedPrefix =
-    prefix.length > 0
-      ? prefix
-          .split(" ")
-          .map((w) => w[0].toUpperCase() + w.slice(1))
-          .join(" ")
-      : "EV-Friendly Hotels";
-  // Select icon based on prefix keywords
+  const prefix = extractSlugPrefix(slug);
+  const capitalizedPrefix = formatPrefixTitle(prefix);
+
   let prefixIcon = null;
   if (/tesla/i.test(capitalizedPrefix)) {
     prefixIcon = (
@@ -116,27 +128,32 @@ export default function CityPage({ params }) {
       <FaDog size={30} className="inline-block mr-2 text-[#ff8b94]" />
     );
   }
-  // Enhanced JSON-LD with @id for linking
+
+  const pageUrl = `${BASE_URL}/${slug}`;
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "City",
-    "@id": `https://evstayfinder.vercel.app/${params.slug}#city`,
+    "@id": `${pageUrl}#city`,
     name: city.title,
-    description: `${capitalizedPrefix} in ${city.title} with electric vehicle charging stations.`,
-    url: `https://evstayfinder.vercel.app/${params.slug}`,
-    image: city.image?.src,
-    containsPlace: hotels.map((hotel) => ({
-      "@type": "Hotel",
-      "@id": hotel.affiliateLink,
-      name: hotel.title,
-      image: hotel.image?.src,
-      url: hotel.affiliateLink,
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: city.title,
-        addressCountry: "US",
-      },
-    })),
+    description: `${capitalizedPrefix} in ${city.title} for electric vehicle travelers.`,
+    url: pageUrl,
+    image: toAbsoluteUrl(city.image?.src),
+    ...(hotels.length > 0
+      ? {
+          containsPlace: hotels.map((hotel) => ({
+            "@type": "Hotel",
+            "@id": hotel.affiliateLink,
+            name: hotel.title,
+            image: toAbsoluteUrl(hotel.image?.src),
+            url: hotel.affiliateLink,
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: city.title,
+              addressCountry: "US",
+            },
+          })),
+        }
+      : {}),
     breadcrumb: {
       "@type": "BreadcrumbList",
       itemListElement: [
@@ -144,13 +161,13 @@ export default function CityPage({ params }) {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://evstayfinder.vercel.app",
+          item: BASE_URL,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: city.title,
-          item: `https://evstayfinder.vercel.app/${params.slug}`,
+          item: pageUrl,
         },
       ],
     },
@@ -162,18 +179,18 @@ export default function CityPage({ params }) {
     mainEntity: [
       {
         "@type": "Question",
-        name: `Do hotels in ${city.title} offer Tesla Superchargers?`,
+        name: `How do I verify EV or Tesla charging at hotels in ${city.title}?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Many hotels in ${city.title} offer Tesla charging, including universal EV plugs and some Superchargers.`,
+          text: `Charger connector types (NACS/Tesla or J1772), power output, and port counts vary by hotel in ${city.title}. Confirm live charger availability directly with the property before booking.`,
         },
       },
       {
         "@type": "Question",
-        name: `Is there a fee to use EV charging at hotels in ${city.title}?`,
+        name: `Do hotels in ${city.title} charge a fee for EV charging?`,
         acceptedAnswer: {
           "@type": "Answer",
-          text: `Charging policies vary. Some hotels offer free charging for guests, while others charge a flat fee.`,
+          text: `Charging and parking policies vary by property in ${city.title}. Always check the hotel's booking details or contact the front desk for current charging and valet fees.`,
         },
       },
     ],
@@ -190,75 +207,95 @@ export default function CityPage({ params }) {
 
       <main className="max-w-5xl mx-auto p-6">
         <h1 className="text-3xl font-bold flex items-center">
-          <span className="text-3xl mr-2">{prefixIcon}</span>
+          {prefixIcon && <span className="text-3xl mr-2">{prefixIcon}</span>}
           {capitalizedPrefix} in {city.title}
         </h1>
 
         <p className="mt-2 text-gray-600">
-          Find top-rated EV-charging hotels in {city.title}, perfect for your
-          next road trip or Tesla stop.
+          Plan your EV stay in {city.title} and always verify live charger
+          availability directly with the property before arrival.
         </p>
 
-        <article className="pt-4 prose max-w-none">{city.bodyText}</article>
+        {city.bodyText && (
+          <article className="pt-4 prose max-w-none">{city.bodyText}</article>
+        )}
 
         <section aria-labelledby="top-hotels-heading" className="mt-10">
           <h2 id="top-hotels-heading" className="text-2xl font-semibold mb-6">
-            Top Hotels with EV Charging in {city.title}
+            Listed Hotels in {city.title}
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {hotels.map((hotel) => (
-              <div
-                key={hotel.slug}
-                className="flex flex-col rounded-2xl bg-white bg-opacity-70 backdrop-blur-sm border border-white/30 shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden"
-              >
-                {/* Image */}
-                <div className="relative h-48 w-full overflow-hidden rounded-t-2xl shadow-inner">
-                  <Image
-                    src={hotel.image.src}
-                    alt={hotel.title}
-                    fill
-                    className="object-cover"
-                    loading="lazy"
-                  />
-                </div>
-
-                {/* Content */}
-                <div className="flex flex-col p-6 flex-grow text-gray-900">
-                  <h3 className="text-xl font-semibold mb-4 drop-shadow-sm">
-                    {hotel.title}
-                  </h3>
-
-                  {/* Features */}
-                  <div className="flex flex-wrap gap-3 mb-6">
-                    <div className="flex items-center gap-1 bg-[#ff8b94]/30 backdrop-blur-sm rounded-lg px-3 py-1 shadow-sm text-[#ff8b94] font-medium text-xs select-none">
-                      <FiZap className="text-yellow-400" />
-                      EV Charging
-                    </div>
-                    <div className="flex items-center gap-1 bg-[#ff8b94]/30 backdrop-blur-sm rounded-lg px-3 py-1 shadow-sm text-green-700 font-medium text-xs select-none">
-                      <FiWifi />
-                      Free Wifi
-                    </div>
-                    <div className="flex items-center gap-1 bg-[#ff8b94]/30 backdrop-blur-sm rounded-lg px-3 py-1 shadow-sm text-pink-600 font-medium text-xs select-none">
-                      <FiHeart />
-                      Pet Friendly
-                    </div>
+          {hotels.length === 0 ? (
+            <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 space-y-4">
+              <p className="text-gray-700">
+                We do not have verified hotel listings published for{" "}
+                {city.title} yet. In the meantime, browse our other covered U.S.
+                cities or read our practical guides on verifying working hotel EV
+                chargers before you book.
+              </p>
+              <div className="flex flex-wrap gap-4 text-sm font-medium">
+                <Link href="/all-cities" className="text-[#ff8b94] underline">
+                  Browse All EV-Friendly Cities
+                </Link>
+                <Link href="/blog" className="text-[#ff8b94] underline">
+                  Read EV Charging Hotel Guides
+                </Link>
+              </div>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {hotels.map((hotel) => (
+                <div
+                  key={hotel.slug}
+                  className="flex flex-col rounded-2xl bg-white bg-opacity-70 backdrop-blur-sm border border-white/30 shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden"
+                >
+                  <div className="relative h-48 w-full overflow-hidden rounded-t-2xl shadow-inner">
+                    <Image
+                      src={hotel.image.src}
+                      alt={hotel.title}
+                      fill
+                      className="object-cover"
+                      loading="lazy"
+                    />
                   </div>
 
-                  {/* Button */}
-                  <Link
-                    href={hotel.affiliateLink}
-                    target="_blank"
-                    rel="nofollow sponsored noopener noreferrer"
-                    className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#ff8b94] bg-opacity-30 backdrop-blur-sm px-4 py-1.5 font-semibold text-black shadow-md hover:bg-opacity-40"
-                    aria-label={`View details for ${hotel.title}`}
-                  >
-                    View Hotel <FiChevronRight />
-                  </Link>
+                  <div className="flex flex-col p-6 flex-grow text-gray-900">
+                    <h3 className="text-xl font-semibold mb-3 drop-shadow-sm">
+                      {hotel.title}
+                    </h3>
+
+                    {Array.isArray(hotel.tags) && hotel.tags.length > 0 && (
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {hotel.tags.slice(0, 3).map((tag) => (
+                          <span
+                            key={tag}
+                            className="rounded-lg bg-gray-100 px-2.5 py-1 text-xs font-medium text-gray-700"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    <p className="text-xs text-gray-500 mb-5">
+                      Confirm connector type and charger availability with the
+                      hotel before arrival.
+                    </p>
+
+                    <Link
+                      href={hotel.affiliateLink}
+                      target="_blank"
+                      rel="nofollow sponsored noopener noreferrer"
+                      className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#ff8b94] bg-opacity-30 backdrop-blur-sm px-4 py-1.5 font-semibold text-black shadow-md hover:bg-opacity-40"
+                      aria-label={`View details for ${hotel.title}`}
+                    >
+                      View Hotel <FiChevronRight />
+                    </Link>
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
         </section>
 
         {relatedBlogs.length > 0 && (

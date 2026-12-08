@@ -1,23 +1,32 @@
+import Image from "next/image";
 import Link from "next/link";
 import { wisp } from "src/lib/wisp";
 import { notFound } from "next/navigation";
-import { Fragment } from "react";
+
+const BASE_URL = "https://evstayfinder.vercel.app";
+
+function resolveBlogImage(image) {
+  if (typeof image === "string" && image) return image;
+  if (image?.url) return image.url;
+  return `${BASE_URL}/images/evstayfinder.png`;
+}
 
 export function BlogStructuredData({ blog }) {
+  const imageUrl = resolveBlogImage(blog.image);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: blog.title,
     datePublished: blog.publishedAt || blog.createdAt,
+    dateModified: blog.updatedAt || blog.publishedAt || blog.createdAt,
     author: {
       "@type": "Organization",
-      name: "Evstayfinder",
+      name: "EV Stay Finder",
     },
-    image:
-      blog.image?.url ||
-      "https://evstayfinder.vercel.app/images/evstayfinder.png",
-    description: blog.excerpt,
-    url: `https://evstayfinder.vercel.app/blog/${blog.slug}`,
+    image: imageUrl,
+    description: blog.excerpt || blog.description || blog.title,
+    url: `${BASE_URL}/blog/${blog.slug}`,
+    mainEntityOfPage: `${BASE_URL}/blog/${blog.slug}`,
   };
 
   return (
@@ -29,18 +38,21 @@ export function BlogStructuredData({ blog }) {
 }
 
 export async function generateMetadata({ params }) {
-  const result = await wisp.getPost(params.slug);
+  const { slug } = await params;
+  const result = await wisp.getPost(slug);
   const post = result?.post;
   if (!post) return notFound();
 
-  const fullUrl = `https://evstayfinder.vercel.app/blog/${params.slug}`;
-  const imageUrl = post.image?.url || "/images/evstayfinder.png";
+  const fullUrl = `${BASE_URL}/blog/${slug}`;
+  const imageUrl = resolveBlogImage(post.image);
+  const description = post.excerpt || post.description || post.title;
+  const tagNames = (post.tags || []).map((tag) => tag.name);
 
   return {
-    title: post.title,
-    description: post.excerpt || post.description,
+    title: `${post.title} | EV Stay Finder`,
+    description,
     keywords: [
-      ...post.tags.map((tag) => tag.name),
+      ...tagNames,
       "EV travel USA",
       "electric car hotels",
       "Tesla charging hotels",
@@ -52,7 +64,7 @@ export async function generateMetadata({ params }) {
     },
     openGraph: {
       title: post.title,
-      description: post.excerpt || post.description,
+      description,
       url: fullUrl,
       type: "article",
       images: [
@@ -67,18 +79,21 @@ export async function generateMetadata({ params }) {
     twitter: {
       card: "summary_large_image",
       title: post.title,
-      description: post.excerpt || post.title,
+      description,
       images: [imageUrl],
     },
   };
 }
 
 export default async function BlogPost({ params }) {
-  const result = await wisp.getPost(params.slug);
+  const { slug } = await params;
+  const result = await wisp.getPost(slug);
   if (!result?.post) return notFound();
 
   const { title, publishedAt, createdAt, content, tags, excerpt, image } =
     result.post;
+  const imageSrc =
+    typeof image === "string" ? image : image?.url || null;
 
   const formattedDate = new Date(publishedAt || createdAt).toLocaleDateString(
     "en-US",
@@ -91,61 +106,63 @@ export default async function BlogPost({ params }) {
 
   return (
     <article className="max-w-4xl mx-auto p-6">
-      {/* Blog Structured Data */}
       <BlogStructuredData blog={result.post} />
 
-      {/* Main Image */}
-      {image?.url && (
-        <Image
-          fill
-          src={image.url}
-          alt={title}
-          className="rounded-xl object-cover mb-6 w-full"
-          width={image.width || 1200}
-          height={image.height || 630}
-        />
+      {imageSrc && (
+        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl mb-6">
+          <Image
+            fill
+            src={imageSrc}
+            alt={title}
+            className="object-cover"
+          />
+        </div>
       )}
 
-      {/* Blog Title */}
       <h1 className="text-3xl font-bold text-primary mt-4">{title}</h1>
 
-      {/* Date & Tags */}
       <div className="text-sm text-muted-foreground mt-2">
         <p>Published on {formattedDate}</p>
-        <div className="mt-2">
-          {tags.map((tag) => (
-            <span
-              key={tag.name}
-              className="inline-block my-2 bg-[#ff8b94] text-white text-xs px-2 py-1 rounded-full mr-2"
-            >
-              #{tag.name}
-            </span>
-          ))}
-        </div>
+        {(tags || []).length > 0 && (
+          <div className="mt-2">
+            {tags.map((tag) => (
+              <span
+                key={tag.name}
+                className="inline-block my-2 bg-[#ff8b94] text-white text-xs px-2 py-1 rounded-full mr-2"
+              >
+                #{tag.name}
+              </span>
+            ))}
+          </div>
+        )}
       </div>
 
-      {/* Excerpt */}
       {excerpt && (
         <div className="prose pt-6 text-muted-foreground">{excerpt}</div>
       )}
 
-      {/* Blog Body */}
       <div
         className="pt-6 text-foreground prose max-w-none"
         dangerouslySetInnerHTML={{ __html: content }}
       />
 
-      {/* CTA */}
       <div className="mt-6 p-4 bg-[#ff8b94] text-white rounded-xl">
         <p className="text-center">
-          Want more EV travel insights? Browse our latest blogs to stay ahead!
+          Want more EV travel insights? Browse our latest guides or explore
+          U.S. cities with EV-friendly hotel listings.
         </p>
-        <div className="text-center mt-3">
+        <div className="text-center mt-3 flex flex-wrap justify-center gap-3">
           <Link
             href="/blog"
             className="inline-block underline px-6 py-2 bg-primary text-white rounded-full hover:bg-primary/80 transition-all"
           >
             Explore More Blogs
+          </Link>
+          <Link
+            href="/all-cities"
+            className="inline-block underline px-6 py-2 bg-white text-gray-900 rounded-full hover:bg-gray-100 transition-all"
+          >
+            Browse All Cities
           </Link>
         </div>
       </div>

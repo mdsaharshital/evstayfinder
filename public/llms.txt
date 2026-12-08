@@ -1,0 +1,23 @@
+# EV Stay Finder
+
+> Curated U.S. directory and editorial travel guide helping electric vehicle and Tesla drivers discover hotels with EV charging options.
+
+- Website: https://evstayfinder.vercel.app
+- Sitemap: https://evstayfinder.vercel.app/sitemap.xml
+
+## Key Directory & Editorial Hubs
+- Homepage: https://evstayfinder.vercel.app/
+- All U.S. EV-Friendly Cities: https://evstayfinder.vercel.app/all-cities
+- EV Hotel Travel Blog: https://evstayfinder.vercel.app/blog
+- About EV Stay Finder: https://evstayfinder.vercel.app/about
+- Affiliate & Editorial Disclaimer: https://evstayfinder.vercel.app/disclaimer
+
+## Programmatic City Route Patterns
+- City overview: `/<city-slug>` (e.g., `/austin`, `/los-angeles`, `/miami`)
+- Tesla charger hotels: `/tesla-charger-hotels-in-<city-slug>`
+- Hotels with EV charging: `/hotels-with-ev-charging-in-<city-slug>`
+- Pet-friendly EV hotels: `/pet-friendly-ev-hotels-in-<city-slug>`
+
+## Data Accuracy Policy
+- EV charger specifications (connector types such as NACS/J1772/CCS, kW power levels, port availability, charging fees, and pet policies) vary by property and change over time.
+- EV Stay Finder does not fabricate charger specs; travelers should always confirm live charger status and hotel policies directly with the property prior to booking.

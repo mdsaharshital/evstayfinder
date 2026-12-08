@@ -20,13 +20,17 @@ export default function HomeLatestBlogs({ latestBlogs }) {
                 "@context": "https://schema.org",
                 "@type": "BlogPosting",
                 headline: blog.title,
-                image: blog.image.src,
+                image: blog.image?.src?.startsWith("http")
+                  ? blog.image.src
+                  : `https://evstayfinder.vercel.app${
+                      blog.image?.src || "/images/evstayfinder.png"
+                    }`,
                 author: {
-                  "@type": "Person",
-                  name: "Author Name", // Replace with actual author name
+                  "@type": "Organization",
+                  name: "EV Stay Finder",
                 },
-                datePublished: blog.datePublished,
-                description: blog.excerpt, // Short description of the blog post
+                datePublished: blog.date,
+                description: blog.excerpt || blog.title,
                 url: `https://evstayfinder.vercel.app/blog/${blog.slug}`,
                 mainEntityOfPage: `https://evstayfinder.vercel.app/blog/${blog.slug}`,
               })}

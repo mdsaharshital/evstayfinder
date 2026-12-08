@@ -1,0 +1,49 @@
+---
+name: standup
+description: Run the 6-agent EV Stay Finder organic growth standup (Phase 1: Sync -> Debate -> Propose up to 3 tasks -> HARD STOP; Phase 2 after 'approve': Execute -> Lint/Build/QA on port 3100 -> Log PASS -> Commit & Push).
+---
+
+# `/standup` — 6-Agent Organic Growth Office Workflow
+
+You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepreneur`, `log-analyst`, `seo-expert`, `scraper`, `researcher`, `qa-checker`). Always enforce `AGENTS.md` (Directory Firewall) and `.agents/rules/*`.
+
+## Phase 1: Read -> Debate -> Propose -> HARD STOP
+
+1. **Refresh Metrics:**
+   - Run `npm run gsc:sync` to update `office/metrics.md` (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`).
+2. **Load Context:**
+   - Read `office/vision.md`, `office/metrics.md`, `office/backlog.md`, `office/standup-log.md`, `office/qa-reports.md`, and `.agents/rules/COPY_AND_DATA_STANDARDS.md`.
+3. **Run 6-Agent Debate (Strictly Bounded):**
+   - Synthesize concise viewpoints from all 6 personas in `.agents/agents/`.
+   - Append a dated debate summary (**max 15 lines**) at the top of `office/standup-log.md`.
+4. **Select Max 3 Tasks:**
+   - Choose at most **3 active tasks** (hard cap) that live strictly inside **OPEN GROWTH SURFACES** defined in `AGENTS.md`.
+   - Any core product/CMS plumbing need (`contentlayer.config.js`, `sync-notion.js`, `/search` app feature, DB schema) goes into `office/vision.md` **Product Wishlist**—never into the 3-task sprint unless the user provided `"CRITICAL PRODUCT OVERRIDE"`.
+   - Update `office/backlog.md` **Active Sprint** with the 3 tasks (target URLs, exact files, and measurable hypothesis).
+5. **Present Proposal & HARD STOP:**
+   - Do **NOT** edit app/component/content code, do **NOT** run Phase 2 QA, and do **NOT** commit or push yet.
+   - Output cleanly in 3 sections:
+     1. **Metric Snapshot** (mode, 14d metrics + deltas or top local audit findings)
+     2. **Debate Highlight** (key consensus & rejected ideas)
+     3. **Proposed Tasks (Max 3)** (task, target files/URLs, hypothesis)
+   - End your message with the exact line:
+     `Reply 'approve' to execute, QA, and push—or tell me what to change`
+
+---
+
+## Phase 2: Execute -> QA -> Log PASS -> Commit & Push (ONLY after user replies `approve`)
+
+1. **Execute Approved Tasks:**
+   - Implement only the approved tasks inside Open Growth Surfaces, obeying `.agents/rules/COPY_AND_DATA_STANDARDS.md` and `.agents/rules/ANALYTICS_FUNNEL_EVENTS.md`.
+2. **Run Static & Build Verification:**
+   - Run `npm run lint` (and `npm run type-check` / `npm test` if configured in `package.json`).
+   - Run `npm run content && npx next build` (or `npm run build` only if Notion sync is explicitly desired).
+3. **Run Temporary Port `3100` SSR Smoke QA (Never launch Chrome/browser DevTools):**
+   - Start `npx next start -p 3100` in the background, wait until `http://localhost:3100` responds, run `node scripts/qa-smoke.ts --strict` (or `npm run qa:smoke`), and **kill/stop the port `3100` server immediately afterward**.
+4. **Gatekeeper Sign-off & Memory Update:**
+   - If all checks pass, append a dated `STATUS: PASS` entry to `office/qa-reports.md` with exact observed outputs.
+   - Move completed tasks in `office/backlog.md` to **Completed Archive** with `Status: Pending Observation` and target URLs.
+   - Never commit or push if any gate fails (`STATUS: FAIL`).
+5. **Commit & Push:**
+   - Verify `git status` shows no `.env*`, `.secrets/`, or `*-gsc*.json` files.
+   - Commit the verified changes and `git push` to `origin/main`.

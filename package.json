@@ -8,7 +8,9 @@
     "build": "npm run sync && npm run content && next build",
     "start": "next start",
     "dev": "next dev --turbopack",
-    "lint": "next lint"
+    "lint": "next lint",
+    "gsc:sync": "node scripts/gsc-sync.ts",
+    "qa:smoke": "node scripts/qa-smoke.ts"
   },
   "dependencies": {
     "@geist-ui/react": "^2.2.5",

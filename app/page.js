@@ -64,12 +64,6 @@ export default function HomePage() {
         url: "https://evstayfinder.vercel.app/images/evstayfinder.png",
       },
     },
-    potentialAction: {
-      "@type": "SearchAction",
-      target:
-        "https://evstayfinder.vercel.app/search?query={search_term_string}",
-      "query-input": "required name=search_term_string",
-    },
   };
 
   return (
