@@ -2,6 +2,12 @@
 
 > Every commit/push from `/standup` Phase 2 requires a dated entry below with `STATUS: PASS` from `qa-checker` after running static checks, build, and `scripts/qa-smoke.ts` against `http://localhost:3100`.
 
+## 2026-12-09 — Standup Sprint #2 (14 Vacation Cities, +150 Hotels, 2 Guides & Trip.com Deep-Link Fix)
+- **STATUS:** `PASS`
+- **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `15.0s`, passed `Linting and checking validity of types ...`, and built all 13 routes (`exit 0`).
+- **Inventory & Sync (`npm run import:hotels`, `--refresh-links`, `npm run gsc:sync`):** `34` U.S. cities, `434` verified EV hotels (`+150` across 14 holiday/vacation hubs + `Beaverton` alias), `0` cities empty, `LIVE_GSC` active (`0` local compliance findings), and fixed all 434 Trip.com destination URLs to `trip.com/global-search/searchlist/search?keyword=...` (eliminating `"0 properties found"`).
+- **SSR Smoke QA (`node scripts/qa-smoke.ts --strict` on `http://localhost:3100`, stopped immediately after):** `104 PASS, 0 WARN, 0 FAIL` across `/`, `/all-cities`, `/austin`, `/atlanta`, `/key-west`, `/vail`, `/tesla-charger-hotels-in-austin`, `/hotels-with-ev-charging-in-austin`, `/pet-friendly-ev-hotels-in-austin` (`noindex, follow`), `/blog/best-hotel-chains-for-ev-charging-usa`, `/blog/winter-ev-road-trip-hotels-sun-and-ski-guide`, `/blog?tag=ev`, `/tags`, `/sitemap.xml` (`16814 bytes`), `/robots.txt`, `/llms.txt`, and `404` checks.
+
 ## 2026-12-08 — Automated Directory Migration (`CRITICAL PRODUCT OVERRIDE`)
 - **STATUS:** `PASS`
 - **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `8.0s`, passed `Linting and checking validity of types ...`, and built all 13 routes (`exit 0`, zero warnings).

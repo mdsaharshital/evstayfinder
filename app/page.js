@@ -1,6 +1,6 @@
 export const revalidate = 3600;
 
-import { allCities, allGuides } from "src/lib/directory";
+import { allCities, allGuides, allHotels } from "src/lib/directory";
 import { getWispPosts } from "src/lib/wisp";
 import HomeFAQSection from "component/HomeFAQSection";
 import CityCardGridSection from "component/CityCardGridSection";
@@ -9,23 +9,24 @@ import Link from "next/link";
 import HomeLatestBlogs from "component/HomeLatestBlogs";
 
 export const metadata = {
-  title: "EV-Friendly Hotels in the USA | Find Tesla & EV Charging Hotels",
+  title:
+    "EV-Friendly Hotels in the USA | 430+ Tesla & EV Charging Hotels",
   description:
-    "Explore top U.S. cities with EV-friendly hotels offering Tesla and universal charging stations. Compare and book the best EV hotel stays today.",
+    "Compare 430+ verified EV-friendly hotels across 34 U.S. cities. Find Tesla Destination & J1772 hotel chargers, compare hotel brands, and check rates.",
   keywords: [
     "EV hotels USA",
     "Tesla charger hotels",
     "hotels with EV charging",
+    "best hotel chains for EV charging",
     "EV-friendly hotels",
-    "pet-friendly EV hotels",
-    "Tesla-friendly accommodations",
+    "winter EV road trip hotels",
     "electric vehicle hotel directory",
     "EV stay finder",
   ],
   openGraph: {
     title: "EV-Friendly Hotels in the USA | Tesla & EV Charger Hotels",
     description:
-      "Discover EV-friendly hotels in major US cities with charging stations for Tesla and other electric vehicles.",
+      "Discover 430+ EV-friendly hotels across 34 U.S. cities with Tesla and J1772 charging stations.",
     url: "https://evstayfinder.vercel.app",
     siteName: "EV Stay Finder",
     images: [
@@ -44,9 +45,36 @@ export const metadata = {
 };
 
 export default async function HomePage() {
-  const bestEvCities = allCities.slice(0, 15);
-  const teslaCities = allCities.slice(5, 20);
-  const petCities = allCities.slice(0, 15);
+  const countsByCity = new Map();
+  for (const h of allHotels) {
+    countsByCity.set(h.citySlug, (countsByCity.get(h.citySlug) || 0) + 1);
+  }
+  const rankedCities = [...allCities].sort(
+    (a, b) =>
+      (countsByCity.get(b.slug) || 0) - (countsByCity.get(a.slug) || 0)
+  );
+
+  const teslaCities = rankedCities.slice(0, 15);
+  const bestEvCities = rankedCities.slice(5, 20);
+  const vacationSlugs = new Set([
+    "key-west",
+    "vail",
+    "palm-springs",
+    "santa-barbara",
+    "sedona",
+    "naples",
+    "tampa",
+    "savannah",
+    "charleston",
+    "asheville",
+    "flagstaff",
+    "washington",
+    "honolulu",
+    "miami",
+    "orlando",
+  ]);
+  const vacationCities = allCities.filter((c) => vacationSlugs.has(c.slug));
+
   const wispPosts = await getWispPosts(3);
   const latestBlogs = [...allGuides, ...wispPosts].slice(0, 3);
 
@@ -56,7 +84,7 @@ export default async function HomePage() {
     name: "EV Stay Finder",
     url: "https://evstayfinder.vercel.app",
     description:
-      "Find and compare EV-friendly hotels with Tesla and electric vehicle charging stations in cities across the U.S.",
+      "Find and compare EV-friendly hotels with Tesla and electric vehicle charging stations in 34 cities across the U.S.",
     publisher: {
       "@type": "Organization",
       name: "EV Stay Finder",
@@ -91,51 +119,59 @@ export default async function HomePage() {
             EV-Friendly Hotels with Charging Stations Across the USA
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Find and compare Tesla charger hotels and EV-friendly accommodations
-            in top U.S. cities. Travel sustainably and charge on the go.
+            Compare {allHotels.length} verified EV-charging hotels across{" "}
+            {allCities.length} U.S. cities—covering Tesla Destination, J1772,
+            and DC fast-charging stays.
           </p>
         </section>
 
         <div className="text-center mt-6">
-          <p>
+          <p className="text-sm sm:text-base">
             Popular:{" "}
             <Link
-              href="/tesla-charger-hotels-in-los-angeles"
+              href="/tesla-charger-hotels-in-austin"
               className="underline text-blue-600"
             >
-              Tesla Hotels in Los Angeles
+              Tesla Hotels in Austin
             </Link>{" "}
             |{" "}
             <Link
-              href="/hotels-with-ev-charging-in-miami"
+              href="/hotels-with-ev-charging-in-key-west"
               className="underline text-blue-600"
             >
-              EV Hotels in Miami
+              EV Hotels in Key West
             </Link>{" "}
             |{" "}
             <Link
-              href="/austin"
+              href="/tesla-charger-hotels-in-vail"
               className="underline text-blue-600"
             >
-              EV Hotels in Austin
+              Vail Ski EV Hotels
+            </Link>{" "}
+            |{" "}
+            <Link
+              href="/blog/best-hotel-chains-for-ev-charging-usa"
+              className="underline text-blue-600"
+            >
+              Hotel Brand EV Guide
             </Link>
           </p>
         </div>
 
         <CityCardGridSection
-          title="🔥 Tesla Charger Hotels"
+          title="🔥 Top Tesla Charger Hotel Hubs"
           slugPrefix="tesla-charger-hotels-in"
           cities={teslaCities}
         />
         <CityCardGridSection
-          title="🔋 Hotels with EV Charging"
+          title="🔋 Major City Hotels with EV Charging"
           slugPrefix="hotels-with-ev-charging-in"
           cities={bestEvCities}
         />
         <CityCardGridSection
-          title="🐶 Pet‑Friendly EV Hotels"
-          slugPrefix="pet-friendly-ev-hotels-in"
-          cities={petCities}
+          title="🌴 Winter Sun & Ski EV Getaways"
+          slugPrefix="hotels-with-ev-charging-in"
+          cities={vacationCities}
         />
 
         <section

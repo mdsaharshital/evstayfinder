@@ -138,9 +138,9 @@
     "title": "Portland",
     "slug": "portland",
     "state": "OR",
-    "aliases": ["Portland"],
-    "bodyText": "Eco-focused Pacific Northwest hotels in Portland with EV charging.",
-    "tags": ["portland", "oregon", "green stay", "eco hotels", "ev option"],
+    "aliases": ["Portland", "Beaverton"],
+    "bodyText": "Eco-focused Pacific Northwest hotels in Portland and Beaverton with EV charging.",
+    "tags": ["portland", "beaverton", "oregon", "green stay", "eco hotels", "ev option"],
     "image": { "src": "/images/city/images (2).jpeg", "width": 275, "height": 183 }
   },
   {
@@ -178,5 +178,131 @@
     "bodyText": "Seattle hotels equipped with EV charging stations.",
     "tags": ["seattle", "washington", "state hotels", "eco friendly", "charging"],
     "image": { "src": "/images/city/seattle.jpg", "width": 2120, "height": 894 }
+  },
+  {
+    "title": "Asheville",
+    "slug": "asheville",
+    "state": "NC",
+    "aliases": ["Asheville"],
+    "bodyText": "Blue Ridge Mountain hotels in Asheville with EV and Tesla charging.",
+    "tags": ["asheville", "north carolina", "mountain hotels", "ev charging"],
+    "image": { "src": "/images/aboutPagePhoto.jpg", "width": 1200, "height": 800 }
+  },
+  {
+    "title": "Charleston",
+    "slug": "charleston",
+    "state": "SC",
+    "aliases": ["Charleston", "Mount Pleasant"],
+    "bodyText": "Historic Charleston and coastal South Carolina hotels with EV charging.",
+    "tags": ["charleston", "south carolina", "historic hotels", "ev charging"],
+    "image": { "src": "/images/city/new-orleans.jpg", "width": 539, "height": 360 }
+  },
+  {
+    "title": "Flagstaff",
+    "slug": "flagstaff",
+    "state": "AZ",
+    "aliases": ["Flagstaff"],
+    "bodyText": "Flagstaff and Grand Canyon gateway hotels equipped with EV chargers.",
+    "tags": ["flagstaff", "arizona", "road trip", "ev charging"],
+    "image": { "src": "/images/city/phoenix.jpg", "width": 1280, "height": 700 }
+  },
+  {
+    "title": "Houston",
+    "slug": "houston",
+    "state": "TX",
+    "aliases": ["Houston"],
+    "bodyText": "Houston hotels offering overnight EV and Tesla destination charging.",
+    "tags": ["houston", "texas", "city hotels", "ev charging"],
+    "image": { "src": "/images/city/austin.jpg", "width": 1020, "height": 498 }
+  },
+  {
+    "title": "Key West",
+    "slug": "key-west",
+    "state": "FL",
+    "aliases": ["Key West"],
+    "bodyText": "Florida Keys and Key West vacation hotels with EV charging access.",
+    "tags": ["key west", "florida keys", "island hotels", "tesla charger"],
+    "image": { "src": "/images/city/miami.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "Naples",
+    "slug": "naples",
+    "state": "FL",
+    "aliases": ["Naples"],
+    "bodyText": "Gulf Coast resorts and hotels in Naples with EV charging stations.",
+    "tags": ["naples", "florida", "gulf coast", "ev charging"],
+    "image": { "src": "/images/city/honolulu.jpg", "width": 1500, "height": 1000 }
+  },
+  {
+    "title": "Palm Springs",
+    "slug": "palm-springs",
+    "state": "CA",
+    "aliases": ["Palm Springs", "Palm Desert", "Rancho Mirage"],
+    "bodyText": "Palm Springs and Coachella Valley desert hotels with EV charging.",
+    "tags": ["palm springs", "california", "desert resort", "tesla charger"],
+    "image": { "src": "/images/city/phoenix.jpg", "width": 1280, "height": 700 }
+  },
+  {
+    "title": "San Antonio",
+    "slug": "san-antonio",
+    "state": "TX",
+    "aliases": ["San Antonio"],
+    "bodyText": "San Antonio River Walk and Hill Country hotels with EV chargers.",
+    "tags": ["san antonio", "texas", "river walk", "ev charging"],
+    "image": { "src": "/images/city/sa.webp", "width": 1200, "height": 800 }
+  },
+  {
+    "title": "Santa Barbara",
+    "slug": "santa-barbara",
+    "state": "CA",
+    "aliases": ["Santa Barbara", "Goleta"],
+    "bodyText": "Coastal Santa Barbara hotels with EV and Tesla charging stations.",
+    "tags": ["santa barbara", "california", "coastal hotels", "tesla charger"],
+    "image": { "src": "/images/city/sd.jpeg", "width": 300, "height": 168 }
+  },
+  {
+    "title": "Savannah",
+    "slug": "savannah",
+    "state": "GA",
+    "aliases": ["Savannah"],
+    "bodyText": "Historic Savannah hotels with convenient overnight EV charging.",
+    "tags": ["savannah", "georgia", "historic stays", "ev charging"],
+    "image": { "src": "/images/city/atlanta.jpg", "width": 612, "height": 408 }
+  },
+  {
+    "title": "Sedona",
+    "slug": "sedona",
+    "state": "AZ",
+    "aliases": ["Sedona"],
+    "bodyText": "Red-rock Sedona retreats and hotels with EV charging stations.",
+    "tags": ["sedona", "arizona", "desert retreat", "ev charging"],
+    "image": { "src": "/images/city/denver.jpeg", "width": 338, "height": 149 }
+  },
+  {
+    "title": "Tampa",
+    "slug": "tampa",
+    "state": "FL",
+    "aliases": ["Tampa", "St. Petersburg"],
+    "bodyText": "Tampa Bay and St. Petersburg hotels offering EV charging options.",
+    "tags": ["tampa", "florida", "bay area", "tesla charger"],
+    "image": { "src": "/images/city/orlando.jpg", "width": 1800, "height": 1200 }
+  },
+  {
+    "title": "Vail",
+    "slug": "vail",
+    "state": "CO",
+    "aliases": ["Vail", "Avon", "Beaver Creek"],
+    "bodyText": "Colorado ski-corridor hotels in Vail and Beaver Creek with EV charging.",
+    "tags": ["vail", "colorado", "ski hotels", "tesla charger"],
+    "image": { "src": "/images/city/salt-lake-city.jpg", "width": 1200, "height": 800 }
+  },
+  {
+    "title": "Washington",
+    "slug": "washington",
+    "state": "DC",
+    "aliases": ["Washington"],
+    "bodyText": "Washington, D.C. downtown and neighborhood hotels with EV chargers.",
+    "tags": ["washington dc", "dc hotels", "east coast", "ev charging"],
+    "image": { "src": "/images/city/boston.jpg", "width": 1920, "height": 1200 }
   }
 ]

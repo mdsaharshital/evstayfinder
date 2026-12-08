@@ -1,6 +1,8 @@
 import {
+  allCities,
   getCityBySlug,
   getHotelsForCity,
+  isTeslaHotel,
   allGuides,
 } from "src/lib/directory";
 import { getWispPosts } from "src/lib/wisp";
@@ -44,15 +46,17 @@ export async function generateMetadata({ params }) {
 
   const prefixTitle = extractSlugPrefix(slug);
   const hotels = getHotelsForCity(city.slug, prefixTitle);
+  const teslaCount = hotels.filter(isTeslaHotel).length;
   const capitalizedPrefix = formatPrefixTitle(prefixTitle);
 
   const fullTitle = prefixTitle
     ? `${capitalizedPrefix} in ${city.title}`
     : `${city.title} EV-Friendly Hotels`;
 
-  const description = prefixTitle
-    ? `Explore ${capitalizedPrefix} in ${city.title}. Compare hotel stays and verify EV charging options before booking.`
-    : `Explore EV-friendly hotels in ${city.title}. Compare hotel stays and verify EV charging options before booking.`;
+  const description =
+    hotels.length > 0
+      ? `Compare ${hotels.length} verified ${capitalizedPrefix.toLowerCase()} in ${city.title} (${teslaCount} Tesla-compatible). Check connector types, street addresses, and rates before booking.`
+      : `Explore ${capitalizedPrefix} in ${city.title}. Compare hotel stays and verify EV charging options before booking.`;
 
   const imageUrl = toAbsoluteUrl(city.image?.src);
   const canonicalUrl = `${BASE_URL}/${slug}`;
@@ -235,6 +239,18 @@ export default async function CityPage({ params }) {
           availability directly with the property before arrival.
         </p>
 
+        {city.image?.src && (
+          <div className="relative mt-6 h-52 sm:h-64 w-full overflow-hidden rounded-2xl border border-gray-200">
+            <Image
+              src={city.image.src}
+              alt={`${capitalizedPrefix} in ${city.title}`}
+              fill
+              className="object-cover"
+              priority
+            />
+          </div>
+        )}
+
         {city.bodyText && (
           <article className="pt-4 prose max-w-none">{city.bodyText}</article>
         )}
@@ -379,6 +395,35 @@ export default async function CityPage({ params }) {
             </ul>
           </section>
         )}
+
+        <section
+          aria-labelledby="more-cities-heading"
+          className="mt-14 pt-8 border-t border-gray-200"
+        >
+          <h2 id="more-cities-heading" className="text-xl font-bold mb-4">
+            Explore More EV-Friendly Cities
+          </h2>
+          <div className="flex flex-wrap gap-3 text-sm">
+            {allCities
+              .filter((c) => c.slug !== city.slug)
+              .slice(0, 12)
+              .map((other) => (
+                <Link
+                  key={other.slug}
+                  href={`/${other.slug}`}
+                  className="rounded-full border border-gray-200 px-3 py-1 text-gray-700 hover:border-[#ff8b94] hover:text-[#ff8b94]"
+                >
+                  {other.title}, {other.state}
+                </Link>
+              ))}
+            <Link
+              href="/all-cities"
+              className="rounded-full border border-[#ff8b94] px-3 py-1 text-[#ff8b94] font-medium"
+            >
+              View All {allCities.length} Cities →
+            </Link>
+          </div>
+        </section>
       </main>
     </>
   );

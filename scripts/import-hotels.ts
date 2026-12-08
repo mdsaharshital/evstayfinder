@@ -107,11 +107,12 @@ function normalizeAddress(addr: string | null | undefined): string {
 
 function buildTripSearchUrl(
   title: string,
-  cityTitle: string,
-  state: string
+  cityTitle: string
 ): string {
-  const query = `${title} ${cityTitle}${state ? ` ${state}` : ""}`.trim();
-  return `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(query)}`;
+  const query = `${title} ${cityTitle}`.trim();
+  return `https://www.trip.com/global-search/searchlist/search?keyword=${encodeURIComponent(
+    query
+  )}`;
 }
 
 function buildTemplateAffiliateLink(
@@ -121,9 +122,9 @@ function buildTemplateAffiliateLink(
   template: string,
   subId?: string
 ): string {
-  const destUrl = buildTripSearchUrl(title, cityTitle, state);
+  const destUrl = buildTripSearchUrl(title, cityTitle);
   if (!template) return destUrl;
-  const query = `${title} ${cityTitle}${state ? ` ${state}` : ""}`.trim();
+  const query = `${title} ${cityTitle}`.trim();
   let built = template
     .replace(/\{url\}/g, encodeURIComponent(destUrl))
     .replace(/\{rawUrl\}/g, destUrl)
@@ -156,7 +157,7 @@ async function createTravelpayoutsLinksBatch(
       marker,
       shorten,
       links: chunk.map((h) => ({
-        url: buildTripSearchUrl(h.title, h.city, h.state),
+        url: buildTripSearchUrl(h.title, h.city),
         sub_id: h.slug.slice(0, 64),
       })),
     };

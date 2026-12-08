@@ -246,11 +246,15 @@ async function main() {
   await checkHtmlRoute("/all-cities");
   await checkHtmlRoute("/austin");
   await checkHtmlRoute("/atlanta");
+  await checkHtmlRoute("/key-west");
+  await checkHtmlRoute("/vail");
   await checkHtmlRoute("/tesla-charger-hotels-in-austin");
   await checkHtmlRoute("/hotels-with-ev-charging-in-austin");
   await checkHtmlRoute("/pet-friendly-ev-hotels-in-austin", {
     expectNoIndex: true,
   });
+  await checkHtmlRoute("/blog/best-hotel-chains-for-ev-charging-usa");
+  await checkHtmlRoute("/blog/winter-ev-road-trip-hotels-sun-and-ski-guide");
   await checkHtmlRoute("/disclaimer");
   await checkHtmlRoute("/privacy");
   await checkHtmlRoute("/terms");
