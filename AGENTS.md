@@ -44,7 +44,7 @@ Agents executing approved `/standup` tasks may freely read, create, and edit wit
   - `component/*` (`Navbar.jsx`, `Footer.jsx`, `CityCardGridSection.jsx`, `HomeFAQSection.jsx`, `HomeLatestBlogs.jsx`, `ViewAllCitiesLink.jsx`, `BlogStructuredData.jsx`, plus new growth/UI components)
 - **Blog, directory data & assets:**
   - `app/blog/page.jsx`, `app/blog/[slug]/page.jsx`
-  - `data/cities.json`, `data/hotels.json`, `data/inbox/`, `public/images/`
+  - `data/cities.json`, `data/hotels.json`, `data/guides.json`, `data/inbox/`, `public/images/`
 - **Crawl, indexing & AI discovery surfaces:**
   - `app/sitemap.xml/route.js`
   - `public/robots.txt`

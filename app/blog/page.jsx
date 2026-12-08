@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { format } from "date-fns";
 import { wisp } from "src/lib/wisp";
+import { allGuides } from "src/lib/directory";
 
 const BASE_URL = "https://evstayfinder.vercel.app";
 const POSTS_PER_PAGE = parseInt(process.env.POSTS_PER_PAGE || "6", 10);
@@ -59,15 +60,33 @@ export default async function BlogPage({ searchParams }) {
   const sp = await searchParams;
   const activeTag = typeof sp?.tag === "string" ? sp.tag.trim() : "";
 
-  let posts = [];
+  let wispPosts = [];
   try {
     const result = await wisp.getPosts({
       limit: activeTag ? 100 : POSTS_PER_PAGE,
     });
-    posts = result?.posts || [];
+    wispPosts = result?.posts || [];
   } catch {
-    posts = [];
+    wispPosts = [];
   }
+
+  const normalizedLocal = allGuides.map((g) => ({
+    id: g.slug,
+    slug: g.slug,
+    title: g.title,
+    description: g.description || g.excerpt || "",
+    image: g.image || "/images/evstayfinder.png",
+    publishedAt: g.publishedAt || g.createdAt,
+    updatedAt: g.updatedAt || g.publishedAt || g.createdAt,
+    tags: (g.tags || []).map((name) => ({ id: name, name })),
+  }));
+
+  const seenSlugs = new Set();
+  const posts = [...normalizedLocal, ...wispPosts].filter((p) => {
+    if (!p?.slug || seenSlugs.has(p.slug)) return false;
+    seenSlugs.add(p.slug);
+    return true;
+  });
 
   const filteredPosts = activeTag
     ? posts.filter((post) =>

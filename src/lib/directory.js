@@ -1,11 +1,17 @@
 import citiesData from "../../data/cities.json";
 import hotelsData from "../../data/hotels.json";
+import guidesData from "../../data/guides.json";
 
 export const allCities = citiesData;
 export const allHotels = hotelsData;
+export const allGuides = guidesData;
 
 export function getCityBySlug(slug) {
   return allCities.find((c) => c.slug === slug) || null;
+}
+
+export function getGuideBySlug(slug) {
+  return allGuides.find((g) => g.slug === slug) || null;
 }
 
 export function isTeslaHotel(hotel) {

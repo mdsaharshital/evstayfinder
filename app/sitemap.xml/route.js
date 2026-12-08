@@ -1,4 +1,4 @@
-import { allCities, getHotelsForCity } from "src/lib/directory";
+import { allCities, allGuides, getHotelsForCity } from "src/lib/directory";
 import { NextResponse } from "next/server";
 import { getWispPosts } from "src/lib/wisp";
 
@@ -42,9 +42,12 @@ export async function GET() {
     )
   );
 
-  const posts = await getWispPosts(1000);
-  const blogPages = posts.map((post) =>
-    urlEntry(`${BASE_URL}/blog/${post.slug}`, "monthly", "0.7")
+  const wispPosts = await getWispPosts(1000);
+  const blogSlugs = Array.from(
+    new Set([...allGuides.map((g) => g.slug), ...wispPosts.map((p) => p.slug)])
+  );
+  const blogPages = blogSlugs.map((slug) =>
+    urlEntry(`${BASE_URL}/blog/${slug}`, "monthly", "0.7")
   );
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

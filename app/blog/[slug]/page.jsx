@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { wisp } from "src/lib/wisp";
+import { getGuideBySlug } from "src/lib/directory";
 import { notFound } from "next/navigation";
 
 const BASE_URL = "https://evstayfinder.vercel.app";
@@ -37,10 +38,27 @@ export function BlogStructuredData({ blog }) {
   );
 }
 
+async function loadPostOrGuide(slug) {
+  const local = getGuideBySlug(slug);
+  if (local) {
+    return {
+      ...local,
+      tags: (local.tags || []).map((t) =>
+        typeof t === "string" ? { name: t } : t
+      ),
+    };
+  }
+  try {
+    const result = await wisp.getPost(slug);
+    return result?.post || null;
+  } catch {
+    return null;
+  }
+}
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const result = await wisp.getPost(slug);
-  const post = result?.post;
+  const post = await loadPostOrGuide(slug);
   if (!post) return notFound();
 
   const fullUrl = `${BASE_URL}/blog/${slug}`;
@@ -87,11 +105,10 @@ export async function generateMetadata({ params }) {
 
 export default async function BlogPost({ params }) {
   const { slug } = await params;
-  const result = await wisp.getPost(slug);
-  if (!result?.post) return notFound();
+  const post = await loadPostOrGuide(slug);
+  if (!post) return notFound();
 
-  const { title, publishedAt, createdAt, content, tags, excerpt, image } =
-    result.post;
+  const { title, publishedAt, createdAt, content, tags, excerpt, image } = post;
   const imageSrc =
     typeof image === "string" ? image : image?.url || null;
 
@@ -106,7 +123,7 @@ export default async function BlogPost({ params }) {
 
   return (
     <article className="max-w-4xl mx-auto p-6">
-      <BlogStructuredData blog={result.post} />
+      <BlogStructuredData blog={post} />
 
       {imageSrc && (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl mb-6">

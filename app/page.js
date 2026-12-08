@@ -1,6 +1,6 @@
 export const revalidate = 3600;
 
-import { allCities } from "src/lib/directory";
+import { allCities, allGuides } from "src/lib/directory";
 import { getWispPosts } from "src/lib/wisp";
 import HomeFAQSection from "component/HomeFAQSection";
 import CityCardGridSection from "component/CityCardGridSection";
@@ -47,7 +47,8 @@ export default async function HomePage() {
   const bestEvCities = allCities.slice(0, 15);
   const teslaCities = allCities.slice(5, 20);
   const petCities = allCities.slice(0, 15);
-  const latestBlogs = await getWispPosts(3);
+  const wispPosts = await getWispPosts(3);
+  const latestBlogs = [...allGuides, ...wispPosts].slice(0, 3);
 
   const schemaOrgMarkup = {
     "@context": "https://schema.org",

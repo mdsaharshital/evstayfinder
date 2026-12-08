@@ -1,4 +1,8 @@
-import { getCityBySlug, getHotelsForCity } from "src/lib/directory";
+import {
+  getCityBySlug,
+  getHotelsForCity,
+  allGuides,
+} from "src/lib/directory";
 import { getWispPosts } from "src/lib/wisp";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -108,15 +112,17 @@ export default async function CityPage({ params }) {
   const hotels = getHotelsForCity(city.slug, prefix);
   const capitalizedPrefix = formatPrefixTitle(prefix);
 
-  const allPosts = await getWispPosts(20);
+  const wispPosts = await getWispPosts(20);
+  const allPosts = [...allGuides, ...wispPosts];
   const relatedBlogs = allPosts.filter((b) => {
     const titleMatch = b.title?.toLowerCase().includes(city.title.toLowerCase());
-    const descMatch = b.description
-      ?.toLowerCase()
+    const descMatch = (b.description || b.excerpt || "")
+      .toLowerCase()
       .includes(city.title.toLowerCase());
-    const tagMatch = (b.tags || []).some((t) =>
-      t.name?.toLowerCase().includes(city.slug)
-    );
+    const tagMatch = (b.tags || []).some((t) => {
+      const name = typeof t === "string" ? t : t.name;
+      return name?.toLowerCase().includes(city.slug);
+    });
     return titleMatch || descMatch || tagMatch;
   });
 

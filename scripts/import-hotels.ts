@@ -91,10 +91,7 @@ function cleanHotelName(raw: string): string {
       /\s*[-–|]\s*(Tesla Destination( Charger)?|Tesla Supercharger|ChargePoint|Blink|EVgo|SemaConnect|Volta|Shell Recharge|FLO)\b.*$/i,
       ""
     )
-    .replace(
-      /\s*\((Tesla Destination|ChargePoint|Blink|EVgo)\)\s*$/i,
-      ""
-    )
+    .replace(/\s*\((Tesla Destination|ChargePoint|Blink|EVgo)\)\s*$/i, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -108,21 +105,105 @@ function normalizeAddress(addr: string | null | undefined): string {
     .trim();
 }
 
-function buildAffiliateLink(
+function buildTripSearchUrl(
+  title: string,
+  cityTitle: string,
+  state: string
+): string {
+  const query = `${title} ${cityTitle}${state ? ` ${state}` : ""}`.trim();
+  return `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(query)}`;
+}
+
+function buildTemplateAffiliateLink(
   title: string,
   cityTitle: string,
   state: string,
-  template: string
+  template: string,
+  subId?: string
 ): string {
-  const query = `${title} ${cityTitle}${state ? ` ${state}` : ""}`.trim();
-  const destUrl = `https://www.trip.com/hotels/list?keyword=${encodeURIComponent(
-    query
-  )}`;
+  const destUrl = buildTripSearchUrl(title, cityTitle, state);
   if (!template) return destUrl;
-  return template
+  const query = `${title} ${cityTitle}${state ? ` ${state}` : ""}`.trim();
+  let built = template
     .replace(/\{url\}/g, encodeURIComponent(destUrl))
     .replace(/\{rawUrl\}/g, destUrl)
     .replace(/\{query\}/g, encodeURIComponent(query));
+  if (subId && built.includes("tp.media/r") && !built.includes("sub_id=")) {
+    built += `&sub_id=${encodeURIComponent(subId)}`;
+  }
+  return built;
+}
+
+/**
+ * Uses Travelpayouts Partner Links API (POST https://api.travelpayouts.com/links/v1/create)
+ * when TRAVELPAYOUTS_API_TOKEN is configured in .env.local (max 10 links/request).
+ */
+async function createTravelpayoutsLinksBatch(
+  hotels: HotelRecord[],
+  token: string,
+  trs: number,
+  marker: number,
+  shorten = true
+): Promise<Map<string, string>> {
+  const created = new Map<string, string>();
+  const targets = hotels.filter((h) => !h.customAffiliateLink);
+  if (!token || !trs || !marker || targets.length === 0) return created;
+
+  for (let i = 0; i < targets.length; i += 10) {
+    const chunk = targets.slice(i, i + 10);
+    const payload = {
+      trs,
+      marker,
+      shorten,
+      links: chunk.map((h) => ({
+        url: buildTripSearchUrl(h.title, h.city, h.state),
+        sub_id: h.slug.slice(0, 64),
+      })),
+    };
+
+    const res = await fetch("https://api.travelpayouts.com/links/v1/create", {
+      method: "POST",
+      headers: {
+        "X-Access-Token": token,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(payload),
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      console.warn(
+        `[travelpayouts-api] Batch ${i / 10 + 1} failed (${res.status}): ${errText}`
+      );
+      continue;
+    }
+
+    const data = (await res.json()) as {
+      result?: {
+        links?: Array<{
+          url?: string;
+          partner_url?: string;
+          code?: string;
+          message?: string;
+        }>;
+      };
+    };
+
+    const outLinks = data.result?.links || [];
+    chunk.forEach((hotel, idx) => {
+      const item = outLinks[idx];
+      if (item?.partner_url) {
+        created.set(hotel.slug, item.partner_url);
+      }
+    });
+
+    // Respect 100 req/min rate limit politely
+    if (i + 10 < targets.length) {
+      await new Promise((r) => setTimeout(r, 650));
+    }
+  }
+
+  return created;
 }
 
 function deriveVerifiedTags(hotel: {
@@ -211,7 +292,6 @@ function mergeHotelIntoMap(
     return;
   }
 
-  // Merge verified connector & port totals if multiple charger banks exist at same hotel
   const mergedConnectors = Array.from(
     new Set([...existing.connectors, ...incoming.connectors])
   );
@@ -236,7 +316,7 @@ function mergeHotelIntoMap(
       incoming.chargingFee !== null ? incoming.chargingFee : existing.chargingFee,
     affiliateLink: incoming.customAffiliateLink
       ? incoming.affiliateLink
-      : existing.affiliateLink,
+      : existing.affiliateLink || incoming.affiliateLink,
     customAffiliateLink:
       existing.customAffiliateLink || incoming.customAffiliateLink,
     image: incoming.image || existing.image,
@@ -244,6 +324,75 @@ function mergeHotelIntoMap(
   };
   merged.tags = deriveVerifiedTags(merged);
   map.set(dedupeKey, merged);
+}
+
+/**
+ * Discovery Scout (`--discover`): scans NLR AFDC across priority states (or --state=XX)
+ * for high-potential U.S. cities NOT yet in data/cities.json so /standup can propose
+ * data-backed city expansions for user approval.
+ */
+async function discoverExpansionOpportunities(
+  cities: CityRecord[],
+  apiKey: string
+) {
+  const stateFilter = getArgValue("--state=");
+  const statesToScan = stateFilter
+    ? [stateFilter.toUpperCase()]
+    : ["CA", "TX", "FL", "NC", "VA", "AZ", "CO", "WA", "NY", "GA"];
+
+  const coveredNames = new Set<string>();
+  for (const c of cities) {
+    coveredNames.add(`${c.title.toLowerCase()}::${c.state.toUpperCase()}`);
+    for (const a of c.aliases || []) {
+      coveredNames.add(`${a.toLowerCase()}::${c.state.toUpperCase()}`);
+    }
+  }
+
+  const candidates = new Map<
+    string,
+    { city: string; state: string; count: number; teslaCount: number }
+  >();
+
+  for (const state of statesToScan) {
+    const url = `https://developer.nlr.gov/api/alt-fuel-stations/v1.json?fuel_type=ELEC&facility_type=HOTEL&status=E&limit=all&state=${encodeURIComponent(
+      state
+    )}&api_key=${encodeURIComponent(apiKey)}`;
+    const res = await fetch(url);
+    if (!res.ok) continue;
+    const json = (await res.json()) as { fuel_stations?: AfdcStation[] };
+    for (const st of json.fuel_stations || []) {
+      const cityName = (st.city || "").trim();
+      const stCode = (st.state || state).trim().toUpperCase();
+      if (!cityName) continue;
+      const key = `${cityName.toLowerCase()}::${stCode}`;
+      if (coveredNames.has(key)) continue;
+
+      const cur = candidates.get(key) || {
+        city: cityName,
+        state: stCode,
+        count: 0,
+        teslaCount: 0,
+      };
+      cur.count++;
+      const isTesla =
+        (st.ev_connector_types || []).some((c) => /tesla|nacs/i.test(c)) ||
+        /tesla/i.test(st.ev_network || "");
+      if (isTesla) cur.teslaCount++;
+      candidates.set(key, cur);
+    }
+  }
+
+  const ranked = [...candidates.values()]
+    .filter((c) => c.count >= 4)
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 20);
+
+  console.log("\n[discover] Top Uncovered U.S. EV-Hotel Cities (NLR AFDC):");
+  console.log("| City | State | Verified EV Hotel Stations | Tesla Stations |");
+  console.log("| --- | --- | ---: | ---: |");
+  for (const c of ranked) {
+    console.log(`| ${c.city} | ${c.state} | ${c.count} | ${c.teslaCount} |`);
+  }
 }
 
 async function importFromAfdc(
@@ -309,6 +458,7 @@ async function importFromAfdc(
       const rawName = (st.station_name || "").trim();
       if (!rawName) continue;
       const cleanName = cleanHotelName(rawName) || rawName;
+      const slug = slugify(`${cleanName}-${city.slug}`);
       const connectors = Array.isArray(st.ev_connector_types)
         ? st.ev_connector_types.map((c) => String(c).toUpperCase())
         : [];
@@ -321,7 +471,7 @@ async function importFromAfdc(
       const record: HotelRecord = {
         id: `afdc-${st.id}`,
         title: cleanName,
-        slug: slugify(`${cleanName}-${city.slug}`),
+        slug,
         citySlug: city.slug,
         city: st.city || city.title,
         state: st.state || city.state,
@@ -336,11 +486,12 @@ async function importFromAfdc(
         petFriendly: null,
         chargingFee: null,
         tags: [],
-        affiliateLink: buildAffiliateLink(
+        affiliateLink: buildTemplateAffiliateLink(
           cleanName,
           city.title,
           city.state,
-          affiliateTemplate
+          affiliateTemplate,
+          slug
         ),
         customAffiliateLink: false,
         image: null,
@@ -351,7 +502,6 @@ async function importFromAfdc(
       mergeHotelIntoMap(cityBucket, record);
     }
 
-    // Sort richest port counts first before applying per-city cap
     const sortedCityHotels = [...cityBucket.values()].sort((a, b) => {
       const portsA = (a.level2Ports || 0) + (a.dcfcPorts || 0) * 2;
       const portsB = (b.level2Ports || 0) + (b.dcfcPorts || 0) * 2;
@@ -437,6 +587,7 @@ function importFromCsv(
         continue;
       }
 
+      const slug = slugify(`${title}-${citySlug}`);
       const connectors = (row.connectors || "")
         .split(/[;|,]/)
         .map((s) => s.trim().toUpperCase())
@@ -445,9 +596,9 @@ function importFromCsv(
       const imageUrl = (row.imageUrl || "").trim();
 
       const record: HotelRecord = {
-        id: `csv-${slugify(`${title}-${citySlug}`)}`,
+        id: `csv-${slug}`,
         title,
-        slug: slugify(`${title}-${citySlug}`),
+        slug,
         citySlug,
         city: city.title,
         state: (row.state || city.state).trim().toUpperCase(),
@@ -464,7 +615,13 @@ function importFromCsv(
         tags: [],
         affiliateLink:
           customLink ||
-          buildAffiliateLink(title, city.title, city.state, affiliateTemplate),
+          buildTemplateAffiliateLink(
+            title,
+            city.title,
+            city.state,
+            affiliateTemplate,
+            slug
+          ),
         customAffiliateLink: Boolean(customLink),
         image: imageUrl ? { src: imageUrl, width: 1200, height: 800 } : null,
         source: "CSV",
@@ -495,8 +652,27 @@ async function main() {
     process.env.AFFILIATE_LINK_TEMPLATE ||
     ""
   ).trim();
+  const tpToken = (
+    envLocal.TRAVELPAYOUTS_API_TOKEN ||
+    process.env.TRAVELPAYOUTS_API_TOKEN ||
+    ""
+  ).trim();
+  const tpTrs = Number.parseInt(
+    envLocal.TRAVELPAYOUTS_TRS || process.env.TRAVELPAYOUTS_TRS || "0",
+    10
+  );
+  const tpMarker = Number.parseInt(
+    envLocal.TRAVELPAYOUTS_MARKER || process.env.TRAVELPAYOUTS_MARKER || "0",
+    10
+  );
 
   const cities = JSON.parse(fs.readFileSync(CITIES_PATH, "utf8")) as CityRecord[];
+
+  if (process.argv.includes("--discover")) {
+    await discoverExpansionOpportunities(cities, apiKey);
+    return;
+  }
+
   const existingHotels = fs.existsSync(HOTELS_PATH)
     ? (JSON.parse(fs.readFileSync(HOTELS_PATH, "utf8")) as HotelRecord[])
     : [];
@@ -509,16 +685,17 @@ async function main() {
         ? h
         : {
             ...h,
-            affiliateLink: buildAffiliateLink(
+            affiliateLink: buildTemplateAffiliateLink(
               h.title,
               h.city,
               h.state,
-              affiliateTemplate
+              affiliateTemplate,
+              h.slug
             ),
           }
     );
     console.log(
-      `[import:hotels] Refreshed affiliate links on ${updatedHotels.length} hotel record(s).`
+      `[import:hotels] Refreshed template links on ${updatedHotels.length} hotel record(s).`
     );
   } else if (process.argv.includes("--csv")) {
     updatedHotels = importFromCsv(cities, existingHotels, affiliateTemplate);
@@ -528,6 +705,33 @@ async function main() {
       existingHotels,
       apiKey,
       affiliateTemplate
+    );
+  }
+
+  // Upgrade affiliate links via Travelpayouts Partner Links API when token is available
+  if (tpToken && tpTrs > 0 && tpMarker > 0) {
+    const shorten = !process.argv.includes("--long-links");
+    console.log(
+      `[travelpayouts-api] Creating official partner links (shorten=${shorten}, sub_id=hotel.slug)...`
+    );
+    const tpMap = await createTravelpayoutsLinksBatch(
+      updatedHotels,
+      tpToken,
+      tpTrs,
+      tpMarker,
+      shorten
+    );
+    let upgraded = 0;
+    updatedHotels = updatedHotels.map((h) => {
+      const apiUrl = tpMap.get(h.slug);
+      if (apiUrl) {
+        upgraded++;
+        return { ...h, affiliateLink: apiUrl };
+      }
+      return h;
+    });
+    console.log(
+      `[travelpayouts-api] Upgraded ${upgraded} hotel link(s) via Travelpayouts Partner Links API.`
     );
   }
 

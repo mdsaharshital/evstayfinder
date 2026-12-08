@@ -1,6 +1,6 @@
 export const revalidate = 3600;
 
-import { allCities } from "src/lib/directory";
+import { allCities, allGuides } from "src/lib/directory";
 import { getWispPosts } from "src/lib/wisp";
 import Link from "next/link";
 
@@ -28,9 +28,10 @@ export default async function TagsPage() {
       if (tag?.trim()) tagSet.add(tag.trim());
     }
   }
-  for (const post of posts) {
+  for (const post of [...allGuides, ...posts]) {
     for (const tag of post.tags || []) {
-      if (tag?.name?.trim()) tagSet.add(tag.name.trim());
+      const name = typeof tag === "string" ? tag : tag?.name;
+      if (name?.trim()) tagSet.add(name.trim());
     }
   }
 

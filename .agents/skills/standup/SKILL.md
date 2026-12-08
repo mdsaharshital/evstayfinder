@@ -9,16 +9,17 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
 
 ## Phase 1: Read -> Debate -> Propose -> HARD STOP
 
-1. **Refresh Metrics:**
+1. **Refresh Metrics & Discovery:**
    - Run `npm run gsc:sync` to update `office/metrics.md` (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`).
+   - Optionally run `node scripts/import-hotels.ts --discover` when proposing city/hotel expansion based on GSC trends or EV highway corridors.
 2. **Load Context:**
    - Read `office/vision.md`, `office/metrics.md`, `office/backlog.md`, `office/standup-log.md`, `office/qa-reports.md`, and `.agents/rules/COPY_AND_DATA_STANDARDS.md`.
 3. **Run 6-Agent Debate (Strictly Bounded):**
    - Synthesize concise viewpoints from all 6 personas in `.agents/agents/`.
    - Append a dated debate summary (**max 15 lines**) at the top of `office/standup-log.md`.
 4. **Select Max 3 Tasks:**
-   - Choose at most **3 active tasks** (hard cap) that live strictly inside **OPEN GROWTH SURFACES** defined in `AGENTS.md`.
-   - Any core product/CMS plumbing need (`contentlayer.config.js`, `sync-notion.js`, `/search` app feature, DB schema) goes into `office/vision.md` **Product Wishlist**—never into the 3-task sprint unless the user provided `"CRITICAL PRODUCT OVERRIDE"`.
+   - Choose at most **3 active tasks** (hard cap) that live strictly inside **OPEN GROWTH SURFACES** defined in `AGENTS.md` (e.g., adding high-potential cities/hotels via `import-hotels.ts` + Travelpayouts affiliate links, generating cover images into `public/images/`, publishing supporting guides in `data/guides.json`, or optimizing striking-distance SEO/CTAs).
+   - Any core product/CMS plumbing need (`src/lib/directory.js`, `src/lib/wisp.js`, `/search` app feature) goes into `office/vision.md` **Product Wishlist**—never into the 3-task sprint unless the user provided `"CRITICAL PRODUCT OVERRIDE"`.
    - Update `office/backlog.md` **Active Sprint** with the 3 tasks (target URLs, exact files, and measurable hypothesis).
 5. **Present Proposal & HARD STOP:**
    - Do **NOT** edit app/component/content code, do **NOT** run Phase 2 QA, and do **NOT** commit or push yet.
@@ -35,6 +36,7 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
 
 1. **Execute Approved Tasks:**
    - Implement only the approved tasks inside Open Growth Surfaces, obeying `.agents/rules/COPY_AND_DATA_STANDARDS.md` and `.agents/rules/ANALYTICS_FUNNEL_EVENTS.md`.
+   - When expanding listings/guides: import verified hotels (`npm run import:hotels` / `npm run import:csv`), generate or link clean cover images in `public/images/`, attach Travelpayouts affiliate links (`TRAVELPAYOUTS_API_TOKEN` or `AFFILIATE_LINK_TEMPLATE`), and write supporting guides in `data/guides.json`.
 2. **Run Static & Build Verification:**
    - Run `npm run lint` (and `npm run type-check` / `npm test` if configured in `package.json`).
    - Run `npm run build` (`next build`).

@@ -17,7 +17,7 @@ This file documents non-secret infrastructure, environment key names, and owners
   - **CSV Drop-In:** Reads `data/inbox/*.csv` (`npm run import:csv`) using `data/inbox/hotels-template.csv` schema.
 - **Affiliate Monetization (Travelpayouts / Trip.com):**
   - Project `evstayfinder` on Travelpayouts (`marker=651007`, `trs=440664`, Trip.com `p=8980`, `campaign_id=121`).
-  - Configured via `AFFILIATE_LINK_TEMPLATE` in `.env.local` so `import-hotels.ts` (and `--refresh-links`) generates tracked deep links automatically without hardcoding network secrets.
+  - Configured via `AFFILIATE_LINK_TEMPLATE` and optional `TRAVELPAYOUTS_API_TOKEN` (`TRAVELPAYOUTS_TRS`, `TRAVELPAYOUTS_MARKER`) in `.env.local` so `scripts/import-hotels.ts` can auto-create official `tpx.lt` partner links with per-hotel `sub_id` tracking via `POST https://api.travelpayouts.com/links/v1/create`.
 - **Wisp CMS (`src/lib/wisp.js`):**
   - Env keys in `.env`: `WISP_BLOGID`, `POSTS_PER_PAGE`
   - Powers `/blog`, `/blog/[slug]`, homepage `HomeLatestBlogs`, city `relatedBlogs`, and blog URLs in `app/sitemap.xml/route.js`.
