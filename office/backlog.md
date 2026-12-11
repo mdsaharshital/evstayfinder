@@ -20,6 +20,8 @@ _No active standup tasks. Run `/standup` to debate and select up to 3 tasks._
 ---
 
 ## Candidate Backlog
-- Wire `hotel_affiliate_click` and `city_card_click` funnel events via `@vercel/analytics` (`track()`) per `.agents/rules/ANALYTICS_FUNNEL_EVENTS.md`.
-- Add `TRAVELPAYOUTS_API_TOKEN` to `.env.local` if you want official `trip.tpx.lt/...` short links with per-hotel `sub_id` tracking via `POST https://api.travelpayouts.com/links/v1/create`.
+- **A/B Test — Track A (Corridors & Gateways):** Launch an Interstate EV Corridor hub (e.g., `/blog/pacific-coast-and-i-5-ev-road-trip-hotels` or `/corridors`) + gateway towns (`Moab`, `Lake Tahoe`, `Monterey`, `Gatlinburg`) with verified AFDC hotels and measure 14–28d GSC impressions/clicks.
+- **A/B Test — Track B (Brand & Plug AEO Guides):** Publish `Marriott EV Charging Hotels`, `Hyatt EV Charging Hotels`, and `Tesla NACS vs. J1772 Hotel Adapter Guide` with `FAQPage` schema + comparison tables to capture AI/Google brand prompts alongside Hilton.
+- **Post-Approval Monetization Upgrade:** Add **dual booking CTAs (`Booking.com` + `Trip.com`)** on hotel cards once Booking.com approves in Travelpayouts (and evaluate optional EV adapter affiliate callouts later).
+- Add `TRAVELPAYOUTS_API_TOKEN` to `.env.local` for official `trip.tpx.lt` short links with per-hotel `sub_id` tracking via `POST https://api.travelpayouts.com/links/v1/create`.
 - Connect a verified hotel media/partner API or add `imageUrl` rows via `data/inbox/*.csv` to display property photos on individual hotel cards.

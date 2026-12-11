@@ -4,6 +4,14 @@
 
 ---
 
+### Agreed Operating Decisions (Locked 2026-12-11)
+- **Primary Acquisition:** Purely organic **Google Search + AI Search (ChatGPT, Gemini, Perplexity)** via `/standup` SEO/AEO pages (hands-off, no manual social/Reddit outreach).
+- **Controlled A/B Test (Sprint #3):** Run **Track A (Road-trip Corridors & National Park Gateways)** vs. **Track B (Marriott / Hyatt / NACS-vs-J1772 AEO Brand Guides)** in parallel and track 14–28d GSC + Vercel Analytics click performance in `office/backlog.md`.
+- **Monetization:** Keep Trip.com active now; add **dual Booking.com + Trip.com buttons** on hotel cards once Booking.com is approved in Travelpayouts (optional EV adapter gear links later; display ads only after `10k+` monthly sessions).
+- **Cadence:** Run `/pulse` and `/standup` directly in chat (no scheduled GitHub Action cron).
+
+---
+
 ## Part 1: Brutal Multi-Agent Post-Mortem (What Is Broken Today)
 
 ### 1. Brand & Trust (`agency-brand-guardian`)
