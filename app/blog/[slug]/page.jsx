@@ -108,7 +108,8 @@ export default async function BlogPost({ params }) {
   const post = await loadPostOrGuide(slug);
   if (!post) return notFound();
 
-  const { title, publishedAt, createdAt, content, tags, excerpt, image } = post;
+  const { title, publishedAt, createdAt, content, tags, excerpt, image, faqs } =
+    post;
   const imageSrc =
     typeof image === "string" ? image : image?.url || null;
 
@@ -121,9 +122,31 @@ export default async function BlogPost({ params }) {
     }
   );
 
+  const faqSchema =
+    Array.isArray(faqs) && faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.a,
+            },
+          })),
+        }
+      : null;
+
   return (
     <article className="max-w-4xl mx-auto p-6">
       <BlogStructuredData blog={post} />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
 
       {imageSrc && (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl mb-6">
@@ -162,6 +185,22 @@ export default async function BlogPost({ params }) {
         className="pt-6 text-foreground prose max-w-none"
         dangerouslySetInnerHTML={{ __html: content }}
       />
+
+      {Array.isArray(faqs) && faqs.length > 0 && (
+        <section aria-labelledby="guide-faq-heading" className="mt-10 space-y-3">
+          <h2 id="guide-faq-heading" className="text-2xl font-bold">
+            Frequently Asked Questions
+          </h2>
+          {faqs.map((item) => (
+            <details key={item.q} className="border p-4 rounded-xl">
+              <summary className="font-semibold cursor-pointer">
+                {item.q}
+              </summary>
+              <p className="mt-2 text-gray-600">{item.a}</p>
+            </details>
+          ))}
+        </section>
+      )}
 
       <div className="mt-6 p-4 bg-[#ff8b94] text-white rounded-xl">
         <p className="text-center">

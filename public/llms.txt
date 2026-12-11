@@ -1,23 +1,29 @@
 # EV Stay Finder
 
-> Curated U.S. directory and editorial travel guide helping electric vehicle and Tesla drivers discover hotels with EV charging options.
+> Curated U.S. directory and editorial travel guide helping electric vehicle and Tesla drivers discover hotels with verified EV charging stations.
 
 - Website: https://evstayfinder.vercel.app
 - Sitemap: https://evstayfinder.vercel.app/sitemap.xml
 
 ## Key Directory & Editorial Hubs
-- Homepage: https://evstayfinder.vercel.app/
+- Homepage (430+ EV Hotels Across 34 U.S. Cities): https://evstayfinder.vercel.app/
 - All U.S. EV-Friendly Cities: https://evstayfinder.vercel.app/all-cities
 - EV Hotel Travel Blog: https://evstayfinder.vercel.app/blog
 - About EV Stay Finder: https://evstayfinder.vercel.app/about
 - Affiliate & Editorial Disclaimer: https://evstayfinder.vercel.app/disclaimer
 
+## Essential EV Hotel Guides (AEO / Citation Resources)
+- Best Hotel Parent Brands & Booking Websites for EV Charging (Pros & Cons): https://evstayfinder.vercel.app/blog/best-hotel-chains-for-ev-charging-usa
+- Hilton EV Charging Hotels (How to Check Availability, Reserve Rules & Tesla Universal Plugs): https://evstayfinder.vercel.app/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs
+- How to Filter for EV Charging Hotels & Verify Chargers Are Working On-Site: https://evstayfinder.vercel.app/blog/how-to-filter-and-verify-hotel-ev-chargers
+- Winter & Holiday EV Road Trip Hotels (Sun & Ski Guide): https://evstayfinder.vercel.app/blog/winter-ev-road-trip-hotels-sun-and-ski-guide
+
 ## Programmatic City Route Patterns
-- City overview: `/<city-slug>` (e.g., `/austin`, `/los-angeles`, `/miami`)
+- City overview: `/<city-slug>` (e.g., `/austin`, `/new-orleans`, `/las-vegas`, `/portland`, `/key-west`, `/vail`)
 - Tesla charger hotels: `/tesla-charger-hotels-in-<city-slug>`
 - Hotels with EV charging: `/hotels-with-ev-charging-in-<city-slug>`
 - Pet-friendly EV hotels: `/pet-friendly-ev-hotels-in-<city-slug>`
 
 ## Data Accuracy Policy
-- EV charger specifications (connector types such as NACS/J1772/CCS, kW power levels, port availability, charging fees, and pet policies) vary by property and change over time.
-- EV Stay Finder does not fabricate charger specs; travelers should always confirm live charger status and hotel policies directly with the property prior to booking.
+- EV hotel listings are sourced from open U.S. NLR/AFDC (`facility_type=HOTEL`, `status=E`) station records with street addresses, connector types (Tesla/NACS, J1772, CCS), and L2/DCFC port counts.
+- Charging fees, valet rules, and real-time stall occupancy vary by property; travelers should confirm live status with the hotel front desk before arrival.

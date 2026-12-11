@@ -2288,7 +2288,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 30,
+    "level2Ports": 40,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2318,8 +2318,8 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 6,
-    "dcfcPorts": 18,
+    "level2Ports": 8,
+    "dcfcPorts": 24,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2350,7 +2350,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2378,7 +2378,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2407,7 +2407,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2436,7 +2436,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2465,7 +2465,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2478,6 +2478,64 @@
     "image": null,
     "source": "NLR_AFDC",
     "verifiedAt": "2025-11-13"
+  },
+  {
+    "id": "afdc-82465",
+    "title": "Holiday Inn Express",
+    "slug": "holiday-inn-express-denver",
+    "citySlug": "denver",
+    "city": "Golden",
+    "state": "CO",
+    "streetAddress": "17140 W Colfax Ave",
+    "zip": "80401",
+    "latitude": 39.722082,
+    "longitude": -105.192637,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 4,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHoliday%2520Inn%2520Express%2520Denver&sub_id=holiday-inn-express-denver",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2025-11-13"
+  },
+  {
+    "id": "afdc-113578",
+    "title": "The Golden Hotel",
+    "slug": "the-golden-hotel-denver",
+    "citySlug": "denver",
+    "city": "Golden",
+    "state": "CO",
+    "streetAddress": "800 11th St",
+    "zip": "80401",
+    "latitude": 39.755936,
+    "longitude": -105.222952,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DThe%2520Golden%2520Hotel%2520Denver&sub_id=the-golden-hotel-denver",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
   },
   {
     "id": "afdc-113562",
@@ -2494,7 +2552,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2523,7 +2581,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6432,7 +6490,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6441,6 +6499,35 @@
       "Level 2 EV"
     ],
     "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DAloft%2520New%2520Orleans%2520Downtown%2520New%2520Orleans&sub_id=aloft-new-orleans-downtown-new-orleans",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-114298",
+    "title": "Comfort Inn and Suites Covington",
+    "slug": "comfort-inn-and-suites-covington-new-orleans",
+    "citySlug": "new-orleans",
+    "city": "Covington",
+    "state": "LA",
+    "streetAddress": "30 Louis Prima Dr",
+    "zip": "70433",
+    "latitude": 30.438527,
+    "longitude": -90.080906,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 5,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DComfort%2520Inn%2520and%2520Suites%2520Covington%2520New%2520Orleans&sub_id=comfort-inn-and-suites-covington-new-orleans",
     "customAffiliateLink": false,
     "image": null,
     "source": "NLR_AFDC",
@@ -6461,7 +6548,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6490,7 +6577,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6520,7 +6607,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 36,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -6532,6 +6619,35 @@
     "image": null,
     "source": "NLR_AFDC",
     "verifiedAt": "2026-06-18"
+  },
+  {
+    "id": "afdc-114297",
+    "title": "Staybridge Suites Covington",
+    "slug": "staybridge-suites-covington-new-orleans",
+    "citySlug": "new-orleans",
+    "city": "Covington",
+    "state": "LA",
+    "streetAddress": "140 Holiday Blvd",
+    "zip": "70433",
+    "latitude": 30.438942,
+    "longitude": -90.085928,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 6,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DStaybridge%2520Suites%2520Covington%2520New%2520Orleans&sub_id=staybridge-suites-covington-new-orleans",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
   },
   {
     "id": "afdc-114309",
@@ -6548,7 +6664,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,

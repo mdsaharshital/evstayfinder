@@ -255,6 +255,8 @@ async function main() {
   });
   await checkHtmlRoute("/blog/best-hotel-chains-for-ev-charging-usa");
   await checkHtmlRoute("/blog/winter-ev-road-trip-hotels-sun-and-ski-guide");
+  await checkHtmlRoute("/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs");
+  await checkHtmlRoute("/blog/how-to-filter-and-verify-hotel-ev-chargers");
   await checkHtmlRoute("/disclaimer");
   await checkHtmlRoute("/privacy");
   await checkHtmlRoute("/terms");

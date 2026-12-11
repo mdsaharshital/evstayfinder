@@ -196,27 +196,32 @@ export default async function CityPage({ params }) {
     },
   };
 
+  const cityFaqs = [
+    {
+      q: `How do I filter and verify on-site EV or Tesla charging at hotels in ${city.title}?`,
+      a: `Confirm the charger's street address matches your hotel lot (not an off-site public garage), check connector compatibility (Tesla/NACS, Tesla Universal, or J1772), and call the front desk in ${city.title} to verify stalls are online before check-in.`,
+    },
+    {
+      q: `Can I reserve an EV charging spot in advance at hotels in ${city.title}?`,
+      a: `At most U.S. hotel brands (including Hilton, Marriott, and Hyatt properties), EV charging stalls operate first-come, first-served and cannot be reserved with a room. Arriving earlier in the evening gives the best chance of an open plug.`,
+    },
+    {
+      q: `Do hotels in ${city.title} charge a fee for EV charging?`,
+      a: `Charging and parking policies vary by property in ${city.title}. Some hotels include Level 2 charging for guests while others charge network, valet, or nightly garage fees—always verify directly with the hotel.`,
+    },
+  ];
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: `How do I verify EV or Tesla charging at hotels in ${city.title}?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `Charger connector types (NACS/Tesla or J1772), power output, and port counts vary by hotel in ${city.title}. Confirm live charger availability directly with the property before booking.`,
-        },
+    mainEntity: cityFaqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.a,
       },
-      {
-        "@type": "Question",
-        name: `Do hotels in ${city.title} charge a fee for EV charging?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `Charging and parking policies vary by property in ${city.title}. Always check the hotel's booking details or contact the front desk for current charging and valet fees.`,
-        },
-      },
-    ],
+    })),
   };
 
   return (
@@ -235,8 +240,12 @@ export default async function CityPage({ params }) {
         </h1>
 
         <p className="mt-2 text-gray-600">
-          Plan your EV stay in {city.title} and always verify live charger
-          availability directly with the property before arrival.
+          Plan your EV stay in {city.title}
+          {Array.isArray(city.aliases) && city.aliases.length > 1
+            ? ` (${city.aliases.join(", ")} metro area)`
+            : ""}{" "}
+          and always verify live charger availability directly with the property
+          before arrival.
         </p>
 
         {city.image?.src && (
@@ -373,6 +382,34 @@ export default async function CityPage({ params }) {
               ))}
             </div>
           )}
+        </section>
+
+        <section aria-labelledby="city-faq-heading" className="mt-14 space-y-3">
+          <h2 id="city-faq-heading" className="text-xl font-bold mb-3">
+            EV Charging FAQs for {city.title} Hotels
+          </h2>
+          {cityFaqs.map((item) => (
+            <details key={item.q} className="border p-4 rounded-xl">
+              <summary className="font-semibold cursor-pointer">
+                {item.q}
+              </summary>
+              <p className="mt-2 text-sm text-gray-600">{item.a}</p>
+            </details>
+          ))}
+          <div className="pt-2 flex flex-wrap gap-4 text-sm">
+            <Link
+              href="/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs"
+              className="text-[#ff8b94] underline"
+            >
+              Hilton EV Charging Guide
+            </Link>
+            <Link
+              href="/blog/how-to-filter-and-verify-hotel-ev-chargers"
+              className="text-[#ff8b94] underline"
+            >
+              Filter &amp; Verify On-Site Chargers
+            </Link>
+          </div>
         </section>
 
         {relatedBlogs.length > 0 && (

@@ -181,6 +181,60 @@ export default async function HomePage() {
           <ViewAllCitiesLink />
         </section>
 
+        <section
+          aria-labelledby="brand-comparison-heading"
+          className="rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-8 space-y-4"
+        >
+          <h2 id="brand-comparison-heading" className="text-2xl font-bold">
+            Hotel Parent Brands &amp; Booking Sites for EV Charging
+          </h2>
+          <p className="text-gray-700">
+            Comparing Hilton, Marriott, Hyatt, IHG, Best Western, or booking
+            websites for an extended stay, business trip, family vacation, or
+            budget road trip? Use our verified guides to check plug types
+            (Tesla/NACS vs. J1772), reserve policies, and on-site confirmation
+            steps.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+            <Link
+              href="/blog/best-hotel-chains-for-ev-charging-usa"
+              className="rounded-xl bg-white border border-gray-200 p-4 hover:border-[#ff8b94] transition"
+            >
+              <h3 className="font-semibold text-gray-900">
+                Best Hotel Brands for EV Charging (Pros &amp; Cons)
+              </h3>
+              <p className="text-sm text-gray-600 mt-1">
+                Compare Hilton, Marriott, Hyatt, IHG, and Choice by travel
+                style.
+              </p>
+            </Link>
+            <Link
+              href="/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs"
+              className="rounded-xl bg-white border border-gray-200 p-4 hover:border-[#ff8b94] transition"
+            >
+              <h3 className="font-semibold text-gray-900">
+                Hilton EV Charging: Check, Reserve &amp; Plugs
+              </h3>
+              <p className="text-sm text-gray-600 mt-1">
+                Does Hilton have EV chargers everywhere? Filter steps, Tesla
+                Universal plugs, and reservation rules.
+              </p>
+            </Link>
+            <Link
+              href="/blog/how-to-filter-and-verify-hotel-ev-chargers"
+              className="rounded-xl bg-white border border-gray-200 p-4 hover:border-[#ff8b94] transition"
+            >
+              <h3 className="font-semibold text-gray-900">
+                Filter &amp; Verify On-Site Hotel Chargers
+              </h3>
+              <p className="text-sm text-gray-600 mt-1">
+                Avoid broken, valet-locked, or paid-only chargers with a 5-step
+                pre-booking check.
+              </p>
+            </Link>
+          </div>
+        </section>
+
         <HomeLatestBlogs latestBlogs={latestBlogs} />
         <HomeFAQSection />
       </main>

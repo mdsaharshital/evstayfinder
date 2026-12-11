@@ -2,6 +2,12 @@
 
 > Every commit/push from `/standup` Phase 2 requires a dated entry below with `STATUS: PASS` from `qa-checker` after running static checks, build, and `scripts/qa-smoke.ts` against `http://localhost:3100`.
 
+## 2026-12-11 — GSC Query-Cluster AEO/SEO & Suburb Sprint (`190` GSC Rows)
+- **STATUS:** `PASS`
+- **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `14.0s`, passed `Linting and checking validity of types ...`, and built all 13 routes (`exit 0`).
+- **Inventory & Sync (`npm run import:hotels --city=denver/new-orleans`, `npm run gsc:sync`):** Added `Golden, CO` and `Covington, LA` hotel matches (`434 -> 438` total hotels across `34` cities, `0` empty cities, `0` local compliance findings).
+- **SSR Smoke QA (`node scripts/qa-smoke.ts --strict` on `http://localhost:3100`, stopped immediately after):** `114 PASS, 0 WARN, 0 FAIL` across all routes including `/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs`, `/blog/how-to-filter-and-verify-hotel-ev-chargers`, `/blog/best-hotel-chains-for-ev-charging-usa`, `/` (`9` JSON-LD blocks incl. `FAQPage`), `/sitemap.xml` (`17144 bytes`), `/llms.txt` (`2083 bytes`), and `404` checks.
+
 ## 2026-12-09 — Standup Sprint #2 (14 Vacation Cities, +150 Hotels, 2 Guides & Trip.com Deep-Link Fix)
 - **STATUS:** `PASS`
 - **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `15.0s`, passed `Linting and checking validity of types ...`, and built all 13 routes (`exit 0`).

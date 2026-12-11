@@ -22,8 +22,8 @@
     "slug": "boston",
     "state": "MA",
     "aliases": ["Boston", "Cambridge"],
-    "bodyText": "New England charm with convenient hotel EV charging access.",
-    "tags": ["boston", "harbor hotels", "charging", "tesla", "new england"],
+    "bodyText": "Boston, Cambridge, and Greater Boston (including Route 1 / Norwood area) hotel stays with EV charging access.",
+    "tags": ["boston", "cambridge", "norwood area", "harbor hotels", "charging", "tesla", "new england"],
     "image": { "src": "/images/city/boston.jpg", "width": 1920, "height": 1200 }
   },
   {
@@ -48,9 +48,9 @@
     "title": "Denver",
     "slug": "denver",
     "state": "CO",
-    "aliases": ["Denver"],
-    "bodyText": "Mile-high Denver hotels with EV charging options.",
-    "tags": ["denver", "colorado", "rocky mountain", "eco hotel"],
+    "aliases": ["Denver", "Golden"],
+    "bodyText": "Denver and Golden (Foothills / I-70 gateway) hotels with EV charging options.",
+    "tags": ["denver", "golden", "colorado", "rocky mountain", "eco hotel"],
     "image": { "src": "/images/city/denver.jpeg", "width": 338, "height": 149 }
   },
   {
@@ -67,8 +67,8 @@
     "slug": "las-vegas",
     "state": "NV",
     "aliases": ["Las Vegas", "Henderson"],
-    "bodyText": "EV-charging hotels on and off the Las Vegas Strip.",
-    "tags": ["vegas", "casino hotels", "strip", "nevada", "tesla charger"],
+    "bodyText": "Las Vegas Strip, Downtown, and Henderson hotels with verified EV and Tesla charging stations.",
+    "tags": ["vegas", "las vegas", "henderson", "casino hotels", "strip", "nevada", "tesla charger"],
     "image": { "src": "/images/city/las-vegas.jpg", "width": 900, "height": 500 }
   },
   {
@@ -102,9 +102,9 @@
     "title": "New Orleans",
     "slug": "new-orleans",
     "state": "LA",
-    "aliases": ["New Orleans"],
-    "bodyText": "New Orleans hotels with on-site EV charging spots.",
-    "tags": ["new orleans", "bourbon st", "eco hotel", "charging station"],
+    "aliases": ["New Orleans", "Covington"],
+    "bodyText": "New Orleans, French Quarter, and Greater New Orleans (Metairie & Slidell corridor) stays with EV charging options.",
+    "tags": ["new orleans", "metairie", "slidell", "bourbon st", "eco hotel", "charging station"],
     "image": { "src": "/images/city/new-orleans.jpg", "width": 539, "height": 360 }
   },
   {
