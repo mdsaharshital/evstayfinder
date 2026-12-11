@@ -81,6 +81,7 @@ Do **NOT** modify, weaken, or bypass any of the following unless the user explic
 
 ### Persistent Memory (`office/`)
 - `office/vision.md` — Niche definition, target queries, conversion funnel, Product Wishlist, and guardrails.
+- `office/one-month-plan.md` — Active 30-day milestone roadmap (`Build #1`–`#6`), adaptive trigger rules, and bottleneck strategy read by `/pulse` and `/standup`.
 - `office/metrics.md` — Latest output of `npm run gsc:sync` (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`).
 - `office/standup-log.md` — Concise dated 6-agent debate logs (max 15 lines per standup).
 - `office/backlog.md` — Hard cap of 3 active tasks per standup, plus Completed Archive (`Pending Observation`) and Candidate Backlog.

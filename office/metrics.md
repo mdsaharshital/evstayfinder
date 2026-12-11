@@ -1,8 +1,8 @@
 # EV Stay Finder — Search Console & Audit Metrics
 
-<!-- METRICS_SNAPSHOT: {"syncedAt":"2026-12-11T18:01:48.178Z","mode":"LIVE_GSC","clicks":0,"impressions":108,"ctrPct":0,"avgPosition":22.41} -->
+<!-- METRICS_SNAPSHOT: {"syncedAt":"2026-12-11T18:05:13.236Z","mode":"LIVE_GSC","clicks":0,"impressions":108,"ctrPct":0,"avgPosition":22.41} -->
 
-- **Last Sync:** 2026-12-11T18:01:48.178Z
+- **Last Sync:** 2026-12-11T18:05:13.236Z
 - **Mode:** `LIVE_GSC`
 - **Target Domain:** `https://evstayfinder.vercel.app`
 
@@ -13,7 +13,7 @@
 
 ## Daily Delta (vs. Previous Sync)
 
-- **Previous Sync:** 2026-12-11T17:49:44.337Z (LIVE_GSC)
+- **Previous Sync:** 2026-12-11T18:01:48.178Z (LIVE_GSC)
 - **Clicks Delta:** 0
 - **Impressions Delta:** 0
 - **CTR Delta:** 0%

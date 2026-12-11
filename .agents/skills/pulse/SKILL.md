@@ -16,10 +16,11 @@ You are running the read-only daily check-in for EV Stay Finder.
 1. Run `npm run gsc:sync` to refresh `office/metrics.md`.
 2. Read:
    - `office/metrics.md` (14-day totals, deltas, striking-distance queries, CTR leaks, cannibalization, local audit findings)
+   - `office/one-month-plan.md` (30-day goals, active Build `#1`–`#6`, and adaptive trigger rules)
    - `office/backlog.md` (`Pending Observation` URLs and active sprint items)
    - `office/qa-reports.md` (latest QA status and date)
 3. Output a concise report with these exact 4 sections:
-   1. **Search Console Pulse** — Mode (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`), 14d clicks/impressions/CTR/position + deltas (or missing GSC env/key details + local audit counts).
+   1. **Search Console Pulse** — Mode (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`), 14d clicks/impressions/CTR/position + deltas (or missing GSC env/key details + local audit counts) + 30-day milestone pace check.
    2. **Shipped URL Watchlist** — Status of each `Pending Observation` URL from `office/backlog.md` (or `"No shipped URLs in observation window yet"`).
-   3. **Top Opportunity Right Now** — Single highest-leverage striking-distance query, CTR leak, cannibalization pair, or local compliance blocker.
-   4. **Verdict (`RUN /standup` or `HOLD`)** — Clear recommendation and 1-sentence reason (e.g., `RUN /standup` when high-severity blockers or clear striking-distance/CTR opportunities exist; `HOLD` when recent changes are still inside their 14–28 day observation window with no urgent regressions).
+   3. **Top Opportunity Right Now** — Single highest-leverage striking-distance query, CTR leak, cannibalization pair, or adaptive build trigger from `office/one-month-plan.md`.
+   4. **Verdict (`RUN /standup` or `HOLD`)** — Clear recommendation, which `Build #` from `office/one-month-plan.md` to run next (if `RUN /standup`), and 1-sentence reason (e.g., `HOLD` when recent changes are still inside their 5–14 day index/observation window with no urgent regressions).

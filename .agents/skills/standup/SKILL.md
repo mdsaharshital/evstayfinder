@@ -13,7 +13,8 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
    - Run `npm run gsc:sync` to update `office/metrics.md` (`LIVE_GSC` or `FALLBACK_LOCAL_AUDIT`).
    - Optionally run `node scripts/import-hotels.ts --discover` when proposing city/hotel expansion based on GSC trends or EV highway corridors.
 2. **Load Context:**
-   - Read `office/vision.md`, `office/metrics.md`, `office/backlog.md`, `office/standup-log.md`, `office/qa-reports.md`, and `.agents/rules/COPY_AND_DATA_STANDARDS.md`.
+   - Read `office/vision.md`, `office/one-month-plan.md`, `office/metrics.md`, `office/backlog.md`, `office/standup-log.md`, `office/qa-reports.md`, and `.agents/rules/COPY_AND_DATA_STANDARDS.md`.
+   - Identify which milestone/build in `office/one-month-plan.md` (`Build #1` through `Build #6`) aligns best with current `LIVE_GSC` metrics and adaptive trigger rules.
 3. **Run 6-Agent Debate (Strictly Bounded):**
    - Synthesize concise viewpoints from all 6 personas in `.agents/agents/`.
    - Append a dated debate summary (**max 15 lines**) at the top of `office/standup-log.md`.
@@ -44,7 +45,7 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
    - Start `npx next start -p 3100` in the background, wait until `http://localhost:3100` responds, run `node scripts/qa-smoke.ts --strict` (or `npm run qa:smoke`), and **kill/stop the port `3100` server immediately afterward**.
 4. **Gatekeeper Sign-off & Memory Update:**
    - If all checks pass, append a dated `STATUS: PASS` entry to `office/qa-reports.md` with exact observed outputs.
-   - Move completed tasks in `office/backlog.md` to **Completed Archive** with `Status: Pending Observation` and target URLs.
+   - Move completed tasks in `office/backlog.md` to **Completed Archive** with `Status: Pending Observation` and target URLs, and update status/notes in `office/one-month-plan.md` for the completed build.
    - Never commit or push if any gate fails (`STATUS: FAIL`).
 5. **Commit & Push:**
    - Verify `git status` shows no `.env*`, `.secrets/`, or `*-gsc*.json` files.
