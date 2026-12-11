@@ -19,8 +19,9 @@ You are orchestrating EV Stay Finder's 6-agent organic growth office (`entrepren
    - Synthesize concise viewpoints from all 6 personas in `.agents/agents/`.
    - Append a dated debate summary (**max 15 lines**) at the top of `office/standup-log.md`.
 4. **Select Max 3 Tasks:**
-   - Choose at most **3 active tasks** (hard cap) that live strictly inside **OPEN GROWTH SURFACES** defined in `AGENTS.md` (e.g., adding high-potential cities/hotels via `import-hotels.ts` + Travelpayouts affiliate links, generating cover images into `public/images/`, publishing supporting guides in `data/guides.json`, or optimizing striking-distance SEO/CTAs).
-   - Any core product/CMS plumbing need (`src/lib/directory.js`, `src/lib/wisp.js`, `/search` app feature) goes into `office/vision.md` **Product Wishlist**—never into the 3-task sprint unless the user provided `"CRITICAL PRODUCT OVERRIDE"`.
+   - Choose at most **3 active tasks** (hard cap) aligned with the next adaptive `Build #` in `office/one-month-plan.md`, keeping all edits strictly inside **OPEN GROWTH SURFACES** defined in `AGENTS.md`.
+   - **Balance Rule (Post-AI Era):** Do not limit sprints solely to metadata tweaks or cloned city pages—mix **SEO/AEO growth** (high-intent gateways/corridors, brand/adapter guides, striking-distance CTR) with **Product Utility / Monetization features** (interactive calculators/matchers, hard-constraint hotel badges, pre-booking tools, verified CSV enrichment, or EV gear/affiliate funnels) whenever the active `Build #` calls for them.
+   - Any core product/CMS plumbing need (`src/lib/directory.js`, `src/lib/wisp.js`, `/search` app feature, Booking.com dual-link builder) goes into `office/vision.md` **Product Wishlist**—never into the 3-task sprint unless the user provided `"CRITICAL PRODUCT OVERRIDE"`.
    - Update `office/backlog.md` **Active Sprint** with the 3 tasks (target URLs, exact files, and measurable hypothesis).
 5. **Present Proposal & HARD STOP:**
    - Do **NOT** edit app/component/content code, do **NOT** run Phase 2 QA, and do **NOT** commit or push yet.

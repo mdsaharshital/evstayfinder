@@ -18,7 +18,10 @@
 ## 3. Monetization & Conversion Funnel
 1. **Organic Entry (100% Search & AI Focus):** Google Search + AI Engines (ChatGPT, Gemini, Perplexity) -> City / Corridor / Guide landing page. *(No manual social/Reddit promo required.)*
 2. **Consideration:** User filters by connector (`Tesla/NACS`, `J1772`, `DC Fast`, `4+ Ports`), checks the OpenStreetMap pin map, or reads brand/verification guides.
-3. **Conversion (North Star):** Outbound affiliate booking click (`hotel_affiliate_click` via `@vercel/analytics` -> Travelpayouts / Trip.com today; **dual Booking.com + Trip.com buttons** once monthly uniques hit Booking.com's `1,000` visitor requirement). Display ads only after `10k+` monthly sessions; optional EV adapter affiliate links deferred for later.
+3. **Conversion (North Star):** Dual monetization so traffic isn't wasted during Booking.com's `1,000/mo` gate:
+   - **Hotel OTA Bookings:** `hotel_affiliate_click` (`@vercel/analytics` -> Travelpayouts / Trip.com today; **dual Booking.com + Trip.com buttons** once monthly uniques hit `1,000`).
+   - **EV Adapter & Portable Charger Gear (Zero Traffic Gate):** `adapter_affiliate_click` on `/charge-calculator` and adapter/chain guides (`Amazon Associates` / EV adapter partners) so loyalty travelers booking directly on Hilton/Marriott/Hyatt still convert.
+   - **Display Ads:** Deferred until `10k+` monthly sessions (Mediavine Journey) to protect UX and affiliate conversion.
 
 ## 4. Operating Workflow & Active Strategy
 - **Cadence:** Run `/pulse` (read-only check-in) and `/standup` → `approve` right here in chat, synced directly with `office/one-month-plan.md` (`Build #1`–`#6`).

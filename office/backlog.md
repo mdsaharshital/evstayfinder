@@ -23,11 +23,11 @@ _No active standup tasks. Run `/standup` to debate and select up to 3 tasks._
 ---
 
 ## Candidate Backlog
-- **Synced 1-Month Roadmap (`office/one-month-plan.md`, Builds #1–#6):**
-  - **Build #1 (Dec 13–18):** Homepage calculator/tool link placement + early GSC URL inspection & `0`-CTR metadata sharpening.
-  - **Build #2 (Dec 19–24):** City page `"Safest Overnight Bets (4+ Ports)"` top strip + verified hotel chain links (`Hilton/Marriott/Hyatt`) + regional jump links on `/all-cities`.
-  - **Build #3 (Dec 26–Jan 2):** Scale A/B winner (`Path A:` `+8–10` National Park gateways & 2 corridors vs. `Path B:` `IHG/Best Western/Free vs Valet` AEO guides & vehicle presets).
-  - **Build #4 (Jan 3–7):** Striking-distance (`pos 6–20`) title/FAQ rewrites, sibling city cross-links, and cannibalization cleanup.
-  - **Build #5 (Jan 8–11):** Outbound conversion & top-hotel CSV photo/amenity enrichment via `data/inbox/*.csv`.
+- **Synced 1-Month Roadmap (`office/one-month-plan.md`, Builds #1–#6 — Balanced SEO + Feature + Monetization):**
+  - **Build #1 (Dec 13–18):** Homepage EV Tools & Low-Wait Hub strip (`/charge-calculator` feature link on `/`) + early GSC URL inspection & `0`-CTR metadata sharpening.
+  - **Build #2 (Dec 19–24):** City page `"Safest Overnight Bets (4+ Ports)"` spotlight + chain guide links + **Amazon/EV-Gear Adapter & Portable EVSE Monetization module** (monetizes loyalty bookers immediately) + `/all-cities` region jump links.
+  - **Build #3 (Dec 26–Jan 2):** Scale A/B winner + interactive feature (`Path A:` `+8–10` gateways, 2 corridors & **Corridor Range/Stop Matcher** vs. `Path B:` `IHG/Best Western/Free vs Valet` AEO guides, **EV Model Presets**, & **Copy Front-Desk Call Script**).
+  - **Build #4 (Jan 3–7):** Calculator-to-City pre-filtered deep links (`?plug=tesla|j1772|multi`) + striking-distance (`pos 6–20`) title/FAQ rewrites + sibling city cross-links.
+  - **Build #5 (Jan 8–11):** Outbound funnel optimization (`Check Rates` vs `PlugShare` vs `Adapter Gear`) + top-clicked hotel CSV enrichment (`data/inbox/*.csv`) + 30-day review.
   - **Build #6 (`>= 1,000` Monthly Uniques Gate):** Re-apply to **Booking.com** in Travelpayouts, launch dual `Booking.com + Trip.com` CTAs (`CRITICAL PRODUCT OVERRIDE`), and evaluate `.com` domain upgrade.
 - Add `TRAVELPAYOUTS_API_TOKEN` to `.env.local` for official `trip.tpx.lt` short links with per-hotel `sub_id` tracking via `POST https://api.travelpayouts.com/links/v1/create`.
