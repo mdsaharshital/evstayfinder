@@ -304,5 +304,59 @@
     "bodyText": "Washington, D.C. downtown and neighborhood hotels with EV chargers.",
     "tags": ["washington dc", "dc hotels", "east coast", "ev charging"],
     "image": { "src": "/images/city/boston.jpg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "Bar Harbor",
+    "slug": "bar-harbor",
+    "state": "ME",
+    "aliases": ["Bar Harbor"],
+    "bodyText": "Acadia National Park gateway hotels and coastal inns in Bar Harbor, Maine with verified EV charging.",
+    "tags": ["bar harbor", "acadia national park", "maine", "east coast", "ev charging"],
+    "image": { "src": "/images/city/boston.jpg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "Jackson",
+    "slug": "jackson",
+    "state": "WY",
+    "aliases": ["Jackson", "Jackson Hole"],
+    "bodyText": "Grand Teton and Yellowstone gateway hotels in Jackson, Wyoming with overnight Level 2 and Tesla EV charging.",
+    "tags": ["jackson", "jackson hole", "grand teton", "yellowstone", "mountain west", "ev charging"],
+    "image": { "src": "/images/city/denver.jpeg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "Moab",
+    "slug": "moab",
+    "state": "UT",
+    "aliases": ["Moab"],
+    "bodyText": "Arches and Canyonlands National Park gateway hotels in Moab, Utah with verified EV charging stations.",
+    "tags": ["moab", "arches national park", "canyonlands", "utah", "mountain west", "ev charging"],
+    "image": { "src": "/images/city/salt-lake-city.jpg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "Monterey",
+    "slug": "monterey",
+    "state": "CA",
+    "aliases": ["Monterey", "Carmel", "Carmel-by-the-Sea"],
+    "bodyText": "Pacific Coast Highway hotels across Monterey and Carmel-by-the-Sea with verified EV and Tesla charging.",
+    "tags": ["monterey", "carmel", "highway 1", "pacific coast", "california", "ev charging"],
+    "image": { "src": "/images/city/san-francisco.jpeg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "South Lake Tahoe",
+    "slug": "south-lake-tahoe",
+    "state": "CA",
+    "aliases": ["South Lake Tahoe", "Lake Tahoe"],
+    "bodyText": "Sierra Nevada and Lake Tahoe resort hotels with overnight EV and Tesla destination charging.",
+    "tags": ["south lake tahoe", "lake tahoe", "california", "ski", "mountain west", "ev charging"],
+    "image": { "src": "/images/city/denver.jpeg", "width": 1920, "height": 1200 }
+  },
+  {
+    "title": "St. Augustine",
+    "slug": "st-augustine",
+    "state": "FL",
+    "aliases": ["St. Augustine", "St Augustine", "Saint Augustine"],
+    "bodyText": "Historic coastal hotels and I-95 corridor stays in St. Augustine, Florida with verified EV charging.",
+    "tags": ["st augustine", "florida", "i-95", "east coast", "ev charging"],
+    "image": { "src": "/images/city/miami.jpeg", "width": 1920, "height": 1200 }
   }
 ]

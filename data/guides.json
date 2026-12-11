@@ -121,5 +121,98 @@
       "miami"
     ],
     "content": "<p>Holiday and winter road trips put extra pressure on public fast chargers—both from peak travel traffic and colder battery temperatures. The simplest way to avoid holiday Supercharger or CCS queues is booking a hotel with verified overnight Level 2 charging so you wake up at 100% every morning.</p><h2>Top Winter Sun EV Hotel Destinations</h2><ul><li><strong>Florida Keys &amp; Gulf Coast:</strong> <a href=\"/key-west\">Key West (8 EV hotels)</a>, <a href=\"/naples\">Naples (8 EV hotels)</a>, <a href=\"/tampa\">Tampa (12 EV hotels)</a>, <a href=\"/miami\">Miami (15 EV hotels)</a>, and <a href=\"/orlando\">Orlando (22 EV hotels)</a>.</li><li><strong>Desert &amp; Southern California Escapes:</strong> <a href=\"/palm-springs\">Palm Springs (10 EV hotels)</a>, <a href=\"/santa-barbara\">Santa Barbara (9 EV hotels)</a>, <a href=\"/san-diego\">San Diego (20 EV hotels)</a>, and <a href=\"/sedona\">Sedona (9 EV hotels)</a>.</li><li><strong>Southern Historic Getaways:</strong> <a href=\"/savannah\">Savannah (7 EV hotels)</a> and <a href=\"/charleston\">Charleston (4 EV hotels)</a>.</li></ul><h2>Top Mountain &amp; Ski EV Hotel Corridors</h2><ul><li><strong>Colorado Rockies:</strong> <a href=\"/vail\">Vail &amp; Beaver Creek (14 EV hotels)</a> and <a href=\"/denver\">Denver (11 EV hotels)</a>.</li><li><strong>Southwest &amp; Mountain West:</strong> <a href=\"/flagstaff\">Flagstaff (7 EV hotels)</a>, <a href=\"/salt-lake-city\">Salt Lake City (4 EV hotels)</a>, and <a href=\"/asheville\">Asheville (4 EV hotels)</a>.</li></ul><h2>3 Cold-Weather Hotel Charging Tips</h2><ol><li><strong>Plug in while the battery is warm:</strong> Connecting right after highway arrival charges smoothly before overnight temperatures drop.</li><li><strong>Leave Sentry Mode / cabin standby off if sharing power:</strong> On slower shared Level 2 circuits, reducing standby draw maximizes overnight range recovery.</li><li><strong>Verify reservation rules:</strong> Some resort garages require valet requests or ChargePoint/Tesla app activation—confirm at check-in.</li></ol><p>Browse every destination in our <a href=\"/all-cities\">complete U.S. EV hotel directory</a>.</p>"
+  },
+  {
+    "slug": "marriott-ev-charging-hotels-guide",
+    "title": "Marriott EV Charging Hotels: How to Use the Bonvoy Filter & Verify Plugs",
+    "description": "Step-by-step guide to finding Marriott Bonvoy hotels with EV charging, checking J1772 vs. Tesla Destination plugs, and verifying live stall availability before arrival.",
+    "excerpt": "Marriott offers an EV Charging amenity filter across its website and Bonvoy mobile app—including iOS Road Trip mode—but port counts, fees, and plug types still require property-level checks.",
+    "image": "/images/blog/best-hotel-chains-for-ev-charging.jpg",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11",
+    "tags": [
+      "marriott",
+      "hotel-chains",
+      "ev-charging",
+      "bonvoy",
+      "tesla-destination"
+    ],
+    "faqs": [
+      {
+        "q": "Does Marriott have a filter for hotels with EV charging?",
+        "a": "Yes. On Marriott.com, click All Filters under your search results, scroll to Amenities, and select EV Charging. In the Marriott Bonvoy mobile app, open Filter or use the iOS Road Trip planner and toggle EV charging stations."
+      },
+      {
+        "q": "Why does the EV Charging filter sometimes disappear on Marriott.com?",
+        "a": "When none of the properties matching your selected dates and search filters report an online EV Charging amenity, Marriott hides the checkbox in that result set."
+      },
+      {
+        "q": "Do Marriott hotels use Tesla Destination Chargers or J1772 plugs?",
+        "a": "Individual Marriott properties operate a mix of Tesla Wall Connectors, universal J1772 Level 2 pedestals, and third-party networked stations. Always verify the exact plug type via NREL AFDC listings on EVStayFinder or PlugShare before arriving."
+      }
+    ],
+    "content": "<p>If you travel on Marriott Bonvoy points or corporate rates, finding an overnight Level 2 plug starts inside the Marriott search filter—then requires a quick hardware verification so you do not arrive to a valet-locked bay or incompatible connector.</p><h2>How to Filter for EV Charging on Marriott.com &amp; Bonvoy App</h2><ol><li><strong>Desktop or Mobile Web:</strong> Enter your destination city and dates on Marriott.com, open <strong>All Filters</strong> at the top of the results screen, scroll to <strong>Amenities</strong>, and check <strong>EV Charging</strong>. (If the checkbox does not appear, no matching properties in that filtered search currently list the amenity.)</li><li><strong>Marriott Bonvoy Mobile App:</strong> Run your hotel search, tap <strong>Filter</strong>, and check <strong>EV charging stations</strong> (iOS) or <strong>EV Charging</strong> (Android).</li><li><strong>iOS Road Trip Mode:</strong> Tap <em>Where can we take you?</em>, switch to <strong>Road Trip</strong> at the top, enter your origin and destination, and toggle <strong>EV charging stations</strong> along your mapped route.</li></ol><h2>Marriott EV Charging Reality Check: What Varies by Property</h2><table><thead><tr><th>Factor</th><th>What to Expect</th><th>Recommended Verification</th></tr></thead><tbody><tr><td>Connector Type</td><td>Mix of J1772, Tesla Destination (NACS), and networked ChargePoint/Blink units</td><td>Compare against NREL AFDC connector tags in your destination city</td></tr><tr><td>Parking &amp; Valet</td><td>Downtown garages often place chargers in valet zones</td><td>Call the front desk for valet fee vs. self-park rules</td></tr><tr><td>Reservations</td><td>Most EV stalls remain first-come, first-served</td><td>Ask whether bell staff hold cones or log requests at check-in</td></tr></tbody></table><h2>Top Cities for Verified Hotel Charging</h2><p>Cross-reference Marriott properties against our NREL AFDC-verified city directories in <a href=\"/los-angeles\">Los Angeles</a>, <a href=\"/orlando\">Orlando</a>, <a href=\"/austin\">Austin</a>, <a href=\"/boston\">Boston</a>, and <a href=\"/washington\">Washington, D.C.</a>, or browse full multi-stop routes in our <a href=\"/corridors\">U.S. EV Road-Trip Corridors</a>.</p>"
+  },
+  {
+    "slug": "hyatt-ev-charging-hotels-guide",
+    "title": "Hyatt EV Charging Hotels: Filter Steps, Valet Rules & Overnight Planning",
+    "description": "How to find World of Hyatt hotels with EV charging stations, avoid valet/connector surprises, and cross-check verified U.S. hotel charger locations.",
+    "excerpt": "Hyatt.com lets travelers filter search results by Electric Vehicle Charging, yet plug types, fees, and self-park vs. valet rules vary by property.",
+    "image": "/images/blog/Leonardo_Kino_XL_Image_IdeasImageAlt_TextPlugShare_hotel_filt_2.jpg",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11",
+    "tags": [
+      "hyatt",
+      "hotel-chains",
+      "ev-charging",
+      "j1772",
+      "road-trip"
+    ],
+    "faqs": [
+      {
+        "q": "How do I find Hyatt hotels with EV charging?",
+        "a": "Search your destination on Hyatt.com, open the Filters menu, scroll to Amenities or Popular Amenities, and check Electric Vehicle Charging (or Electric Car Charging Station) before reviewing each property's Parking & Transportation section."
+      },
+      {
+        "q": "Do all Hyatt EV chargers support non-Tesla EVs?",
+        "a": "Not always. Some hotels run J1772 universal plugs while others operate Tesla Wall Connectors or mixed banks. Check NREL AFDC station details or call the hotel valet desk before booking if you need a specific connector."
+      },
+      {
+        "q": "Is EV charging free at Hyatt hotels?",
+        "a": "Pricing varies widely across Hyatt Place, Hyatt Regency, Grand Hyatt, and resort properties. Suburban Hyatt Place locations often offer complimentary self-park stalls, whereas urban garages may require paid parking or valet fees."
+      }
+    ],
+    "content": "<p>Hyatt properties span suburban highway brands like Hyatt Place—often ideal for road-trip pull-up charging—as well as urban Hyatt Regency and destination resort garages. Knowing how to inspect both Hyatt's site filter and real-world station records keeps your overnight plan predictable.</p><h2>Step-by-Step: Using Hyatt's EV Charging Amenity Filter</h2><ol><li>Search your target destination and travel dates on <strong>Hyatt.com</strong>.</li><li>Open the <strong>Filters</strong> panel on the results page and scroll to <strong>Amenities</strong>.</li><li>Select <strong>Electric Vehicle Charging</strong> to narrow the map to participating properties.</li><li>Open each candidate hotel's <strong>Parking &amp; Transportation</strong> or <strong>FAQs</strong> tab to confirm whether charging sits in self-park or valet-only spaces.</li></ol><h2>What to Confirm Before Checking In</h2><ul><li><strong>Plug compatibility:</strong> Verify J1772 vs. Tesla (NACS) connector types and pack a NACS-to-J1772 AC adapter if driving a non-Tesla EV into Tesla Destination heavy markets.</li><li><strong>Valet cut-off hours:</strong> At urban Hyatt properties with valet-only chargers, check if attendants plug cars in overnight and unplug after topping up.</li><li><strong>Port density:</strong> Compare properties by EVSE port count in our city directory so you do not rely on a single busy pedestal.</li></ul><p>Inspect city-by-city verified hotel charger listings across <a href=\"/denver\">Denver</a>, <a href=\"/chicago\">Chicago</a>, <a href=\"/san-francisco\">San Francisco</a>, <a href=\"/moab\">Moab</a>, and <a href=\"/st-augustine\">St. Augustine</a>, or compare brand policies in our <a href=\"/blog/best-hotel-chains-for-ev-charging-usa\">Best Hotel Brands for EV Charging guide</a>.</p>"
+  },
+  {
+    "slug": "tesla-nacs-vs-j1772-hotel-ev-charging-adapters",
+    "title": "Tesla NACS vs. J1772 Hotel Chargers: Which Adapter Works Overnight?",
+    "description": "Learn the difference between Tesla Destination (NACS) and J1772 Level 2 hotel chargers, which AC adapter works for non-Tesla EVs, and common hotel charger gotchas.",
+    "excerpt": "Hotels split between J1772 plugs and Tesla Wall Connectors. Carrying the right AC Level 2 adapter unlocks far more overnight stays—provided the charger is not locked to Tesla VINs.",
+    "image": "/images/blog/Leonardo_Kino_XL_Image_IdeasImageAlt_TextPlugShare_hotel_filt_2 (1).jpg",
+    "publishedAt": "2026-12-11",
+    "createdAt": "2026-12-11",
+    "tags": [
+      "tesla-destination",
+      "nacs",
+      "j1772",
+      "ev-adapters",
+      "hotel-charging"
+    ],
+    "faqs": [
+      {
+        "q": "Can a non-Tesla EV use a Tesla Destination Charger at a hotel?",
+        "a": "Often yes for AC Level 2 charging if you use a properly rated NACS-to-J1772 AC adapter and the hotel has not configured the Wall Connector to Tesla-only VIN access."
+      },
+      {
+        "q": "Does a NACS-to-J1772 hotel adapter work at Tesla Superchargers?",
+        "a": "No. NACS-to-J1772 adapters are strictly for AC Level 2 charging (like hotel Wall Connectors) and do not support DC fast charging at Superchargers, which require a separate NACS-to-CCS1 DC adapter and automaker authorization."
+      },
+      {
+        "q": "What should I check when buying a hotel AC charging adapter?",
+        "a": "Verify an amperage rating that matches your vehicle's onboard AC charger (commonly 40A–48A or up to 80A) and independent safety certification such as UL 2252 for continuous multi-hour overnight charging."
+      }
+    ],
+    "content": "<p>Across U.S. hotels in NREL AFDC records, overnight Level 2 stations generally fall into two connector families: universal <strong>J1772</strong> plugs and <strong>Tesla (NACS)</strong> Wall Connectors. Packing a single compact AC adapter effectively doubles how many properties you can use—if you avoid two common mistakes.</p><h2>Tesla NACS vs. J1772 Hotel Comparison</h2><table><thead><tr><th>Scenario</th><th>Adapter Needed</th><th>Important Limitation</th></tr></thead><tbody><tr><td>Non-Tesla EV (J1772 port) at Tesla Destination Charger</td><td><strong>NACS-to-J1772 AC Adapter</strong> (40A–80A rated, e.g. UL 2252 certified)</td><td>AC Level 2 only—never works on DC Tesla Superchargers; check if hotel unit is VIN-locked to Teslas</td></tr><tr><td>Tesla / NACS EV at J1772 Hotel Charger</td><td><strong>J1772-to-NACS AC Adapter</strong> (typically included with Tesla)</td><td>Confirm garage stall clearance and whether third-party app activation is required</td></tr><tr><td>CCS1 EV at Tesla V3/V4 Supercharger</td><td><strong>NACS-to-CCS1 DC Adapter</strong> (separate hardware)</td><td>Relevant for highway stops, not AC hotel Level 2 pedestals</td></tr></tbody></table><h2>3 Hotel Adapter Rules to Remember</h2><ol><li><strong>Never mix up AC and DC adapters:</strong> A compact NACS-to-J1772 AC hotel adapter lacks DC fast-charging pins and will not function at highway Superchargers.</li><li><strong>Watch for \"Teslas Only\" software locks:</strong> Older commercial Tesla Wall Connectors can be set via dip-switch or software to reject non-Tesla handshakes even with a quality adapter—call the hotel or inspect recent driver check-ins when relying on a single-brand bank.</li><li><strong>Use safety-certified hardware for overnight loads:</strong> Continuous 8–10 hour Level 2 sessions generate sustained heat; choose adapters rated for at least 48A and UL 2252 safety compliance.</li></ol><p>Filter hotels specifically by Tesla vs. J1772 plugs in <a href=\"/las-vegas\">Las Vegas</a>, <a href=\"/seattle\">Seattle</a>, <a href=\"/monterey\">Monterey</a>, and <a href=\"/jackson\">Jackson</a>, or follow our <a href=\"/blog/how-to-filter-and-verify-hotel-ev-chargers\">pre-booking charger verification checklist</a>.</p>"
   }
 ]

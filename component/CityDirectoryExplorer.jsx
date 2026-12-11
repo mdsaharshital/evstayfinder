@@ -12,6 +12,9 @@ import {
   FiMap,
   FiGrid,
   FiNavigation,
+  FiShare2,
+  FiCheck,
+  FiFlag,
 } from "react-icons/fi";
 import CityHotelMap from "component/CityHotelMap";
 
@@ -20,6 +23,24 @@ export default function CityDirectoryExplorer({ city, hotels, prefix }) {
   const [plugFilter, setPlugFilter] = useState("all");
   const [sortBy, setSortBy] = useState("ports");
   const [viewMode, setViewMode] = useState("grid");
+  const [copied, setCopied] = useState(false);
+
+  async function handleCopyCityLink() {
+    try {
+      const shareUrl = `https://evstayfinder.vercel.app/${city.slug}`;
+      if (typeof navigator !== "undefined" && navigator.clipboard) {
+        await navigator.clipboard.writeText(shareUrl);
+      }
+      setCopied(true);
+      track("city_share_click", {
+        citySlug: city.slug,
+        prefix: prefix || "city",
+      });
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
+  }
 
   const filteredHotels = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -186,9 +207,43 @@ export default function CityDirectoryExplorer({ city, hotels, prefix }) {
               {chip.label}
             </button>
           ))}
-          <span className="ml-auto text-xs text-slate-500">
-            Showing {filteredHotels.length} of {hotels.length}
-          </span>
+          <div className="ml-auto flex flex-wrap items-center gap-2">
+            <span className="text-xs text-slate-500">
+              Showing {filteredHotels.length} of {hotels.length}
+            </span>
+            <button
+              type="button"
+              onClick={handleCopyCityLink}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:border-emerald-500 hover:text-emerald-700 transition cursor-pointer"
+            >
+              {copied ? (
+                <>
+                  <FiCheck className="w-3.5 h-3.5 text-emerald-600" />
+                  Link Copied
+                </>
+              ) : (
+                <>
+                  <FiShare2 className="w-3.5 h-3.5" />
+                  Copy City Link
+                </>
+              )}
+            </button>
+            <a
+              href={`mailto:support@evstayfinder.com?subject=${encodeURIComponent(
+                `Charger Update Report: ${city.title}${city.state ? `, ${city.state}` : ""}`
+              )}`}
+              onClick={() =>
+                track("charger_report_click", {
+                  citySlug: city.slug,
+                  prefix: prefix || "city",
+                })
+              }
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 hover:border-amber-400 hover:text-amber-700 transition"
+            >
+              <FiFlag className="w-3 h-3" />
+              Report Outdated Charger
+            </a>
+          </div>
         </div>
       </div>
 

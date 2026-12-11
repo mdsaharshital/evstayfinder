@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "pacific-coast-i5",
+    "title": "Pacific Coast Highway & I-5 EV Corridor",
+    "badge": "West Coast Route",
+    "region": "Washington, Oregon & California",
+    "description": "Stop-by-stop U.S. West Coast EV road-trip hotel guide from Seattle and Portland through Lake Tahoe, Monterey, Santa Barbara, Los Angeles, and San Diego.",
+    "intro": "Covering Seattle through San Diego along I-5 and Highway 1, this corridor links major Pacific Northwest and California overnight stops that report on-site Level 2 or Tesla Destination charging.",
+    "citySlugs": [
+      "seattle",
+      "portland",
+      "san-francisco",
+      "south-lake-tahoe",
+      "monterey",
+      "santa-barbara",
+      "los-angeles",
+      "palm-springs",
+      "san-diego"
+    ],
+    "chargingTips": [
+      "Book overnight Level 2 hotel stays at coastal stops like Monterey & Carmel or Santa Barbara so you wake up at 100% before scenic Highway 1 stretches.",
+      "Carry a J1772-to-NACS adapter (or NACS-to-J1772 if driving a non-Tesla EV) since West Coast properties split between Tesla Wall Connectors and J1772 plugs.",
+      "Always call the front desk before arrival to confirm valet charging fees, garage clearance, and whether stalls are first-come or reservable."
+    ],
+    "faqs": [
+      {
+        "q": "Which cities along the Pacific Coast & I-5 corridor have the most EV charging hotels?",
+        "a": "Major West Coast hubs like Los Angeles, San Diego, San Francisco, and Seattle offer the largest inventory, while gateway stops such as Monterey, South Lake Tahoe, and Santa Barbara provide crucial overnight top-ups between metros."
+      },
+      {
+        "q": "Can non-Tesla EVs charge at West Coast hotels listed as Tesla Destinations?",
+        "a": "Often yes for AC Level 2 charging if you carry a compatible NACS-to-J1772 adapter and the property has not locked its wall connectors to Tesla VINs. Check each hotel's connector badges and verify with the property."
+      },
+      {
+        "q": "How does EVStayFinder verify Pacific Coast hotel chargers?",
+        "a": "Every West Coast hotel listing in our directory is sourced from U.S. Department of Energy NREL Alternative Fuels Data Center (AFDC) open lodging station records and verified CSV submissions."
+      }
+    ],
+    "relatedGuideSlug": "tesla-nacs-vs-j1772-hotel-ev-charging-adapters"
+  },
+  {
+    "slug": "east-coast-i95",
+    "title": "East Coast I-95 & Atlantic EV Corridor",
+    "badge": "Atlantic Coast Route",
+    "region": "Maine to Florida Keys",
+    "description": "Plan overnight EV hotel stays down the U.S. East Coast from Bar Harbor (Acadia) and Boston through New York, Washington D.C., Charleston, Savannah, St. Augustine, Orlando, and Key West.",
+    "intro": "From Acadia National Park in Bar Harbor down I-95 through historic Southern cities and the Florida Keys, every stop in this corridor lists hotels with verified on-site EV charging stations.",
+    "citySlugs": [
+      "bar-harbor",
+      "boston",
+      "new-york-city",
+      "washington",
+      "charleston",
+      "savannah",
+      "st-augustine",
+      "orlando",
+      "tampa",
+      "naples",
+      "miami",
+      "key-west"
+    ],
+    "chargingTips": [
+      "Along I-95 south of Virginia, historic stops like Charleston, Savannah, and St. Augustine pair walkable downtown stays with overnight Level 2 charging.",
+      "In dense urban garages in Boston, New York City, and Washington, D.C., EV chargers are frequently valet-managed—confirm valet rates and EV plug access prior to check-in.",
+      "When driving past Miami toward Key West, top off overnight in Miami or confirm charger availability with your Keys property before heading down US-1."
+    ],
+    "faqs": [
+      {
+        "q": "Where can I find EV charging hotels near Acadia National Park and New England?",
+        "a": "Bar Harbor, Maine serves as the primary Acadia gateway in our directory, pairing directly with Boston for two-leg New England EV road trips."
+      },
+      {
+        "q": "Are East Coast I-95 hotel EV chargers free for guests?",
+        "a": "Charging fees and parking rates vary by property and urban market. Suburban and coastal inns often include Level 2 charging with parking, while downtown garages may charge standard parking or valet rates."
+      },
+      {
+        "q": "Do Florida and Key West hotels along US-1 have Tesla Destination chargers?",
+        "a": "Yes. Orlando, Miami, St. Augustine, Naples, Tampa, and Key West all include properties reporting Tesla and J1772 Level 2 charging stations in NREL AFDC data."
+      }
+    ],
+    "relatedGuideSlug": "best-hotel-chains-for-ev-charging-usa"
+  },
+  {
+    "slug": "mountain-west-national-parks",
+    "title": "Mountain West & National Parks EV Corridor",
+    "badge": "National Parks Route",
+    "region": "Wyoming, Utah, Colorado, Arizona & Nevada",
+    "description": "Find verified overnight EV charging hotels near Grand Teton, Yellowstone, Arches, Canyonlands, Rocky Mountain ski towns, and the Grand Canyon.",
+    "intro": "Elevation, cold mountain nights, and wide spacing between fast-charging plazas make overnight hotel charging essential in the Mountain West. Use these verified gateway hubs to link parks and ski corridors.",
+    "citySlugs": [
+      "jackson",
+      "salt-lake-city",
+      "moab",
+      "vail",
+      "denver",
+      "flagstaff",
+      "sedona",
+      "phoenix",
+      "las-vegas"
+    ],
+    "chargingTips": [
+      "Cold nights in Jackson, Vail, and Flagstaff increase cabin heating and battery preconditioning draw—plugging into a hotel Level 2 unit overnight lets you start every park day pre-warmed.",
+      "Peak spring and fall seasons in Moab and Sedona fill EV-equipped properties fast; reserve early and confirm charger bay policies with the front desk.",
+      "Pair Denver, Salt Lake City, or Las Vegas airport arrival nights with gateway stays near Grand Teton, Arches, and the Grand Canyon."
+    ],
+    "faqs": [
+      {
+        "q": "Why is overnight hotel charging important for National Park EV road trips?",
+        "a": "National park gateways like Moab, Jackson, and Flagstaff sit on long mountain and desert stretches where starting the morning with a full battery reduces reliance on midday DC fast-charging detours."
+      },
+      {
+        "q": "Which gateway cities are covered in the Mountain West EV corridor?",
+        "a": "This corridor connects Jackson (Grand Teton/Yellowstone), Salt Lake City, Moab (Arches/Canyonlands), Vail, Denver, Flagstaff (Grand Canyon), Sedona, Phoenix, and Las Vegas."
+      },
+      {
+        "q": "Can I filter each gateway city specifically for Tesla vs. J1772 plugs?",
+        "a": "Yes. Click into any gateway city card below to filter properties by Tesla Connector, J1772, and verified street address, then inspect live availability via our partner booking link."
+      }
+    ],
+    "relatedGuideSlug": "winter-ev-road-trip-hotels-sun-and-ski-guide"
+  }
+]

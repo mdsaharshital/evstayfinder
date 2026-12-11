@@ -193,6 +193,70 @@ export default async function HomePage() {
           </div>
         </section>
 
+        <section
+          aria-labelledby="corridors-heading"
+          className="rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-900 to-emerald-950 p-6 sm:p-8 text-white shadow-xs space-y-4"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span className="text-xs font-semibold uppercase tracking-wider text-emerald-300">
+                Route &amp; Gateway Planner
+              </span>
+              <h2 id="corridors-heading" className="text-2xl font-bold mt-1">
+                U.S. EV Road-Trip &amp; National Park Corridors
+              </h2>
+            </div>
+            <Link
+              href="/corridors"
+              className="rounded-xl bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-emerald-400 transition"
+            >
+              Explore All Corridors →
+            </Link>
+          </div>
+          <p className="text-sm text-slate-300 max-w-3xl">
+            Link stop-by-stop overnight hotel chargers along Highway 1, I-95, and
+            Mountain West National Park gateways including Bar Harbor, Moab,
+            Jackson Hole, Monterey, South Lake Tahoe, and St. Augustine.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <Link
+              href="/corridors/pacific-coast-i5"
+              className="rounded-xl bg-white/10 p-4 hover:bg-white/15 transition"
+            >
+              <p className="font-semibold text-white">
+                Pacific Coast Highway &amp; I-5
+              </p>
+              <p className="text-xs text-slate-300 mt-1">
+                Seattle → Portland → Tahoe → Monterey → LA → San Diego
+              </p>
+            </Link>
+            <Link
+              href="/corridors/east-coast-i95"
+              className="rounded-xl bg-white/10 p-4 hover:bg-white/15 transition"
+            >
+              <p className="font-semibold text-white">
+                East Coast I-95 &amp; Atlantic
+              </p>
+              <p className="text-xs text-slate-300 mt-1">
+                Bar Harbor → Boston → NYC → D.C. → Savannah → St. Augustine →
+                Miami
+              </p>
+            </Link>
+            <Link
+              href="/corridors/mountain-west-national-parks"
+              className="rounded-xl bg-white/10 p-4 hover:bg-white/15 transition"
+            >
+              <p className="font-semibold text-white">
+                Mountain West &amp; National Parks
+              </p>
+              <p className="text-xs text-slate-300 mt-1">
+                Jackson → Salt Lake City → Moab → Vail → Denver → Flagstaff →
+                Sedona
+              </p>
+            </Link>
+          </div>
+        </section>
+
         <HomeLatestBlogs latestBlogs={latestBlogs} />
         <HomeFAQSection />
       </main>

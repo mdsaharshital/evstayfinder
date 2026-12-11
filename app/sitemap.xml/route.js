@@ -1,4 +1,5 @@
 import { allCities, allGuides, getHotelsForCity } from "src/lib/directory";
+import corridors from "data/corridors.json";
 import { NextResponse } from "next/server";
 import { getWispPosts } from "src/lib/wisp";
 
@@ -18,6 +19,7 @@ export async function GET() {
   const staticPaths = [
     { path: "", changefreq: "weekly", priority: "1.0" },
     { path: "all-cities", changefreq: "weekly", priority: "0.9" },
+    { path: "corridors", changefreq: "weekly", priority: "0.9" },
     { path: "blog", changefreq: "weekly", priority: "0.9" },
     { path: "about", changefreq: "monthly", priority: "0.6" },
     { path: "contact", changefreq: "monthly", priority: "0.5" },
@@ -25,6 +27,10 @@ export async function GET() {
     { path: "privacy", changefreq: "yearly", priority: "0.3" },
     { path: "terms", changefreq: "yearly", priority: "0.3" },
   ];
+
+  const corridorPages = corridors.map((corridor) =>
+    urlEntry(`${BASE_URL}/corridors/${corridor.slug}`, "weekly", "0.85")
+  );
 
   const staticPages = staticPaths.map(({ path, changefreq, priority }) =>
     urlEntry(path ? `${BASE_URL}/${path}` : BASE_URL, changefreq, priority)
@@ -53,6 +59,7 @@ export async function GET() {
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   ${staticPages.join("\n  ")}
+  ${corridorPages.join("\n  ")}
   ${cityPages.join("\n  ")}
   ${themedPages.join("\n  ")}
   ${blogPages.join("\n  ")}

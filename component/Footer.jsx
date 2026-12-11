@@ -12,6 +12,10 @@ const topCities = [
 
 const topGuides = [
   {
+    label: "U.S. EV Road-Trip Corridors",
+    href: "/corridors",
+  },
+  {
     label: "Hotel Parent Brands & Booking Sites",
     href: "/blog/best-hotel-chains-for-ev-charging-usa",
   },
@@ -20,12 +24,16 @@ const topGuides = [
     href: "/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs",
   },
   {
-    label: "Filter & Verify On-Site Chargers",
-    href: "/blog/how-to-filter-and-verify-hotel-ev-chargers",
+    label: "Marriott EV Charging Guide",
+    href: "/blog/marriott-ev-charging-hotels-guide",
   },
   {
-    label: "Winter Sun & Ski EV Road Trips",
-    href: "/blog/winter-ev-road-trip-hotels-sun-and-ski-guide",
+    label: "Hyatt EV Charging Guide",
+    href: "/blog/hyatt-ev-charging-hotels-guide",
+  },
+  {
+    label: "Tesla NACS vs. J1772 Adapters",
+    href: "/blog/tesla-nacs-vs-j1772-hotel-ev-charging-adapters",
   },
 ];
 
@@ -73,7 +81,7 @@ export default function Footer() {
                 href="/all-cities"
                 className="text-emerald-400 font-medium hover:underline"
               >
-                View All 34 Cities →
+                View All 40 Cities →
               </Link>
             </li>
           </ul>

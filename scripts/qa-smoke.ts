@@ -248,6 +248,16 @@ async function main() {
   await checkHtmlRoute("/atlanta");
   await checkHtmlRoute("/key-west");
   await checkHtmlRoute("/vail");
+  await checkHtmlRoute("/bar-harbor");
+  await checkHtmlRoute("/jackson");
+  await checkHtmlRoute("/moab");
+  await checkHtmlRoute("/monterey");
+  await checkHtmlRoute("/south-lake-tahoe");
+  await checkHtmlRoute("/st-augustine");
+  await checkHtmlRoute("/corridors");
+  await checkHtmlRoute("/corridors/pacific-coast-i5");
+  await checkHtmlRoute("/corridors/east-coast-i95");
+  await checkHtmlRoute("/corridors/mountain-west-national-parks");
   await checkHtmlRoute("/tesla-charger-hotels-in-austin");
   await checkHtmlRoute("/hotels-with-ev-charging-in-austin");
   await checkHtmlRoute("/pet-friendly-ev-hotels-in-austin", {
@@ -257,6 +267,9 @@ async function main() {
   await checkHtmlRoute("/blog/winter-ev-road-trip-hotels-sun-and-ski-guide");
   await checkHtmlRoute("/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs");
   await checkHtmlRoute("/blog/how-to-filter-and-verify-hotel-ev-chargers");
+  await checkHtmlRoute("/blog/marriott-ev-charging-hotels-guide");
+  await checkHtmlRoute("/blog/hyatt-ev-charging-hotels-guide");
+  await checkHtmlRoute("/blog/tesla-nacs-vs-j1772-hotel-ev-charging-adapters");
   await checkHtmlRoute("/disclaimer");
   await checkHtmlRoute("/privacy");
   await checkHtmlRoute("/terms");

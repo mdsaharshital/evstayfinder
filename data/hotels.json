@@ -14,7 +14,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -43,7 +43,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -73,7 +73,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -103,7 +103,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -132,7 +132,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -161,7 +161,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -190,7 +190,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -220,7 +220,7 @@
       "J1772",
       "NEMA520"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -249,7 +249,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -278,7 +278,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -307,7 +307,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -336,7 +336,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -365,7 +365,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -394,7 +394,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -423,7 +423,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -452,7 +452,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 33,
+    "level2Ports": 44,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -481,7 +481,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -510,7 +510,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 24,
+    "level2Ports": 32,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -539,7 +539,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -568,7 +568,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -597,7 +597,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -626,7 +626,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -656,7 +656,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 24,
+    "dcfcPorts": 32,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -684,7 +684,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -713,7 +713,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -742,7 +742,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -771,7 +771,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -800,7 +800,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -830,7 +830,7 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -860,7 +860,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -889,7 +889,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -919,7 +919,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 36,
+    "level2Ports": 48,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -949,7 +949,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -978,7 +978,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1007,7 +1007,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1037,7 +1037,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1067,7 +1067,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1096,7 +1096,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1105,6 +1105,122 @@
       "Level 2 EV"
     ],
     "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DWestin%2520Austin%2520Downtown%2520Austin&sub_id=westin-austin-downtown-austin",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-218006",
+    "title": "Atlantic Oceanside Hotel & Event Center",
+    "slug": "atlantic-oceanside-hotel-and-event-center-bar-harbor",
+    "citySlug": "bar-harbor",
+    "city": "Bar Harbor",
+    "state": "ME",
+    "streetAddress": "119 Eden St",
+    "zip": "04609",
+    "latitude": 44.3971754728281,
+    "longitude": -68.2253840777081,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 4,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DAtlantic%2520Oceanside%2520Hotel%2520%2526%2520Event%2520Center%2520Bar%2520Harbor&sub_id=atlantic-oceanside-hotel-and-event-center-bar-harbor",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-06-12"
+  },
+  {
+    "id": "afdc-218002",
+    "title": "Bar Harbor Inn & Spa",
+    "slug": "bar-harbor-inn-and-spa-bar-harbor",
+    "citySlug": "bar-harbor",
+    "city": "Bar Harbor",
+    "state": "ME",
+    "streetAddress": "1 Newport Dr",
+    "zip": "04609",
+    "latitude": 44.3899222110828,
+    "longitude": -68.2018486110572,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DBar%2520Harbor%2520Inn%2520%2526%2520Spa%2520Bar%2520Harbor&sub_id=bar-harbor-inn-and-spa-bar-harbor",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-05-12"
+  },
+  {
+    "id": "afdc-218004",
+    "title": "Harborside Hotel",
+    "slug": "harborside-hotel-bar-harbor",
+    "citySlug": "bar-harbor",
+    "city": "Bar Harbor",
+    "state": "ME",
+    "streetAddress": "55 W St",
+    "zip": "04609",
+    "latitude": 44.3912998905942,
+    "longitude": -68.2076338142395,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHarborside%2520Hotel%2520Bar%2520Harbor&sub_id=harborside-hotel-bar-harbor",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-06-12"
+  },
+  {
+    "id": "afdc-114401",
+    "title": "The Acadia Hotel-Downtown",
+    "slug": "the-acadia-hotel-downtown-bar-harbor",
+    "citySlug": "bar-harbor",
+    "city": "Bar Harbor",
+    "state": "ME",
+    "streetAddress": "20 Mt Desert St",
+    "zip": "04609",
+    "latitude": 44.387125,
+    "longitude": -68.205776,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DThe%2520Acadia%2520Hotel-Downtown%2520Bar%2520Harbor&sub_id=the-acadia-hotel-downtown-bar-harbor",
     "customAffiliateLink": false,
     "image": null,
     "source": "NLR_AFDC",
@@ -1126,7 +1242,7 @@
       "J1772",
       "NEMA515"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1155,7 +1271,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1184,7 +1300,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1213,7 +1329,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 24,
+    "level2Ports": 32,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1242,7 +1358,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1271,7 +1387,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1300,7 +1416,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1329,7 +1445,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1358,7 +1474,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1387,7 +1503,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1416,7 +1532,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1445,7 +1561,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1474,7 +1590,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1503,7 +1619,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1532,7 +1648,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1561,7 +1677,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1590,7 +1706,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1619,7 +1735,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1648,7 +1764,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1677,7 +1793,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1706,7 +1822,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1735,7 +1851,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1764,7 +1880,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1793,7 +1909,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1822,7 +1938,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1851,7 +1967,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1880,7 +1996,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1909,7 +2025,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1938,7 +2054,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1967,7 +2083,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -1996,7 +2112,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2025,7 +2141,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2054,7 +2170,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2083,7 +2199,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2112,7 +2228,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2141,7 +2257,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2171,8 +2287,8 @@
       "J1772",
       "J1772COMBO"
     ],
-    "level2Ports": 12,
-    "dcfcPorts": 6,
+    "level2Ports": 16,
+    "dcfcPorts": 8,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2201,7 +2317,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2230,7 +2346,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2259,7 +2375,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2288,7 +2404,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 40,
+    "level2Ports": 50,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2318,8 +2434,8 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 8,
-    "dcfcPorts": 24,
+    "level2Ports": 10,
+    "dcfcPorts": 30,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2350,7 +2466,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 64,
+    "dcfcPorts": 80,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2378,7 +2494,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 8,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2407,7 +2523,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 16,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2436,7 +2552,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 5,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2465,7 +2581,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 16,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2494,7 +2610,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2523,7 +2639,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2552,7 +2668,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 15,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2581,7 +2697,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 5,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2637,7 +2753,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2666,7 +2782,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2696,7 +2812,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 12,
+    "dcfcPorts": 24,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -2724,7 +2840,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2753,7 +2869,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2782,7 +2898,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2811,7 +2927,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2840,7 +2956,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2869,7 +2985,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2898,7 +3014,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2927,7 +3043,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2956,7 +3072,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -2985,7 +3101,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3015,7 +3131,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 36,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -3043,7 +3159,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3072,7 +3188,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3101,7 +3217,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3131,7 +3247,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3161,7 +3277,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3190,7 +3306,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3219,7 +3335,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3248,7 +3364,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3277,7 +3393,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3306,7 +3422,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3335,7 +3451,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3364,7 +3480,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3393,7 +3509,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3422,7 +3538,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3451,7 +3567,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3480,7 +3596,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3509,7 +3625,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3538,7 +3654,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3567,7 +3683,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3596,7 +3712,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3625,7 +3741,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3655,7 +3771,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3685,7 +3801,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3714,7 +3830,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 7,
+    "level2Ports": 14,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3743,7 +3859,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3772,7 +3888,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3801,7 +3917,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3830,7 +3946,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3859,7 +3975,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3888,7 +4004,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3897,6 +4013,124 @@
       "Level 2 EV"
     ],
     "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DTMC%2520Hotel%2520Tower%2520Houston&sub_id=tmc-hotel-tower-houston",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-116244",
+    "title": "Hotel Jackson",
+    "slug": "hotel-jackson-jackson",
+    "citySlug": "jackson",
+    "city": "Jackson",
+    "state": "WY",
+    "streetAddress": "120 N Glenwood St",
+    "zip": "83001",
+    "latitude": 43.480685,
+    "longitude": -110.763383,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHotel%2520Jackson%2520Jackson&sub_id=hotel-jackson-jackson",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-116246",
+    "title": "Rusty Parrot Lodge and Spa",
+    "slug": "rusty-parrot-lodge-and-spa-jackson",
+    "citySlug": "jackson",
+    "city": "Jackson",
+    "state": "WY",
+    "streetAddress": "175 N Jackson St",
+    "zip": "83001",
+    "latitude": 43.481636,
+    "longitude": -110.766554,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "J1772",
+      "TESLA"
+    ],
+    "level2Ports": 5,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DRusty%2520Parrot%2520Lodge%2520and%2520Spa%2520Jackson&sub_id=rusty-parrot-lodge-and-spa-jackson",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-116245",
+    "title": "Springhill Suites Marriott Jackson Hole",
+    "slug": "springhill-suites-marriott-jackson-hole-jackson",
+    "citySlug": "jackson",
+    "city": "Jackson",
+    "state": "WY",
+    "streetAddress": "150 W Simpson Ave",
+    "zip": "83002",
+    "latitude": 43.477196,
+    "longitude": -110.764073,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DSpringhill%2520Suites%2520Marriott%2520Jackson%2520Hole%2520Jackson&sub_id=springhill-suites-marriott-jackson-hole-jackson",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-116247",
+    "title": "The Lexington at Jackson Hole Hotel & Suites",
+    "slug": "the-lexington-at-jackson-hole-hotel-and-suites-jackson",
+    "citySlug": "jackson",
+    "city": "Jackson",
+    "state": "WY",
+    "streetAddress": "285 N Cache St",
+    "zip": "83001",
+    "latitude": 43.482875,
+    "longitude": -110.762738,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DThe%2520Lexington%2520at%2520Jackson%2520Hole%2520Hotel%2520%2526%2520Suites%2520Jackson&sub_id=the-lexington-at-jackson-hole-hotel-and-suites-jackson",
     "customAffiliateLink": false,
     "image": null,
     "source": "NLR_AFDC",
@@ -3917,7 +4151,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3946,7 +4180,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -3975,7 +4209,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4004,7 +4238,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4033,7 +4267,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4062,7 +4296,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4091,7 +4325,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4121,7 +4355,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4151,7 +4385,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4180,7 +4414,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4209,7 +4443,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 63,
+    "level2Ports": 84,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4239,7 +4473,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 36,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4268,7 +4502,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 72,
+    "dcfcPorts": 96,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4297,7 +4531,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4326,7 +4560,7 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4356,7 +4590,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4385,7 +4619,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4414,7 +4648,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4444,7 +4678,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 72,
+    "dcfcPorts": 96,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4473,7 +4707,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 36,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4502,7 +4736,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 60,
+    "dcfcPorts": 80,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4530,7 +4764,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 36,
+    "level2Ports": 48,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4559,8 +4793,8 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
-    "dcfcPorts": 48,
+    "level2Ports": 8,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4590,8 +4824,8 @@
       "J1772",
       "J1772COMBO"
     ],
-    "level2Ports": 24,
-    "dcfcPorts": 60,
+    "level2Ports": 32,
+    "dcfcPorts": 80,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -4620,7 +4854,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4649,7 +4883,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4678,7 +4912,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 36,
+    "level2Ports": 48,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4707,7 +4941,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4736,7 +4970,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 102,
+    "level2Ports": 136,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4765,7 +4999,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4795,7 +5029,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4825,7 +5059,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 27,
+    "level2Ports": 36,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4854,7 +5088,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4883,7 +5117,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4912,7 +5146,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4941,7 +5175,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -4971,7 +5205,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 36,
+    "level2Ports": 48,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5001,7 +5235,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5030,7 +5264,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5059,7 +5293,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5088,7 +5322,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5117,7 +5351,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5146,7 +5380,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5176,7 +5410,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 30,
+    "dcfcPorts": 40,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -5204,7 +5438,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5233,7 +5467,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5262,7 +5496,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5291,7 +5525,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5320,7 +5554,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 33,
+    "level2Ports": 44,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5350,7 +5584,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 48,
+    "level2Ports": 64,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5380,7 +5614,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5409,7 +5643,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5438,7 +5672,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5467,7 +5701,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5496,7 +5730,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5525,7 +5759,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5554,7 +5788,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5583,7 +5817,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5612,7 +5846,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5641,7 +5875,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5670,7 +5904,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5699,7 +5933,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5728,7 +5962,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5757,7 +5991,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5787,7 +6021,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 42,
+    "level2Ports": 56,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5818,7 +6052,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -5846,7 +6080,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5875,7 +6109,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5904,7 +6138,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5917,6 +6151,268 @@
     "image": null,
     "source": "NLR_AFDC",
     "verifiedAt": "2025-11-13"
+  },
+  {
+    "id": "afdc-187288",
+    "title": "Gonzo Inn",
+    "slug": "gonzo-inn-moab",
+    "citySlug": "moab",
+    "city": "Moab",
+    "state": "UT",
+    "streetAddress": "100 W 200 S",
+    "zip": "84532",
+    "latitude": 38.570896,
+    "longitude": -109.552308,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DGonzo%2520Inn%2520Moab&sub_id=gonzo-inn-moab",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2025-10-13"
+  },
+  {
+    "id": "afdc-115876",
+    "title": "Homewood Suites by Hilton Moab",
+    "slug": "homewood-suites-by-hilton-moab-moab",
+    "citySlug": "moab",
+    "city": "Moab",
+    "state": "UT",
+    "streetAddress": "132 N Main St",
+    "zip": "84532",
+    "latitude": 38.575547,
+    "longitude": -109.550033,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHomewood%2520Suites%2520by%2520Hilton%2520Moab%2520Moab&sub_id=homewood-suites-by-hilton-moab-moab",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-102459",
+    "title": "Moab, UT",
+    "slug": "moab-ut-moab",
+    "citySlug": "moab",
+    "city": "Moab",
+    "state": "UT",
+    "streetAddress": "16 South Main Street",
+    "zip": "84532",
+    "latitude": 38.573126,
+    "longitude": -109.55233,
+    "evNetwork": "Tesla",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": null,
+    "dcfcPorts": 4,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "DC Fast Charging"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DMoab%252C%2520UT%2520Moab&sub_id=moab-ut-moab",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-06-18"
+  },
+  {
+    "id": "afdc-250740",
+    "title": "Moab, UT - North Main Street",
+    "slug": "moab-ut-north-main-street-moab",
+    "citySlug": "moab",
+    "city": "Moab",
+    "state": "UT",
+    "streetAddress": "890 N Main St",
+    "zip": "84532",
+    "latitude": 38.585898,
+    "longitude": -109.556704,
+    "evNetwork": "Tesla",
+    "connectors": [
+      "J1772COMBO",
+      "TESLA"
+    ],
+    "level2Ports": null,
+    "dcfcPorts": 8,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "DC Fast Charging"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DMoab%252C%2520UT%2520-%2520North%2520Main%2520Street%2520Moab&sub_id=moab-ut-north-main-street-moab",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-06-18"
+  },
+  {
+    "id": "afdc-113132",
+    "title": "Aura Inn Monterey",
+    "slug": "aura-inn-monterey-monterey",
+    "citySlug": "monterey",
+    "city": "Monterey",
+    "state": "CA",
+    "streetAddress": "1300 Munras Ave",
+    "zip": "93940",
+    "latitude": 36.585678,
+    "longitude": -121.900656,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DAura%2520Inn%2520Monterey%2520Monterey&sub_id=aura-inn-monterey-monterey",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113135",
+    "title": "Monterey Marriott",
+    "slug": "monterey-marriott-monterey",
+    "citySlug": "monterey",
+    "city": "Monterey",
+    "state": "CA",
+    "streetAddress": "350 Calle Principal",
+    "zip": "93940",
+    "latitude": 36.6008432,
+    "longitude": -121.8951335,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DMonterey%2520Marriott%2520Monterey&sub_id=monterey-marriott-monterey",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113134",
+    "title": "Monterey Tides, a Joie de Vivre hotel",
+    "slug": "monterey-tides-a-joie-de-vivre-hotel-monterey",
+    "citySlug": "monterey",
+    "city": "Monterey",
+    "state": "CA",
+    "streetAddress": "2600 Sand Dunes Dr",
+    "zip": "93940",
+    "latitude": 36.611223,
+    "longitude": -121.858855,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DMonterey%2520Tides%252C%2520a%2520Joie%2520de%2520Vivre%2520hotel%2520Monterey&sub_id=monterey-tides-a-joie-de-vivre-hotel-monterey",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-351784",
+    "title": "Stilwell Hotel",
+    "slug": "stilwell-hotel-monterey",
+    "citySlug": "monterey",
+    "city": "Carmel-by-the-Sea",
+    "state": "CA",
+    "streetAddress": "NE Corner San Carlos St, at 5th Ave",
+    "zip": "93921",
+    "latitude": 36.5572884199986,
+    "longitude": -121.921614689827,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 4,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DStilwell%2520Hotel%2520Monterey&sub_id=stilwell-hotel-monterey",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-06-12"
+  },
+  {
+    "id": "afdc-112909",
+    "title": "Tally Ho",
+    "slug": "tally-ho-monterey",
+    "citySlug": "monterey",
+    "city": "Carmel",
+    "state": "CA",
+    "streetAddress": "6th Ave",
+    "zip": "93923",
+    "latitude": 36.555642,
+    "longitude": -121.924563,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DTally%2520Ho%2520Monterey&sub_id=tally-ho-monterey",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
   },
   {
     "id": "afdc-307471",
@@ -5935,7 +6431,7 @@
       "J1772COMBO"
     ],
     "level2Ports": null,
-    "dcfcPorts": 2,
+    "dcfcPorts": 4,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -5962,7 +6458,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -5992,7 +6488,7 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6022,7 +6518,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6051,7 +6547,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6080,7 +6576,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6109,7 +6605,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6138,7 +6634,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6167,7 +6663,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6196,7 +6692,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6225,7 +6721,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6254,7 +6750,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6283,7 +6779,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6312,7 +6808,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6342,7 +6838,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 24,
+    "level2Ports": 32,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6373,7 +6869,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -6402,7 +6898,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6432,7 +6928,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6461,7 +6957,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6490,7 +6986,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 16,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6519,7 +7015,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6548,7 +7044,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 20,
+    "level2Ports": 25,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6577,7 +7073,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 15,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6607,7 +7103,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 60,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -6635,7 +7131,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6664,7 +7160,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 24,
+    "level2Ports": 30,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6693,7 +7189,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 21,
+    "level2Ports": 28,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6722,7 +7218,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6751,7 +7247,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6780,7 +7276,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6809,7 +7305,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6838,7 +7334,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6867,7 +7363,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6896,7 +7392,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6925,7 +7421,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6954,7 +7450,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -6983,7 +7479,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7012,7 +7508,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7041,7 +7537,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7070,7 +7566,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7099,7 +7595,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7129,7 +7625,7 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7159,7 +7655,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7189,7 +7685,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 21,
+    "level2Ports": 28,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7219,7 +7715,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7248,7 +7744,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7277,7 +7773,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 30,
+    "level2Ports": 40,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7306,7 +7802,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7335,7 +7831,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7364,7 +7860,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 180,
+    "level2Ports": 240,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7393,7 +7889,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7422,7 +7918,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7451,7 +7947,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7480,7 +7976,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7509,7 +8005,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7538,7 +8034,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7567,7 +8063,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7596,7 +8092,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7625,7 +8121,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7654,7 +8150,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7683,7 +8179,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7712,7 +8208,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7741,7 +8237,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7770,7 +8266,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7799,7 +8295,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7828,7 +8324,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7857,7 +8353,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 10,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7886,7 +8382,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7915,7 +8411,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7944,7 +8440,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -7973,7 +8469,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8002,7 +8498,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8031,7 +8527,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8060,7 +8556,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8090,7 +8586,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8120,7 +8616,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8149,7 +8645,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8178,7 +8674,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8207,7 +8703,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8236,7 +8732,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8265,7 +8761,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8294,7 +8790,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8323,7 +8819,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 24,
+    "level2Ports": 32,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8352,7 +8848,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8381,7 +8877,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8410,7 +8906,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8439,7 +8935,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8468,7 +8964,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8497,7 +8993,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 33,
+    "level2Ports": 44,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8526,7 +9022,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8556,7 +9052,7 @@
       "TESLA",
       "J1772"
     ],
-    "level2Ports": 15,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8587,7 +9083,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 24,
+    "dcfcPorts": 32,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -8615,7 +9111,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8644,7 +9140,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8674,7 +9170,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8704,7 +9200,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8733,7 +9229,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8762,7 +9258,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8791,7 +9287,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8820,7 +9316,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8849,7 +9345,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8878,7 +9374,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8907,7 +9403,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8936,7 +9432,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8965,7 +9461,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -8994,7 +9490,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9023,7 +9519,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 30,
+    "level2Ports": 40,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9053,8 +9549,8 @@
       "J1772",
       "J1772COMBO"
     ],
-    "level2Ports": 30,
-    "dcfcPorts": 36,
+    "level2Ports": 40,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -9083,7 +9579,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9112,7 +9608,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9141,7 +9637,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9170,7 +9666,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9199,7 +9695,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9228,7 +9724,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 36,
+    "level2Ports": 48,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9257,7 +9753,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9286,7 +9782,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9315,7 +9811,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9344,7 +9840,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9375,7 +9871,7 @@
       "J1772COMBO"
     ],
     "level2Ports": null,
-    "dcfcPorts": 18,
+    "dcfcPorts": 24,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -9404,8 +9900,8 @@
       "J1772",
       "J1772COMBO"
     ],
-    "level2Ports": 30,
-    "dcfcPorts": 36,
+    "level2Ports": 40,
+    "dcfcPorts": 48,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -9434,7 +9930,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9463,7 +9959,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9492,7 +9988,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 27,
+    "level2Ports": 36,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9521,7 +10017,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9551,7 +10047,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9581,7 +10077,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9610,7 +10106,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9639,7 +10135,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9668,7 +10164,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 24,
+    "level2Ports": 32,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9697,7 +10193,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9726,7 +10222,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9755,7 +10251,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9784,7 +10280,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9813,7 +10309,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9843,7 +10339,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9873,7 +10369,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9902,7 +10398,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9931,7 +10427,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -9961,7 +10457,7 @@
       "TESLA"
     ],
     "level2Ports": null,
-    "dcfcPorts": 48,
+    "dcfcPorts": 64,
     "petFriendly": null,
     "chargingFee": null,
     "tags": [
@@ -9989,7 +10485,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10018,7 +10514,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10047,7 +10543,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10076,7 +10572,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10105,7 +10601,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10134,7 +10630,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10163,7 +10659,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10192,7 +10688,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10221,7 +10717,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10250,7 +10746,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10279,7 +10775,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10308,7 +10804,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10337,7 +10833,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10366,7 +10862,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10395,7 +10891,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10424,7 +10920,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10453,7 +10949,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 6,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10482,7 +10978,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10511,7 +11007,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10540,7 +11036,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10569,7 +11065,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10598,7 +11094,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10627,7 +11123,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10656,7 +11152,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 21,
+    "level2Ports": 28,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10685,7 +11181,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10714,7 +11210,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10743,7 +11239,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10772,7 +11268,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10801,7 +11297,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10830,7 +11326,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10859,7 +11355,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10888,7 +11384,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10917,7 +11413,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 9,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10946,7 +11442,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 12,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -10975,7 +11471,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11005,7 +11501,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 24,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11035,7 +11531,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11065,7 +11561,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11095,7 +11591,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11124,7 +11620,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 8,
+    "level2Ports": 16,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11153,7 +11649,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 5,
+    "level2Ports": 10,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11182,7 +11678,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11211,7 +11707,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11240,7 +11736,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11269,7 +11765,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11298,7 +11794,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11311,6 +11807,441 @@
     "image": null,
     "source": "NLR_AFDC",
     "verifiedAt": "2024-11-06"
+  },
+  {
+    "id": "afdc-113430",
+    "title": "Basecamp Hotel",
+    "slug": "basecamp-hotel-south-lake-tahoe",
+    "citySlug": "south-lake-tahoe",
+    "city": "South Lake Tahoe",
+    "state": "CA",
+    "streetAddress": "4143 Cedar Ave",
+    "zip": "96150",
+    "latitude": 38.9599005,
+    "longitude": -119.9445238,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DBasecamp%2520Hotel%2520South%2520Lake%2520Tahoe&sub_id=basecamp-hotel-south-lake-tahoe",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113418",
+    "title": "Grand Residences by Marriott, Tahoe",
+    "slug": "grand-residences-by-marriott-tahoe-south-lake-tahoe",
+    "citySlug": "south-lake-tahoe",
+    "city": "South Lake Tahoe",
+    "state": "CA",
+    "streetAddress": "1001 Heavenly Village Way",
+    "zip": "96150",
+    "latitude": 38.955286,
+    "longitude": -119.943303,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DGrand%2520Residences%2520by%2520Marriott%252C%2520Tahoe%2520South%2520Lake%2520Tahoe&sub_id=grand-residences-by-marriott-tahoe-south-lake-tahoe",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113427",
+    "title": "Marriott's Timber Lodge",
+    "slug": "marriott-s-timber-lodge-south-lake-tahoe",
+    "citySlug": "south-lake-tahoe",
+    "city": "South Lake Tahoe",
+    "state": "CA",
+    "streetAddress": "4100 Lake Tahoe Blvd",
+    "zip": "96150",
+    "latitude": 38.95732,
+    "longitude": -119.942356,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DMarriott's%2520Timber%2520Lodge%2520South%2520Lake%2520Tahoe&sub_id=marriott-s-timber-lodge-south-lake-tahoe",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113428",
+    "title": "The Coachman Hotel",
+    "slug": "the-coachman-hotel-south-lake-tahoe",
+    "citySlug": "south-lake-tahoe",
+    "city": "South Lake Tahoe",
+    "state": "CA",
+    "streetAddress": "4100 Pine Blvd",
+    "zip": "96150",
+    "latitude": 38.959537,
+    "longitude": -119.946952,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DThe%2520Coachman%2520Hotel%2520South%2520Lake%2520Tahoe&sub_id=the-coachman-hotel-south-lake-tahoe",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113429",
+    "title": "The Landing Resort & Spa",
+    "slug": "the-landing-resort-and-spa-south-lake-tahoe",
+    "citySlug": "south-lake-tahoe",
+    "city": "South Lake Tahoe",
+    "state": "CA",
+    "streetAddress": "4104 Lakeshore Blvd",
+    "zip": "96150",
+    "latitude": 38.96084,
+    "longitude": -119.949216,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DThe%2520Landing%2520Resort%2520%2526%2520Spa%2520South%2520Lake%2520Tahoe&sub_id=the-landing-resort-and-spa-south-lake-tahoe",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113930",
+    "title": "Best Western Historical Inn",
+    "slug": "best-western-historical-inn-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "2010 N Ponce De Leon Blvd",
+    "zip": "32084",
+    "latitude": 29.911501,
+    "longitude": -81.32199,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DBest%2520Western%2520Historical%2520Inn%2520St.%2520Augustine&sub_id=best-western-historical-inn-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113934",
+    "title": "Best Western St. Augustine Beach Inn",
+    "slug": "best-western-st-augustine-beach-inn-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "541 A1A Beach Blvd",
+    "zip": "32080",
+    "latitude": 29.85031,
+    "longitude": -81.267896,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DBest%2520Western%2520St.%2520Augustine%2520Beach%2520Inn%2520St.%2520Augustine&sub_id=best-western-st-augustine-beach-inn-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-68890",
+    "title": "DoubleTree by Hilton - St. Augustine Historic District",
+    "slug": "doubletree-by-hilton-st-augustine-historic-district-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "116 San Marco Ave",
+    "zip": "32084",
+    "latitude": 29.9043529,
+    "longitude": -81.3180944,
+    "evNetwork": "Non-Networked",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DDoubleTree%2520by%2520Hilton%2520-%2520St.%2520Augustine%2520Historic%2520District%2520St.%2520Augustine&sub_id=doubletree-by-hilton-st-augustine-historic-district-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2025-01-13"
+  },
+  {
+    "id": "afdc-323276",
+    "title": "FPL EVolution - Holiday Inn",
+    "slug": "fpl-evolution-holiday-inn-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St Augustine",
+    "state": "FL",
+    "streetAddress": "140 Vilano Rd",
+    "zip": "32084",
+    "latitude": 29.917325217329,
+    "longitude": -81.2935837448857,
+    "evNetwork": "FPLEV",
+    "connectors": [
+      "CHADEMO",
+      "J1772COMBO"
+    ],
+    "level2Ports": null,
+    "dcfcPorts": 4,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "DC Fast Charging"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DFPL%2520EVolution%2520-%2520Holiday%2520Inn%2520St.%2520Augustine&sub_id=fpl-evolution-holiday-inn-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-09-14"
+  },
+  {
+    "id": "afdc-113931",
+    "title": "Hampton Inn St. Augustine-Historic District",
+    "slug": "hampton-inn-st-augustine-historic-district-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "2050 N Ponce De Leon Blvd",
+    "zip": "32084",
+    "latitude": 29.911739,
+    "longitude": -81.321814,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 3,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHampton%2520Inn%2520St.%2520Augustine-Historic%2520District%2520St.%2520Augustine&sub_id=hampton-inn-st-augustine-historic-district-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113932",
+    "title": "Hilton St. Augustine Historic Bayfront",
+    "slug": "hilton-st-augustine-historic-bayfront-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "32 Avenida Menendez",
+    "zip": "32084",
+    "latitude": 29.894283,
+    "longitude": -81.311564,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHilton%2520St.%2520Augustine%2520Historic%2520Bayfront%2520St.%2520Augustine&sub_id=hilton-st-augustine-historic-bayfront-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-113929",
+    "title": "Holiday Inn St. Augustine - Historic",
+    "slug": "holiday-inn-st-augustine-historic-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "1302 N Ponce de Leon Blvd",
+    "zip": "32084",
+    "latitude": 29.9049033,
+    "longitude": -81.3200534,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 6,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DHoliday%2520Inn%2520St.%2520Augustine%2520-%2520Historic%2520St.%2520Augustine&sub_id=holiday-inn-st-augustine-historic-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2026-08-27"
+  },
+  {
+    "id": "afdc-421686",
+    "title": "Stay-N-Charge EV Charging Station - Best Western Plus St. Augustine I-95",
+    "slug": "stay-n-charge-ev-charging-station-best-western-plus-st-augustine-i-95-st-augusti",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "2465  Florida 16",
+    "zip": "32092",
+    "latitude": 29.9167615,
+    "longitude": -81.4152979,
+    "evNetwork": "STAY_N_CHARGE",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DStay-N-Charge%2520EV%2520Charging%2520Station%2520-%2520Best%2520Western%2520Plus%2520St.%2520Augustine%2520I-95%2520St.%2520Augustine&sub_id=stay-n-charge-ev-charging-station-best-western-plus-st-augustine-i-95-st-augusti",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2025-10-13"
+  },
+  {
+    "id": "afdc-421699",
+    "title": "Stay-N-Charge EV Charging Station - Tru by Hilton St. Augustine I-95",
+    "slug": "stay-n-charge-ev-charging-station-tru-by-hilton-st-augustine-i-95-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "2505 CR 208",
+    "zip": "32092",
+    "latitude": 29.9175864,
+    "longitude": -81.4152343,
+    "evNetwork": "STAY_N_CHARGE",
+    "connectors": [
+      "J1772"
+    ],
+    "level2Ports": 2,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "J1772",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DStay-N-Charge%2520EV%2520Charging%2520Station%2520-%2520Tru%2520by%2520Hilton%2520St.%2520Augustine%2520I-95%2520St.%2520Augustine&sub_id=stay-n-charge-ev-charging-station-tru-by-hilton-st-augustine-i-95-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2025-10-13"
+  },
+  {
+    "id": "afdc-113933",
+    "title": "TRYP by Wyndham Sebastian St. Augustine",
+    "slug": "tryp-by-wyndham-sebastian-st-augustine-st-augustine",
+    "citySlug": "st-augustine",
+    "city": "St. Augustine",
+    "state": "FL",
+    "streetAddress": "333 S Ponce de Leon Blvd",
+    "zip": "32084",
+    "latitude": 29.888414,
+    "longitude": -81.323567,
+    "evNetwork": "Tesla Destination",
+    "connectors": [
+      "TESLA"
+    ],
+    "level2Ports": 1,
+    "dcfcPorts": null,
+    "petFriendly": null,
+    "chargingFee": null,
+    "tags": [
+      "Tesla Charger",
+      "Level 2 EV"
+    ],
+    "affiliateLink": "https://tp.media/r?campaign_id=121&marker=651007&p=8980&trs=440664&u=https%3A%2F%2Fwww.trip.com%2Fglobal-search%2Fsearchlist%2Fsearch%3Fkeyword%3DTRYP%2520by%2520Wyndham%2520Sebastian%2520St.%2520Augustine%2520St.%2520Augustine&sub_id=tryp-by-wyndham-sebastian-st-augustine-st-augustine",
+    "customAffiliateLink": false,
+    "image": null,
+    "source": "NLR_AFDC",
+    "verifiedAt": "2024-07-01"
   },
   {
     "id": "afdc-437936",
@@ -11327,7 +12258,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11356,7 +12287,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11385,7 +12316,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11414,7 +12345,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11444,7 +12375,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 11,
+    "level2Ports": 22,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11474,7 +12405,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11503,7 +12434,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11533,7 +12464,7 @@
       "J1772",
       "TESLA"
     ],
-    "level2Ports": 10,
+    "level2Ports": 20,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11563,7 +12494,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11592,7 +12523,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11621,7 +12552,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11650,7 +12581,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11679,7 +12610,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11708,7 +12639,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11737,7 +12668,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11766,7 +12697,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11795,7 +12726,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11824,7 +12755,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11853,7 +12784,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11882,7 +12813,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11911,7 +12842,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11940,7 +12871,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 6,
+    "level2Ports": 12,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11969,7 +12900,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -11998,7 +12929,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12027,7 +12958,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12056,7 +12987,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12085,7 +13016,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12114,7 +13045,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12143,7 +13074,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12172,7 +13103,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12201,7 +13132,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12230,7 +13161,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12259,7 +13190,7 @@
     "connectors": [
       "J1772"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12288,7 +13219,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12317,7 +13248,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12346,7 +13277,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12375,7 +13306,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12404,7 +13335,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12433,7 +13364,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12462,7 +13393,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12491,7 +13422,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12520,7 +13451,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12549,7 +13480,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12578,7 +13509,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12607,7 +13538,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 3,
+    "level2Ports": 6,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12636,7 +13567,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 2,
+    "level2Ports": 4,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12665,7 +13596,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12694,7 +13625,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 1,
+    "level2Ports": 2,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12723,7 +13654,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 4,
+    "level2Ports": 8,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,
@@ -12752,7 +13683,7 @@
     "connectors": [
       "TESLA"
     ],
-    "level2Ports": 18,
+    "level2Ports": 36,
     "dcfcPorts": null,
     "petFriendly": null,
     "chargingFee": null,

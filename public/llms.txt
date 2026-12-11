@@ -6,20 +6,29 @@
 - Sitemap: https://evstayfinder.vercel.app/sitemap.xml
 
 ## Key Directory & Editorial Hubs
-- Homepage (430+ EV Hotels Across 34 U.S. Cities): https://evstayfinder.vercel.app/
+- Homepage (470 EV Hotels Across 40 U.S. Cities): https://evstayfinder.vercel.app/
 - All U.S. EV-Friendly Cities: https://evstayfinder.vercel.app/all-cities
+- U.S. EV Road-Trip Hotel Corridors: https://evstayfinder.vercel.app/corridors
 - EV Hotel Travel Blog: https://evstayfinder.vercel.app/blog
 - About EV Stay Finder: https://evstayfinder.vercel.app/about
 - Affiliate & Editorial Disclaimer: https://evstayfinder.vercel.app/disclaimer
 
+## U.S. EV Road-Trip Corridors (National Parks & Interstates)
+- Pacific Coast Highway & I-5 EV Corridor: https://evstayfinder.vercel.app/corridors/pacific-coast-i5
+- East Coast I-95 & Atlantic EV Corridor: https://evstayfinder.vercel.app/corridors/east-coast-i95
+- Mountain West & National Parks EV Corridor: https://evstayfinder.vercel.app/corridors/mountain-west-national-parks
+
 ## Essential EV Hotel Guides (AEO / Citation Resources)
 - Best Hotel Parent Brands & Booking Websites for EV Charging (Pros & Cons): https://evstayfinder.vercel.app/blog/best-hotel-chains-for-ev-charging-usa
 - Hilton EV Charging Hotels (How to Check Availability, Reserve Rules & Tesla Universal Plugs): https://evstayfinder.vercel.app/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs
+- Marriott EV Charging Hotels (How to Use the Bonvoy EV Filter & Verify Plugs): https://evstayfinder.vercel.app/blog/marriott-ev-charging-hotels-guide
+- Hyatt EV Charging Hotels (Filter Steps, Parking Rules & Overnight Planning): https://evstayfinder.vercel.app/blog/hyatt-ev-charging-hotels-guide
+- Tesla NACS vs. J1772 Hotel Charging Adapters (AC Destination vs. Superchargers): https://evstayfinder.vercel.app/blog/tesla-nacs-vs-j1772-hotel-ev-charging-adapters
 - How to Filter for EV Charging Hotels & Verify Chargers Are Working On-Site: https://evstayfinder.vercel.app/blog/how-to-filter-and-verify-hotel-ev-chargers
 - Winter & Holiday EV Road Trip Hotels (Sun & Ski Guide): https://evstayfinder.vercel.app/blog/winter-ev-road-trip-hotels-sun-and-ski-guide
 
 ## Programmatic City Route Patterns
-- City overview: `/<city-slug>` (e.g., `/austin`, `/new-orleans`, `/las-vegas`, `/portland`, `/key-west`, `/vail`)
+- City overview: `/<city-slug>` (e.g., `/austin`, `/new-orleans`, `/las-vegas`, `/portland`, `/moab`, `/monterey`, `/jackson`, `/bar-harbor`, `/south-lake-tahoe`, `/st-augustine`)
 - Tesla charger hotels: `/tesla-charger-hotels-in-<city-slug>`
 - Hotels with EV charging: `/hotels-with-ev-charging-in-<city-slug>`
 - Pet-friendly EV hotels: `/pet-friendly-ev-hotels-in-<city-slug>`

@@ -76,6 +76,12 @@ export default function Navbar() {
             </button>
           ))}
           <Link
+            href="/corridors"
+            className="text-sm font-semibold text-slate-700 hover:text-emerald-700 transition-colors"
+          >
+            EV Corridors
+          </Link>
+          <Link
             href="/all-cities"
             className="text-sm font-semibold text-slate-700 hover:text-emerald-700 transition-colors"
           >
@@ -200,6 +206,13 @@ function MobileMenu({ cityMenuItems, cityCount }) {
               </div>
             ))}
 
+            <Link
+              href="/corridors"
+              className="block font-semibold text-slate-800 hover:text-emerald-700"
+              onClick={() => setIsOpen(false)}
+            >
+              EV Corridors
+            </Link>
             <Link
               href="/all-cities"
               className="block font-semibold text-slate-800 hover:text-emerald-700"

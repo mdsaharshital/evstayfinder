@@ -2,6 +2,14 @@
 
 > Every commit/push from `/standup` Phase 2 requires a dated entry below with `STATUS: PASS` from `qa-checker` after running static checks, build, and `scripts/qa-smoke.ts` against `http://localhost:3100`.
 
+## 2026-12-11 — Phase 2 A/B Sprint: EV Corridors + 6 Gateways (Track A) & Brand/Adapter AEO Guides (Track B)
+- **STATUS:** `PASS`
+- **Firewall Check:** Zero edits to Protected Core Product (`src/lib/directory.js`, `src/lib/wisp.js`, `next.config.mjs`, `package.json`, `app/layout.js`, `.env*`, `.secrets/`).
+- **Static & Build Checks (`npm run lint`, `npm run build`):** `next lint` passed with zero warnings or errors; `next build` compiled cleanly in `3.0s` and generated all 17 static/SSG routes (`/` `4.14 kB`, `/corridors` `183 B`, `/corridors/*` `183 B`).
+- **Inventory & Sync (`npm run import:hotels`, `npm run gsc:sync`):** Added 6 verified National Park / coastal gateway cities (`Bar Harbor` ME [4], `Jackson` WY [4], `Moab` UT [4], `Monterey` + `Carmel` CA [5], `South Lake Tahoe` CA [5], `St. Augustine` FL [10]), bringing total verified inventory from `438` to `470` hotels across `40` cities (`0` cities empty, `0` local compliance findings, `LIVE_GSC`).
+- **SSR Smoke QA (`node scripts/qa-smoke.ts --strict` on `http://localhost:3100`, stopped immediately after):** `179 PASS, 0 WARN, 0 FAIL` across all corridor pages, 6 new gateway cities, all 3 new Track B guides, `/sitemap.xml` (`20660 bytes`), `/robots.txt`, `/llms.txt` (`3072 bytes`), `noindex` thin routes, and real `404` checks.
+- **Shareability & Analytics Check:** Wired `"Copy City Link"` (`city_share_click`) and `"Report Outdated Charger"` (`charger_report_click`) actions in `component/CityDirectoryExplorer.jsx`.
+
 ## 2026-12-11 — Phase 1 Rebuild: EV Hospitality Rebrand, Search Hero, City Plug Filters & Pin Map
 - **STATUS:** `PASS`
 - **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `4.0s` (`0` warnings, `0` errors), First Load JS `115 kB` on `/` and `117 kB` on `/[slug]` with zero extra npm dependencies.

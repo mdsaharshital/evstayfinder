@@ -1,8 +1,8 @@
 # EV Stay Finder — Search Console & Audit Metrics
 
-<!-- METRICS_SNAPSHOT: {"syncedAt":"2026-12-11T17:22:54.878Z","mode":"LIVE_GSC","clicks":0,"impressions":108,"ctrPct":0,"avgPosition":22.41} -->
+<!-- METRICS_SNAPSHOT: {"syncedAt":"2026-12-11T17:49:44.337Z","mode":"LIVE_GSC","clicks":0,"impressions":108,"ctrPct":0,"avgPosition":22.41} -->
 
-- **Last Sync:** 2026-12-11T17:22:54.878Z
+- **Last Sync:** 2026-12-11T17:49:44.337Z
 - **Mode:** `LIVE_GSC`
 - **Target Domain:** `https://evstayfinder.vercel.app`
 
@@ -13,7 +13,7 @@
 
 ## Daily Delta (vs. Previous Sync)
 
-- **Previous Sync:** 2026-12-11T17:16:50.463Z (LIVE_GSC)
+- **Previous Sync:** 2026-12-11T17:22:54.878Z (LIVE_GSC)
 - **Clicks Delta:** 0
 - **Impressions Delta:** 0
 - **CTR Delta:** 0%
@@ -56,8 +56,8 @@
 
 ## Local Inventory & Route / Sitemap / Robots / Copy Compliance Audit
 
-- **Content Inventory:** 34 cities | Wisp CMS blogs | 438 hotel records (0 cities with 0 hotel records)
-- **Estimated Sitemap URLs (static + populated city/prefix):** 110 (+ Wisp CMS blog posts)
+- **Content Inventory:** 40 cities | Wisp CMS blogs | 470 hotel records (0 cities with 0 hotel records)
+- **Estimated Sitemap URLs (static + populated city/prefix):** 128 (+ Wisp CMS blog posts)
 - **Open Compliance Findings (0):**
 
 | Severity | Area | Finding |
