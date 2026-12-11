@@ -9,6 +9,7 @@
 - Homepage (470 EV Hotels Across 40 U.S. Cities): https://evstayfinder.vercel.app/
 - All U.S. EV-Friendly Cities: https://evstayfinder.vercel.app/all-cities
 - U.S. EV Road-Trip Hotel Corridors: https://evstayfinder.vercel.app/corridors
+- Overnight Hotel EV Charge & Adapter Calculator: https://evstayfinder.vercel.app/charge-calculator
 - EV Hotel Travel Blog: https://evstayfinder.vercel.app/blog
 - About EV Stay Finder: https://evstayfinder.vercel.app/about
 - Affiliate & Editorial Disclaimer: https://evstayfinder.vercel.app/disclaimer

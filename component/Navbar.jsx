@@ -82,6 +82,12 @@ export default function Navbar() {
             EV Corridors
           </Link>
           <Link
+            href="/charge-calculator"
+            className="text-sm font-semibold text-slate-700 hover:text-emerald-700 transition-colors"
+          >
+            Charge Calc
+          </Link>
+          <Link
             href="/all-cities"
             className="text-sm font-semibold text-slate-700 hover:text-emerald-700 transition-colors"
           >
@@ -212,6 +218,13 @@ function MobileMenu({ cityMenuItems, cityCount }) {
               onClick={() => setIsOpen(false)}
             >
               EV Corridors
+            </Link>
+            <Link
+              href="/charge-calculator"
+              className="block font-semibold text-slate-800 hover:text-emerald-700"
+              onClick={() => setIsOpen(false)}
+            >
+              Charge Calculator
             </Link>
             <Link
               href="/all-cities"

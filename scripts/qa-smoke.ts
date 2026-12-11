@@ -255,6 +255,7 @@ async function main() {
   await checkHtmlRoute("/south-lake-tahoe");
   await checkHtmlRoute("/st-augustine");
   await checkHtmlRoute("/corridors");
+  await checkHtmlRoute("/charge-calculator");
   await checkHtmlRoute("/corridors/pacific-coast-i5");
   await checkHtmlRoute("/corridors/east-coast-i95");
   await checkHtmlRoute("/corridors/mountain-west-national-parks");

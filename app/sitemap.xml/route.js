@@ -20,6 +20,7 @@ export async function GET() {
     { path: "", changefreq: "weekly", priority: "1.0" },
     { path: "all-cities", changefreq: "weekly", priority: "0.9" },
     { path: "corridors", changefreq: "weekly", priority: "0.9" },
+    { path: "charge-calculator", changefreq: "monthly", priority: "0.85" },
     { path: "blog", changefreq: "weekly", priority: "0.9" },
     { path: "about", changefreq: "monthly", priority: "0.6" },
     { path: "contact", changefreq: "monthly", priority: "0.5" },

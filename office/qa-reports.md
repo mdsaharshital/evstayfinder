@@ -2,6 +2,12 @@
 
 > Every commit/push from `/standup` Phase 2 requires a dated entry below with `STATUS: PASS` from `qa-checker` after running static checks, build, and `scripts/qa-smoke.ts` against `http://localhost:3100`.
 
+## 2026-12-12 — Utility Differentiator Sprint: Overnight Charge & Adapter Calculator, Wait-Risk Tiers & 1-Click PlugShare Check
+- **STATUS:** `PASS`
+- **Firewall Check:** Zero edits to Protected Core Product (`src/lib/directory.js`, `src/lib/wisp.js`, `next.config.mjs`, `package.json`, `app/layout.js`, `.env*`, `.secrets/`).
+- **Static & Build Checks (`npm run lint`, `npm run build`, `npm run gsc:sync`):** `next lint` passed with zero warnings or errors; `next build` compiled cleanly in `2.0s` (`18/18` static/SSG routes incl. `/charge-calculator` at `185 B`); `gsc:sync` `LIVE_GSC` with `0` local compliance findings.
+- **SSR Smoke QA (`node scripts/qa-smoke.ts --strict` on `http://localhost:3100`, stopped immediately after):** `184 PASS, 0 WARN, 0 FAIL` across `/charge-calculator` (`3` schema.org JSON-LD blocks incl. `WebApplication` & `FAQPage`), all 40 cities, 3 corridors, 7 guides, `/sitemap.xml` (`20791 bytes`), `/llms.txt` (`3172 bytes`), `noindex` checks, and `404` checks.
+
 ## 2026-12-11 — Phase 2 A/B Sprint: EV Corridors + 6 Gateways (Track A) & Brand/Adapter AEO Guides (Track B)
 - **STATUS:** `PASS`
 - **Firewall Check:** Zero edits to Protected Core Product (`src/lib/directory.js`, `src/lib/wisp.js`, `next.config.mjs`, `package.json`, `app/layout.js`, `.env*`, `.secrets/`).

@@ -16,6 +16,10 @@ const topGuides = [
     href: "/corridors",
   },
   {
+    label: "Overnight Charge Calculator",
+    href: "/charge-calculator",
+  },
+  {
     label: "Hotel Parent Brands & Booking Sites",
     href: "/blog/best-hotel-chains-for-ev-charging-usa",
   },
