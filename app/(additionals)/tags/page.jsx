@@ -57,7 +57,7 @@ export default async function TagsPage() {
             <Link
               key={tag}
               href={`/blog?tag=${encodeURIComponent(tag)}`}
-              className="rounded-full border border-gray-200 bg-gray-50 px-3 py-1 text-sm text-gray-700 hover:border-[#ff8b94] hover:text-[#ff8b94]"
+              className="rounded-full border border-slate-200 bg-white px-3 py-1 text-sm text-slate-700 hover:border-emerald-500 hover:text-emerald-700"
             >
               #{tag}
             </Link>
@@ -74,7 +74,7 @@ export default async function TagsPage() {
             <Link
               key={city.slug}
               href={`/${city.slug}`}
-              className="text-sm text-[#ff8b94] hover:underline"
+              className="text-sm text-emerald-700 font-medium hover:underline"
             >
               {city.title}
             </Link>
@@ -82,11 +82,11 @@ export default async function TagsPage() {
         </div>
       </section>
 
-      <div className="pt-4 flex flex-wrap gap-6 text-sm font-medium">
-        <Link href="/all-cities" className="text-[#ff8b94] underline">
+      <div className="pt-4 flex flex-wrap gap-6 text-sm font-semibold">
+        <Link href="/all-cities" className="text-emerald-700 underline">
           View All EV-Friendly Cities
         </Link>
-        <Link href="/blog" className="text-[#ff8b94] underline">
+        <Link href="/blog" className="text-emerald-700 underline">
           Read EV Travel Guides
         </Link>
       </div>

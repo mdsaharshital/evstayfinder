@@ -55,7 +55,7 @@ export default function HomeAllCities({ allCityChunks }) {
                 />
               </div>
               <div className="p-4">
-                <h3 className="text-lg font-semibold text-gray-900 group-hover:text-[#ff8b94]">
+                <h3 className="text-lg font-semibold text-slate-900 group-hover:text-emerald-700">
                   {city.title}
                 </h3>
               </div>

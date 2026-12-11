@@ -85,14 +85,14 @@ export default function AllCitiesPage() {
               <Link
                 key={city.slug}
                 href={`/${city.slug}`}
-                className="rounded-xl border border-gray-200 p-3 text-center hover:border-[#ff8b94] transition"
+                className="rounded-xl bg-white border border-slate-200 p-3 text-center hover:border-emerald-500 hover:shadow-xs transition"
                 aria-label={`View EV-friendly hotels in ${city.title}`}
               >
-                <span className="block font-medium text-[#ff8b94]">
+                <span className="block font-semibold text-slate-900">
                   {city.title}
                 </span>
                 {count > 0 && (
-                  <span className="mt-1 block text-xs text-gray-500">
+                  <span className="mt-1 block text-xs font-medium text-emerald-700">
                     {count} {count === 1 ? "hotel" : "hotels"}
                   </span>
                 )}

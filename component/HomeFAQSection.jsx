@@ -35,37 +35,40 @@ const HomeFAQSection = () => {
   };
 
   return (
-    <section className="mt-16 max-w-3xl mx-auto space-y-4">
+    <section className="mt-14 max-w-3xl mx-auto space-y-4">
       <script
         type="application/ld+json"
         suppressHydrationWarning
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <h2 className="text-2xl font-bold text-center">
+      <h2 className="text-2xl font-bold text-center text-slate-900">
         FAQs About Hotel EV Charging, Brands &amp; Verification
       </h2>
       {faqs.map((item) => (
-        <details key={item.q} className="border cursor-pointer p-4 rounded-xl">
-          <summary className="font-semibold">{item.q}</summary>
-          <p className="mt-2 text-gray-600">{item.a}</p>
+        <details
+          key={item.q}
+          className="bg-white border border-slate-200 cursor-pointer p-4 rounded-xl hover:border-emerald-400 transition"
+        >
+          <summary className="font-semibold text-slate-900">{item.q}</summary>
+          <p className="mt-2 text-sm text-slate-600 leading-relaxed">{item.a}</p>
         </details>
       ))}
-      <div className="pt-2 text-center text-sm space-x-4">
+      <div className="pt-2 text-center text-sm flex flex-wrap justify-center gap-4">
         <Link
           href="/blog/hilton-ev-charging-hotels-how-to-check-reserve-plugs"
-          className="text-[#ff8b94] underline"
+          className="text-emerald-700 font-medium underline"
         >
           Hilton EV Charging Guide
         </Link>
         <Link
           href="/blog/best-hotel-chains-for-ev-charging-usa"
-          className="text-[#ff8b94] underline"
+          className="text-emerald-700 font-medium underline"
         >
           Hotel Parent Brand Comparison
         </Link>
         <Link
           href="/blog/how-to-filter-and-verify-hotel-ev-chargers"
-          className="text-[#ff8b94] underline"
+          className="text-emerald-700 font-medium underline"
         >
           Charger Verification Checklist
         </Link>

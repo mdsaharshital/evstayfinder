@@ -78,11 +78,10 @@ export default function RootLayout({ children }) {
         </script>
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-slate-50 text-slate-900 min-h-screen flex flex-col`}
       >
         <Navbar />
-
-        {children}
+        <div className="flex-1">{children}</div>
         <Footer />
         <Analytics />
       </body>

@@ -159,16 +159,18 @@ export default async function BlogPost({ params }) {
         </div>
       )}
 
-      <h1 className="text-3xl font-bold text-primary mt-4">{title}</h1>
+      <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 mt-4">
+        {title}
+      </h1>
 
-      <div className="text-sm text-muted-foreground mt-2">
+      <div className="text-sm text-slate-500 mt-2">
         <p>Published on {formattedDate}</p>
         {(tags || []).length > 0 && (
-          <div className="mt-2">
+          <div className="mt-2 flex flex-wrap gap-2">
             {tags.map((tag) => (
               <span
                 key={tag.name}
-                className="inline-block my-2 bg-[#ff8b94] text-white text-xs px-2 py-1 rounded-full mr-2"
+                className="inline-block bg-slate-900 text-emerald-300 text-xs font-medium px-2.5 py-1 rounded-full"
               >
                 #{tag.name}
               </span>
@@ -178,47 +180,50 @@ export default async function BlogPost({ params }) {
       </div>
 
       {excerpt && (
-        <div className="prose pt-6 text-muted-foreground">{excerpt}</div>
+        <div className="prose pt-6 text-slate-600">{excerpt}</div>
       )}
 
       <div
-        className="pt-6 text-foreground prose max-w-none"
+        className="pt-6 text-slate-800 prose prose-slate max-w-none prose-a:text-emerald-700"
         dangerouslySetInnerHTML={{ __html: content }}
       />
 
       {Array.isArray(faqs) && faqs.length > 0 && (
         <section aria-labelledby="guide-faq-heading" className="mt-10 space-y-3">
-          <h2 id="guide-faq-heading" className="text-2xl font-bold">
+          <h2 id="guide-faq-heading" className="text-2xl font-bold text-slate-900">
             Frequently Asked Questions
           </h2>
           {faqs.map((item) => (
-            <details key={item.q} className="border p-4 rounded-xl">
-              <summary className="font-semibold cursor-pointer">
+            <details
+              key={item.q}
+              className="bg-white border border-slate-200 p-4 rounded-xl"
+            >
+              <summary className="font-semibold text-slate-900 cursor-pointer">
                 {item.q}
               </summary>
-              <p className="mt-2 text-gray-600">{item.a}</p>
+              <p className="mt-2 text-sm text-slate-600">{item.a}</p>
             </details>
           ))}
         </section>
       )}
 
-      <div className="mt-6 p-4 bg-[#ff8b94] text-white rounded-xl">
-        <p className="text-center">
-          Want more EV travel insights? Browse our latest guides or explore
-          U.S. cities with EV-friendly hotel listings.
+      <div className="mt-10 p-6 bg-slate-900 text-white rounded-2xl">
+        <p className="text-center text-slate-200">
+          Ready to compare verified EV-charging hotels? Explore our 34 U.S.
+          city directories or browse more guides.
         </p>
-        <div className="text-center mt-3 flex flex-wrap justify-center gap-3">
-          <Link
-            href="/blog"
-            className="inline-block underline px-6 py-2 bg-primary text-white rounded-full hover:bg-primary/80 transition-all"
-          >
-            Explore More Blogs
-          </Link>
+        <div className="text-center mt-4 flex flex-wrap justify-center gap-3">
           <Link
             href="/all-cities"
-            className="inline-block underline px-6 py-2 bg-white text-gray-900 rounded-full hover:bg-gray-100 transition-all"
+            className="inline-block px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all"
           >
-            Browse All Cities
+            Browse All 34 Cities
+          </Link>
+          <Link
+            href="/blog"
+            className="inline-block px-6 py-2.5 bg-white text-slate-900 font-semibold rounded-full hover:bg-slate-100 transition-all"
+          >
+            Explore More Guides
           </Link>
         </div>
       </div>

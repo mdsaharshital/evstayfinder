@@ -2,6 +2,12 @@
 
 > Every commit/push from `/standup` Phase 2 requires a dated entry below with `STATUS: PASS` from `qa-checker` after running static checks, build, and `scripts/qa-smoke.ts` against `http://localhost:3100`.
 
+## 2026-12-11 — Phase 1 Rebuild: EV Hospitality Rebrand, Search Hero, City Plug Filters & Pin Map
+- **STATUS:** `PASS`
+- **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `4.0s` (`0` warnings, `0` errors), First Load JS `115 kB` on `/` and `117 kB` on `/[slug]` with zero extra npm dependencies.
+- **SSR Smoke QA (`node scripts/qa-smoke.ts --strict` on `http://localhost:3100`, stopped immediately after):** `114 PASS, 0 WARN, 0 FAIL` across all public routes, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, and `404` checks.
+- **Funnel & Brand Check:** Zero `#ff8b94` pastel pink remaining; removed dead generic social links; wired `@vercel/analytics` `track()` on `home_search_submit`, `home_plug_filter`, `city_plug_filter`, `city_view_toggle`, `map_pin_select`, and `hotel_affiliate_click`.
+
 ## 2026-12-11 — GSC Query-Cluster AEO/SEO & Suburb Sprint (`190` GSC Rows)
 - **STATUS:** `PASS`
 - **Build & Static Checks (`npm run build`):** `next build` compiled cleanly in `14.0s`, passed `Linting and checking validity of types ...`, and built all 13 routes (`exit 0`).

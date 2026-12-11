@@ -56,7 +56,7 @@ export default function ContactPage() {
             <strong>Email:</strong>{" "}
             <a
               href="mailto:support@evstayfinder.com"
-              className="text-[#ff8b94] underline"
+              className="text-emerald-700 font-semibold underline"
             >
               support@evstayfinder.com
             </a>
@@ -71,7 +71,7 @@ export default function ContactPage() {
         <div className="flex flex-wrap justify-center gap-4">
           <Link
             href="/all-cities"
-            className="inline-block px-6 py-2 bg-[#ff8b94] text-black font-semibold rounded-full hover:opacity-90 transition-all"
+            className="inline-block px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all"
           >
             Browse All Cities
           </Link>

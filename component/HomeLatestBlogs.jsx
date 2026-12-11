@@ -14,9 +14,17 @@ export default function HomeLatestBlogs({ latestBlogs }) {
 
   return (
     <section aria-labelledby="blogs-heading">
-      <h2 id="blogs-heading" className="text-2xl font-bold mb-6">
-        Latest Blog Posts
-      </h2>
+      <div className="flex items-baseline justify-between mb-6">
+        <h2 id="blogs-heading" className="text-2xl sm:text-3xl font-bold text-slate-900">
+          EV Charging Hotel Guides
+        </h2>
+        <Link
+          href="/blog"
+          className="text-sm font-semibold text-emerald-700 hover:underline"
+        >
+          All Guides →
+        </Link>
+      </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         {latestBlogs.map((blog) => {
           const imgSrc = resolvePostImage(blog.image);
@@ -30,7 +38,7 @@ export default function HomeLatestBlogs({ latestBlogs }) {
             <Link
               key={blog.slug}
               href={`/blog/${blog.slug}`}
-              className="group block border border-gray-200 rounded-xl overflow-hidden shadow hover:shadow-md transition"
+              className="group block bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-emerald-500 transition"
             >
               <script type="application/ld+json">
                 {JSON.stringify({
@@ -49,18 +57,23 @@ export default function HomeLatestBlogs({ latestBlogs }) {
                 })}
               </script>
 
-              <div className="relative aspect-video overflow-hidden">
+              <div className="relative aspect-video overflow-hidden bg-slate-100">
                 <Image
                   src={imgSrc}
                   fill
                   alt={blog.title}
-                  className="object-cover w-full h-full group-hover:scale-105 transition-transform"
+                  className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <div className="p-4">
-                <h3 className="text-lg font-semibold text-gray-900 group-hover:text-[#ff8b94]">
+                <h3 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
                   {blog.title}
                 </h3>
+                {desc && (
+                  <p className="text-xs text-slate-600 mt-1.5 line-clamp-2">
+                    {desc}
+                  </p>
+                )}
               </div>
             </Link>
           );

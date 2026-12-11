@@ -2,15 +2,24 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ev-bg: #f8fafc;
+  --ev-surface: #ffffff;
+  --ev-navy: #0f172a;
+  --ev-emerald: #059669;
+  --ev-emerald-hover: #047857;
+  --ev-emerald-bright: #10b981;
+  --ev-border: #e2e8f0;
+  --background: #f8fafc;
+  --foreground: #0f172a;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system,
+    sans-serif;
+  background-color: var(--ev-bg);
+  color: var(--ev-navy);
 }
 
-/* navbar */
 @layer utilities {
   @keyframes fade-in {
     from {

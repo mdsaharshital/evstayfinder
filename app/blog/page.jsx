@@ -100,14 +100,14 @@ export default async function BlogPage({ searchParams }) {
     <section className="container max-w-7xl mx-auto mt-16 p-4">
       <BlogStructuredData />
 
-      <div className="flex flex-wrap items-baseline justify-between gap-4 mb-6">
-        <h1 className="text-4xl font-bold text-[#ff8b94]">
+      <div className="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+        <h1 className="text-3xl sm:text-4xl font-bold text-slate-900">
           {activeTag ? `Blog Posts: #${activeTag}` : "EV Travel Blog Posts"}
         </h1>
         {activeTag && (
           <Link
             href="/blog"
-            className="text-sm font-medium text-[#ff8b94] underline"
+            className="text-sm font-semibold text-emerald-700 underline"
           >
             Clear tag filter
           </Link>
@@ -115,24 +115,24 @@ export default async function BlogPage({ searchParams }) {
       </div>
 
       {filteredPosts.length === 0 ? (
-        <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 space-y-3">
-          <p className="text-gray-700">
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 space-y-3">
+          <p className="text-slate-700">
             No blog posts matched{" "}
             {activeTag ? `tag "${activeTag}"` : "your request"}.
           </p>
-          <div className="flex gap-4 text-sm font-medium">
+          <div className="flex gap-4 text-sm font-semibold">
             {activeTag && (
-              <Link href="/blog" className="text-[#ff8b94] underline">
+              <Link href="/blog" className="text-emerald-700 underline">
                 View All Blog Posts
               </Link>
             )}
-            <Link href="/all-cities" className="text-[#ff8b94] underline">
+            <Link href="/all-cities" className="text-emerald-700 underline">
               Explore EV-Friendly Cities
             </Link>
           </div>
         </div>
       ) : (
-        <div className="grid gap-12 md:grid-cols-3 lg:gap-16">
+        <div className="grid gap-8 md:grid-cols-3">
           {filteredPosts.map((post) => {
             const imgSrc =
               typeof post.image === "string"
@@ -141,11 +141,11 @@ export default async function BlogPage({ searchParams }) {
             return (
               <article
                 key={post.id}
-                className="group rounded-2xl bg-background p-4 shadow-sm hover:shadow-lg transition-shadow"
+                className="group rounded-2xl bg-white border border-slate-200 p-4 shadow-xs hover:shadow-md hover:border-emerald-500 transition"
               >
                 <Link
                   href={`/blog/${post.slug}`}
-                  className="block relative aspect-[16/9] overflow-hidden rounded-xl"
+                  className="block relative aspect-[16/9] overflow-hidden rounded-xl bg-slate-100"
                 >
                   <Image
                     src={imgSrc}
@@ -155,38 +155,41 @@ export default async function BlogPage({ searchParams }) {
                   />
                 </Link>
                 <div className="mt-4 space-y-2">
-                  <h2 className="text-xl font-semibold leading-tight">
+                  <h2 className="text-lg font-bold leading-snug">
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="text-[#ff8b94] hover:text-accent"
+                      className="text-slate-900 group-hover:text-emerald-700 transition-colors"
                     >
                       {post.title}
                     </Link>
                   </h2>
 
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-xs text-slate-500">
                     {format(
                       new Date(post.publishedAt || post.updatedAt),
                       "dd MMMM yyyy"
                     )}
                     {(post.tags || []).length > 0
-                      ? ` • ${post.tags.map((tag) => tag.name).join(", ")}`
+                      ? ` • ${post.tags
+                          .slice(0, 3)
+                          .map((tag) => tag.name)
+                          .join(", ")}`
                       : ""}
                   </p>
 
                   {post.description && (
-                    <p className="text-base text-foreground/90 line-clamp-3">
+                    <p className="text-sm text-slate-600 line-clamp-3">
                       {post.description.slice(0, 150)}...
                     </p>
                   )}
 
-                  <div className="text-sm text-muted-foreground flex flex-wrap gap-2">
-                    {(post.tags || []).map((tag) => (
+                  <div className="text-xs text-slate-500 flex flex-wrap gap-2 pt-1">
+                    {(post.tags || []).slice(0, 4).map((tag) => (
                       <Link
                         key={tag.id || tag.name}
                         href={`/blog?tag=${encodeURIComponent(tag.name)}`}
                         rel="nofollow"
-                        className="hover:text-[#ff8b94]"
+                        className="hover:text-emerald-700"
                       >
                         #{tag.name}
                       </Link>
